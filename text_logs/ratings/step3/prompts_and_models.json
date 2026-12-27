@@ -1,0 +1,26 @@
+{
+ "log_prompts": [
+  "You are a site reliability engineer triaging log messages from a large computer cluster.\n\nLog message template (\"<*>\", \"<NUM>\", \"<HEX>\", \"<IP>\" stand for variable parts):\n{template}\nExample of one such message:\n{example}\n\nQuestion: Does this message report a failure or fault that an operator would need to act on, for example a hardware fault, a kernel or software crash, loss of a service, device or connection, data loss or corruption, or an operation that failed and was not recovered? Routine activity, status or progress information, debugging output, and errors that were detected and automatically corrected do not count.\nAnswer with one word: Yes or No.",
+  "You are on call for a high-performance computing cluster.\n\nLog message template (\"<*>\", \"<NUM>\", \"<HEX>\", \"<IP>\" stand for variable parts):\n{template}\nExample of one such message:\n{example}\n\nWould you want to be paged for this message? Say Yes only if it describes something that has broken or failed (hardware, kernel, file system, network link, job or service) and has not been corrected automatically. Say No for normal operation, informational, configuration, start-up or shut-down, progress, and corrected or recoverable conditions.\nAnswer with one word: Yes or No.",
+  "Classify a log message as SEVERE or ROUTINE. SEVERE means the message itself states that a component has failed, crashed, become unavailable, lost or corrupted data, or hit an unrecoverable error. ROUTINE means everything else, including warnings and errors that were corrected.\n\nLog message template (\"<*>\", \"<NUM>\", \"<HEX>\", \"<IP>\" stand for variable parts):\n{template}\nExample of one such message:\n{example}\n\nIs this message SEVERE?\nAnswer with one word: Yes or No."
+ ],
+ "syscall_prompts": [
+  "You are a Linux kernel security engineer.\n\nSystem call or kernel event name: {name}\n\nQuestion: Is this a security-sensitive call, in the sense that it changes the identity or privileges of a process, changes its namespaces, mounts or root directory, starts a new process or program, loads code into the kernel, or takes control of another process? Ordinary file and network input/output, memory management, timers, signals, polling and information queries do not count.\nAnswer with one word: Yes or No.",
+  "A container runtime monitor can only afford to watch a small set of system calls: those an attacker needs for privilege escalation, container escape, or running new programs, as opposed to the routine calls that any web application makes all the time.\n\nSystem call or kernel event name: {name}\n\nShould this call be on the watch list?\nAnswer with one word: Yes or No.",
+  "System call or kernel event name: {name}\n\nDoes this Linux system call directly create a process, execute a program, or alter credentials, capabilities, namespaces, mount points, kernel modules, or the execution of another process?\nAnswer with one word: Yes or No."
+ ],
+ "models": [
+  [
+   "Qwen/Qwen2.5-7B-Instruct",
+   true
+  ],
+  [
+   "microsoft/Phi-3.5-mini-instruct",
+   false
+  ],
+  [
+   "Qwen/Qwen2.5-3B-Instruct",
+   false
+  ]
+ ]
+}

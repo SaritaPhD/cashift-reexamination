@@ -1,0 +1,374 @@
+{
+ "spirit": {
+  "FROZEN: wording 3, 2 of 3 models": {
+   "severe_templates": 75,
+   "standard 80/20": {
+    "P": 1.0,
+    "R": 0.014150943396226415,
+    "F1": 0.02790697674418605,
+    "FPR": 0.0,
+    "flagged_benign": 0,
+    "benign": 19517,
+    "test_windows": 19941,
+    "test_anomalous": 424
+   },
+   "paper-1 60/10/30": {
+    "P": 0.8888888888888888,
+    "R": 0.011764705882352941,
+    "F1": 0.023222060957910014,
+    "FPR": 3.4210256234819196e-05,
+    "flagged_benign": 1,
+    "benign": 29231,
+    "test_windows": 29911,
+    "test_anomalous": 680
+   }
+  },
+  "no gate (unseen-template rule)": {
+   "severe_templates": 1347,
+   "standard 80/20": {
+    "P": 0.8852813852813853,
+    "R": 0.964622641509434,
+    "F1": 0.9232505643340859,
+    "FPR": 0.0027155812881078036,
+    "flagged_benign": 53,
+    "benign": 19517,
+    "test_windows": 19941,
+    "test_anomalous": 424
+   },
+   "paper-1 60/10/30": {
+    "P": 0.354110693175712,
+    "R": 0.9691176470588235,
+    "F1": 0.5186934277843368,
+    "FPR": 0.041120727994252676,
+    "flagged_benign": 1202,
+    "benign": 29231,
+    "test_windows": 29911,
+    "test_anomalous": 680
+   }
+  },
+  "keyword list": {
+   "severe_templates": 213,
+   "standard 80/20": {
+    "P": 0.9722222222222222,
+    "R": 0.9080188679245284,
+    "F1": 0.9390243902439025,
+    "FPR": 0.0005636112107393554,
+    "flagged_benign": 11,
+    "benign": 19517,
+    "test_windows": 19941,
+    "test_anomalous": 424
+   },
+   "paper-1 60/10/30": {
+    "P": 0.3726303317535545,
+    "R": 0.925,
+    "F1": 0.53125,
+    "FPR": 0.03622866135267353,
+    "flagged_benign": 1059,
+    "benign": 29231,
+    "test_windows": 29911,
+    "test_anomalous": 680
+   }
+  },
+  "wording 3, Qwen2.5-7B-Instruct alone": {
+   "severe_templates": 148,
+   "standard 80/20": {
+    "P": 0.9464285714285714,
+    "R": 0.125,
+    "F1": 0.22083333333333333,
+    "FPR": 0.00015371214838346057,
+    "flagged_benign": 3,
+    "benign": 19517,
+    "test_windows": 19941,
+    "test_anomalous": 424
+   },
+   "paper-1 60/10/30": {
+    "P": 0.7325581395348837,
+    "R": 0.09264705882352942,
+    "F1": 0.16449086161879897,
+    "FPR": 0.0007868358934008415,
+    "flagged_benign": 23,
+    "benign": 29231,
+    "test_windows": 29911,
+    "test_anomalous": 680
+   }
+  },
+  "wording 3, Phi-3.5-mini-instruct alone": {
+   "severe_templates": 74,
+   "standard 80/20": {
+    "P": 0.8571428571428571,
+    "R": 0.014150943396226415,
+    "F1": 0.027842227378190254,
+    "FPR": 5.1237382794486854e-05,
+    "flagged_benign": 1,
+    "benign": 19517,
+    "test_windows": 19941,
+    "test_anomalous": 424
+   },
+   "paper-1 60/10/30": {
+    "P": 0.8,
+    "R": 0.011764705882352941,
+    "F1": 0.023188405797101453,
+    "FPR": 6.842051246963839e-05,
+    "flagged_benign": 2,
+    "benign": 29231,
+    "test_windows": 29911,
+    "test_anomalous": 680
+   }
+  },
+  "wording 3, Qwen2.5-3B-Instruct alone": {
+   "severe_templates": 58,
+   "standard 80/20": {
+    "P": 1.0,
+    "R": 0.01179245283018868,
+    "F1": 0.023310023310023312,
+    "FPR": 0.0,
+    "flagged_benign": 0,
+    "benign": 19517,
+    "test_windows": 19941,
+    "test_anomalous": 424
+   },
+   "paper-1 60/10/30": {
+    "P": 0.6363636363636364,
+    "R": 0.010294117647058823,
+    "F1": 0.020260492040520984,
+    "FPR": 0.00013684102493927679,
+    "flagged_benign": 4,
+    "benign": 29231,
+    "test_windows": 29911,
+    "test_anomalous": 680
+   }
+  },
+  "wording 1, 2 of 3 models": {
+   "severe_templates": 318,
+   "standard 80/20": {
+    "P": 0.966903073286052,
+    "R": 0.964622641509434,
+    "F1": 0.9657615112160566,
+    "FPR": 0.000717323359122816,
+    "flagged_benign": 14,
+    "benign": 19517,
+    "test_windows": 19941,
+    "test_anomalous": 424
+   },
+   "paper-1 60/10/30": {
+    "P": 0.3793897524467473,
+    "R": 0.9691176470588235,
+    "F1": 0.5453040959867604,
+    "FPR": 0.0368786562211351,
+    "flagged_benign": 1078,
+    "benign": 29231,
+    "test_windows": 29911,
+    "test_anomalous": 680
+   }
+  },
+  "wording 2, 2 of 3 models": {
+   "severe_templates": 61,
+   "standard 80/20": {
+    "P": 1.0,
+    "R": 0.1721698113207547,
+    "F1": 0.2937625754527163,
+    "FPR": 0.0,
+    "flagged_benign": 0,
+    "benign": 19517,
+    "test_windows": 19941,
+    "test_anomalous": 424
+   },
+   "paper-1 60/10/30": {
+    "P": 1.0,
+    "R": 0.12205882352941176,
+    "F1": 0.21756225425950196,
+    "FPR": 0.0,
+    "flagged_benign": 0,
+    "benign": 29231,
+    "test_windows": 29911,
+    "test_anomalous": 680
+   }
+  }
+ },
+ "liberty": {
+  "FROZEN: wording 3, 2 of 3 models": {
+   "severe_templates": 43,
+   "standard 80/20": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "flagged_benign": 0,
+    "benign": 79998,
+    "test_windows": 79999,
+    "test_anomalous": 1
+   },
+   "paper-1 60/10/30": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "flagged_benign": 0,
+    "benign": 119997,
+    "test_windows": 119998,
+    "test_anomalous": 1
+   }
+  },
+  "no gate (unseen-template rule)": {
+   "severe_templates": 1062,
+   "standard 80/20": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0003375084377109428,
+    "flagged_benign": 27,
+    "benign": 79998,
+    "test_windows": 79999,
+    "test_anomalous": 1
+   },
+   "paper-1 60/10/30": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.00023333916681250364,
+    "flagged_benign": 28,
+    "benign": 119997,
+    "test_windows": 119998,
+    "test_anomalous": 1
+   }
+  },
+  "keyword list": {
+   "severe_templates": 136,
+   "standard 80/20": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 1.2500312507812695e-05,
+    "flagged_benign": 1,
+    "benign": 79998,
+    "test_windows": 79999,
+    "test_anomalous": 1
+   },
+   "paper-1 60/10/30": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 8.33354167187513e-06,
+    "flagged_benign": 1,
+    "benign": 119997,
+    "test_windows": 119998,
+    "test_anomalous": 1
+   }
+  },
+  "wording 3, Qwen2.5-7B-Instruct alone": {
+   "severe_templates": 95,
+   "standard 80/20": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.00013750343758593965,
+    "flagged_benign": 11,
+    "benign": 79998,
+    "test_windows": 79999,
+    "test_anomalous": 1
+   },
+   "paper-1 60/10/30": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 9.166895839062643e-05,
+    "flagged_benign": 11,
+    "benign": 119997,
+    "test_windows": 119998,
+    "test_anomalous": 1
+   }
+  },
+  "wording 3, Phi-3.5-mini-instruct alone": {
+   "severe_templates": 47,
+   "standard 80/20": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "flagged_benign": 0,
+    "benign": 79998,
+    "test_windows": 79999,
+    "test_anomalous": 1
+   },
+   "paper-1 60/10/30": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "flagged_benign": 0,
+    "benign": 119997,
+    "test_windows": 119998,
+    "test_anomalous": 1
+   }
+  },
+  "wording 3, Qwen2.5-3B-Instruct alone": {
+   "severe_templates": 32,
+   "standard 80/20": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 1.2500312507812695e-05,
+    "flagged_benign": 1,
+    "benign": 79998,
+    "test_windows": 79999,
+    "test_anomalous": 1
+   },
+   "paper-1 60/10/30": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 8.33354167187513e-06,
+    "flagged_benign": 1,
+    "benign": 119997,
+    "test_windows": 119998,
+    "test_anomalous": 1
+   }
+  },
+  "wording 1, 2 of 3 models": {
+   "severe_templates": 197,
+   "standard 80/20": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.00013750343758593965,
+    "flagged_benign": 11,
+    "benign": 79998,
+    "test_windows": 79999,
+    "test_anomalous": 1
+   },
+   "paper-1 60/10/30": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 9.166895839062643e-05,
+    "flagged_benign": 11,
+    "benign": 119997,
+    "test_windows": 119998,
+    "test_anomalous": 1
+   }
+  },
+  "wording 2, 2 of 3 models": {
+   "severe_templates": 46,
+   "standard 80/20": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 1.2500312507812695e-05,
+    "flagged_benign": 1,
+    "benign": 79998,
+    "test_windows": 79999,
+    "test_anomalous": 1
+   },
+   "paper-1 60/10/30": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 8.33354167187513e-06,
+    "flagged_benign": 1,
+    "benign": 119997,
+    "test_windows": 119998,
+    "test_anomalous": 1
+   }
+  }
+ }
+}

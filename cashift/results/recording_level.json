@@ -1,0 +1,3254 @@
+{
+ "A_marker_control": {
+  "CVE-2015-8562": {
+   "start+0.3": null,
+   "start+0.5": null,
+   "start+0.7": null,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": null,
+   "stop+0.3": null
+  },
+  "CVE-2016-10033": {
+   "start+0.3": 0.9225826330532213,
+   "start+0.5": 0.539124649859944,
+   "start+0.7": 0.47506722689075637,
+   "start+1.1": 0.5145444677871149,
+   "start+2.0": null,
+   "stop+0.1": 0.5292584033613446,
+   "stop+0.3": 0.8910742296918768
+  },
+  "CVE-2016-4029": {
+   "start+0.3": 1.0,
+   "start+0.5": 0.8167083333333334,
+   "start+0.7": 0.6903333333333334,
+   "start+1.1": 0.49824999999999997,
+   "start+2.0": 0.5088333333333332,
+   "stop+0.1": 0.63025,
+   "stop+0.3": 0.8163333333333334
+  },
+  "CVE-2016-5487": {
+   "start+0.3": 0.9215833333333332,
+   "start+0.5": 0.5822916666666667,
+   "start+0.7": 0.5795,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": 0.57175,
+   "stop+0.3": 0.82559132996633
+  },
+  "CVE-2017-8917": {
+   "start+0.3": 1.0,
+   "start+0.5": 0.8846372549019608,
+   "start+0.7": 0.6489156162464986,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": 0.5209761904761905,
+   "stop+0.3": 0.8602688492063493
+  },
+  "CVE-2019-17671": {
+   "start+0.3": 0.9998333333333334,
+   "start+0.5": 0.8394166666666667,
+   "start+0.7": 0.6561666666666667,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": 0.6131666666666666,
+   "stop+0.3": 0.8281127450980392
+  },
+  "CVE-2019-5736": {
+   "start+0.3": null,
+   "start+0.5": null,
+   "start+0.7": null,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": null,
+   "stop+0.3": null
+  },
+  "CVE-2019-8341": {
+   "start+0.3": 1.0,
+   "start+0.5": 0.8089999999999999,
+   "start+0.7": 0.7041538461538461,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": 0.5824999999999999,
+   "stop+0.3": 0.8238905885780886
+  },
+  "CVE-2020-14386": {
+   "start+0.3": 1.0,
+   "start+0.5": 0.99975,
+   "start+0.7": 0.7248333333333333,
+   "start+1.1": 0.6116666666666667,
+   "start+2.0": 0.4770833333333333,
+   "stop+0.1": 0.6599166666666667,
+   "stop+0.3": 0.591985294117647
+  },
+  "CVE-2020-15257": {
+   "start+0.3": 1.0,
+   "start+0.5": 1.0,
+   "start+0.7": 1.0,
+   "start+1.1": 1.0,
+   "start+2.0": null,
+   "stop+0.1": 0.9047499999999999,
+   "stop+0.3": 0.5972652505446623
+  },
+  "CVE-2021-23132": {
+   "start+0.3": 0.922625,
+   "start+0.5": 0.6404166666666666,
+   "start+0.7": 0.5968333333333333,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": 0.4932083333333333,
+   "stop+0.3": 0.9179259259259259
+  },
+  "CVE-2021-25742": {
+   "start+0.3": 0.8824166666666666,
+   "start+0.5": 0.7078333333333334,
+   "start+0.7": 0.5025833333333334,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": 0.5480833333333333,
+   "stop+0.3": 0.9142872405372404
+  },
+  "CVE-2021-25743": {
+   "start+0.3": 1.0,
+   "start+0.5": 0.9526666666666668,
+   "start+0.7": 0.9685833333333334,
+   "start+1.1": 0.8475833333333332,
+   "start+2.0": 0.7417499999999999,
+   "stop+0.1": 0.9990833333333333,
+   "stop+0.3": 0.653892543859649
+  },
+  "CVE-2021-30465": {
+   "start+0.3": 0.9525,
+   "start+0.5": 0.75475,
+   "start+0.7": 0.6394166666666667,
+   "start+1.1": 0.8561666666666665,
+   "start+2.0": 0.95175,
+   "stop+0.1": 0.9818333333333333,
+   "stop+0.3": 0.9744605263157894
+  },
+  "CVE-2022-1708": {
+   "start+0.3": 0.9996666666666666,
+   "start+0.5": 0.99975,
+   "start+0.7": 0.9330833333333333,
+   "start+1.1": 0.7204166666666667,
+   "start+2.0": 0.9059166666666666,
+   "stop+0.1": 0.8844166666666666,
+   "stop+0.3": 0.8169039838157485
+  },
+  "CVE-2023-23752": {
+   "start+0.3": 1.0,
+   "start+0.5": 0.8285833333333334,
+   "start+0.7": 0.6328055555555555,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": 0.5175833333333333,
+   "stop+0.3": 0.8437351190476191
+  },
+  "CVE-2024-1086": {
+   "start+0.3": 1.0,
+   "start+0.5": null,
+   "start+0.7": null,
+   "start+1.1": null,
+   "start+2.0": null,
+   "stop+0.1": 0.7829999999999999,
+   "stop+0.3": 0.8843289936757429
+  },
+  "CVE-2024-21626": {
+   "start+0.3": 1.0,
+   "start+0.5": 1.0,
+   "start+0.7": 1.0,
+   "start+1.1": 1.0,
+   "start+2.0": 1.0,
+   "stop+0.1": 0.7474166666666667,
+   "stop+0.3": 0.7875359477124183
+  },
+  "CWE-200": {
+   "start+0.3": 0.9984999999999999,
+   "start+0.5": 0.9891666666666667,
+   "start+0.7": 0.9882500000000001,
+   "start+1.1": 0.98475,
+   "start+2.0": 0.97875,
+   "stop+0.1": 0.7548333333333332,
+   "stop+0.3": 0.7945706054351566
+  },
+  "CWE-400": {
+   "start+0.3": 0.8951666666666667,
+   "start+0.5": 0.5374166666666667,
+   "start+0.7": 0.4543333333333333,
+   "start+1.1": 0.6200833333333333,
+   "start+2.0": 0.4799166666666667,
+   "stop+0.1": 0.5245833333333333,
+   "stop+0.3": 0.8162764447884416
+  }
+ },
+ "A_marker_control_summary": {
+  "start+0.3": {
+   "application": 0.9998333333333334,
+   "cloud": 1.0
+  },
+  "start+0.5": {
+   "application": 0.8089999999999999,
+   "cloud": 0.9944583333333334
+  },
+  "start+0.7": {
+   "application": 0.6328055555555555,
+   "cloud": 0.9508333333333333
+  },
+  "start+1.1": {
+   "application": 0.5145444677871149,
+   "cloud": 0.8561666666666665
+  },
+  "start+2.0": {
+   "application": 0.494375,
+   "cloud": 0.9288333333333333
+  },
+  "stop+0.1": {
+   "application": 0.5292584033613446,
+   "cloud": 0.7829999999999999
+  },
+  "stop+0.3": {
+   "application": 0.8281127450980392,
+   "cloud": 0.7945706054351566
+  }
+ },
+ "A_same_set": {
+  "CVE-2015-8562": {
+   "window_auc": 0.5522094717668488,
+   "recording_auc": 0.5645,
+   "paired": 0.5800000000000001,
+   "recall_any": 0.15,
+   "false_alarm_any": 0.06999999999999999,
+   "window_auc_ci": [
+    0.5161396061020037,
+    0.5852353237284872
+   ],
+   "recording_auc_ci": [
+    0.4876125,
+    0.647025
+   ],
+   "paired_ci": [
+    0.4800000000000001,
+    0.6752499999999998
+   ],
+   "recall_any_ci": [
+    0.09,
+    0.21
+   ],
+   "false_alarm_any_ci": [
+    0.03,
+    0.12000000000000002
+   ],
+   "attack_windows": 602
+  },
+  "CVE-2016-10033": {
+   "window_auc": 0.5139445994358856,
+   "recording_auc": 0.55,
+   "paired": 0.55,
+   "recall_any": 0.13999999999999999,
+   "false_alarm_any": 0.09,
+   "window_auc_ci": [
+    0.4784637164396359,
+    0.5558860450743881
+   ],
+   "recording_auc_ci": [
+    0.4752125,
+    0.6355249999999999
+   ],
+   "paired_ci": [
+    0.45,
+    0.64
+   ],
+   "recall_any_ci": [
+    0.08,
+    0.21
+   ],
+   "false_alarm_any_ci": [
+    0.04,
+    0.14
+   ],
+   "attack_windows": 530
+  },
+  "CVE-2016-4029": {
+   "window_auc": 0.5270285055547901,
+   "recording_auc": 1.0,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.14,
+   "window_auc_ci": [
+    0.5068646071890611,
+    0.5527961270949732
+   ],
+   "recording_auc_ci": [
+    1.0,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.07475,
+    0.21000000000000002
+   ],
+   "attack_windows": 3137
+  },
+  "CVE-2016-5487": {
+   "window_auc": 0.585917349726776,
+   "recording_auc": 0.605,
+   "paired": 0.5700000000000001,
+   "recall_any": 0.13,
+   "false_alarm_any": 0.04,
+   "window_auc_ci": [
+    0.5482337872290494,
+    0.6264594658910628
+   ],
+   "recording_auc_ci": [
+    0.520925,
+    0.6850749999999999
+   ],
+   "paired_ci": [
+    0.45999999999999996,
+    0.6652499999999998
+   ],
+   "recall_any_ci": [
+    0.06999999999999999,
+    0.2
+   ],
+   "false_alarm_any_ci": [
+    0.004750000000000005,
+    0.08
+   ],
+   "attack_windows": 301
+  },
+  "CVE-2017-8917": {
+   "window_auc": 0.6823567432622767,
+   "recording_auc": 0.9995,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.11000000000000001,
+   "window_auc_ci": [
+    0.6547147402921302,
+    0.7090296945950599
+   ],
+   "recording_auc_ci": [
+    0.998,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.05475000000000001,
+    0.18
+   ],
+   "attack_windows": 298
+  },
+  "CVE-2019-17671": {
+   "window_auc": 0.7512916666666667,
+   "recording_auc": 0.992,
+   "paired": 0.99,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.16,
+   "window_auc_ci": [
+    0.7228031250000001,
+    0.7804927083333334
+   ],
+   "recording_auc_ci": [
+    0.97,
+    1.0
+   ],
+   "paired_ci": [
+    0.96,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.09000000000000001,
+    0.2352499999999998
+   ],
+   "attack_windows": 200
+  },
+  "CVE-2019-8341": {
+   "window_auc": 0.7812927747300591,
+   "recording_auc": 0.9,
+   "paired": 0.9200000000000002,
+   "recall_any": 0.82,
+   "false_alarm_any": 0.11000000000000001,
+   "window_auc_ci": [
+    0.7436862477010494,
+    0.8223736167235374
+   ],
+   "recording_auc_ci": [
+    0.8554750000000001,
+    0.9390999999999999
+   ],
+   "paired_ci": [
+    0.86,
+    0.9600000000000001
+   ],
+   "recall_any_ci": [
+    0.74,
+    0.89
+   ],
+   "false_alarm_any_ci": [
+    0.05475000000000001,
+    0.18
+   ],
+   "attack_windows": 148
+  },
+  "CVE-2020-14386": {
+   "window_auc": 0.5541457630283497,
+   "recording_auc": 0.998,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.13,
+   "window_auc_ci": [
+    0.5341088222496857,
+    0.5724368737661467
+   ],
+   "recording_auc_ci": [
+    0.9925,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.06999999999999999,
+    0.19
+   ],
+   "attack_windows": 5490
+  },
+  "CVE-2020-15257": {
+   "window_auc": 1.0,
+   "recording_auc": 1.0,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.12000000000000002,
+   "window_auc_ci": [
+    1.0,
+    1.0
+   ],
+   "recording_auc_ci": [
+    1.0,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.06000000000000001,
+    0.18
+   ],
+   "attack_windows": 545
+  },
+  "CVE-2021-23132": {
+   "window_auc": 0.6136729390681004,
+   "recording_auc": 0.5865,
+   "paired": 0.57,
+   "recall_any": 0.12,
+   "false_alarm_any": 0.04,
+   "window_auc_ci": [
+    0.5718715277777777,
+    0.6507593315972222
+   ],
+   "recording_auc_ci": [
+    0.5114,
+    0.6510499999999999
+   ],
+   "paired_ci": [
+    0.49000000000000005,
+    0.64
+   ],
+   "recall_any_ci": [
+    0.06000000000000001,
+    0.18
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.08
+   ],
+   "attack_windows": 302
+  },
+  "CVE-2021-25742": {
+   "window_auc": 0.554138888888889,
+   "recording_auc": 0.6875,
+   "paired": 0.7100000000000001,
+   "recall_any": 0.42000000000000004,
+   "false_alarm_any": 0.13000000000000003,
+   "window_auc_ci": [
+    0.522675,
+    0.5870569444444445
+   ],
+   "recording_auc_ci": [
+    0.6204750000000001,
+    0.753525
+   ],
+   "paired_ci": [
+    0.62,
+    0.79
+   ],
+   "recall_any_ci": [
+    0.31999999999999995,
+    0.51
+   ],
+   "false_alarm_any_ci": [
+    0.06999999999999999,
+    0.21
+   ],
+   "attack_windows": 300
+  },
+  "CVE-2021-25743": {
+   "window_auc": 0.8474705901135031,
+   "recording_auc": 1.0,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.21000000000000002,
+   "window_auc_ci": [
+    0.8335930050516501,
+    0.8598880477927965
+   ],
+   "recording_auc_ci": [
+    1.0,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.13,
+    0.3
+   ],
+   "attack_windows": 3485
+  },
+  "CVE-2021-30465": {
+   "window_auc": 0.9515451057024332,
+   "recording_auc": 0.944,
+   "paired": 0.96,
+   "recall_any": 0.64,
+   "false_alarm_any": 0.03,
+   "window_auc_ci": [
+    0.9386097033753618,
+    0.9620491274895989
+   ],
+   "recording_auc_ci": [
+    0.9082125,
+    0.972525
+   ],
+   "paired_ci": [
+    0.9199999999999999,
+    0.99
+   ],
+   "recall_any_ci": [
+    0.5599999999999999,
+    0.7152499999999998
+   ],
+   "false_alarm_any_ci": [
+    0.01,
+    0.06
+   ],
+   "attack_windows": 4572
+  },
+  "CVE-2022-1708": {
+   "window_auc": 0.544244825632342,
+   "recording_auc": 1.0,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.08,
+   "window_auc_ci": [
+    0.5222655005443317,
+    0.5666875280185067
+   ],
+   "recording_auc_ci": [
+    1.0,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.03475000000000001,
+    0.13
+   ],
+   "attack_windows": 6158
+  },
+  "CVE-2023-23752": {
+   "window_auc": 0.7264754273504274,
+   "recording_auc": 0.9995,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.09000000000000001,
+   "window_auc_ci": [
+    0.6959027398223122,
+    0.7624608248873873
+   ],
+   "recording_auc_ci": [
+    0.9969999999999999,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.04,
+    0.13999999999999999
+   ],
+   "attack_windows": 198
+  },
+  "CVE-2024-21626": {
+   "window_auc": 0.9999737532808399,
+   "recording_auc": 1.0,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.14999999999999997,
+   "window_auc_ci": [
+    0.9998619187855964,
+    1.0
+   ],
+   "recording_auc_ci": [
+    1.0,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.09475,
+    0.23
+   ],
+   "attack_windows": 1279
+  },
+  "CWE-200": {
+   "window_auc": 0.9877897779284617,
+   "recording_auc": 0.9884999999999999,
+   "paired": 0.99,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.16,
+   "window_auc_ci": [
+    0.9785002056941947,
+    0.9945266862630834
+   ],
+   "recording_auc_ci": [
+    0.9669749999999999,
+    1.0
+   ],
+   "paired_ci": [
+    0.97,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.09,
+    0.22000000000000003
+   ],
+   "attack_windows": 1107
+  },
+  "CWE-400": {
+   "window_auc": 0.513791694211511,
+   "recording_auc": 0.5355000000000001,
+   "paired": 0.55,
+   "recall_any": 0.41,
+   "false_alarm_any": 0.15,
+   "window_auc_ci": [
+    0.488655216368826,
+    0.5448638875193514
+   ],
+   "recording_auc_ci": [
+    0.4366875,
+    0.621525
+   ],
+   "paired_ci": [
+    0.44475000000000003,
+    0.6452499999999998
+   ],
+   "recall_any_ci": [
+    0.31475,
+    0.5052499999999998
+   ],
+   "false_alarm_any_ci": [
+    0.08475,
+    0.21524999999999977
+   ],
+   "attack_windows": 1656
+  }
+ },
+ "A_held_out": {
+  "CVE-2015-8562": {
+   "window_auc": 0.5596207087486157,
+   "recording_auc": 0.5252,
+   "paired": 0.51,
+   "recall_any": 0.02,
+   "false_alarm_any": 0.01,
+   "window_auc_ci": [
+    0.5299957016084305,
+    0.5937787073368598
+   ],
+   "recording_auc_ci": [
+    0.4472375,
+    0.606595
+   ],
+   "paired_ci": [
+    0.42,
+    0.61
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.05
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.03
+   ]
+  },
+  "CVE-2016-10033": {
+   "window_auc": 0.4971272876177277,
+   "recording_auc": 0.487,
+   "paired": 0.52,
+   "recall_any": 0.01,
+   "false_alarm_any": 0.01,
+   "window_auc_ci": [
+    0.4629368117139876,
+    0.5313854336496323
+   ],
+   "recording_auc_ci": [
+    0.404075,
+    0.5609399999999999
+   ],
+   "paired_ci": [
+    0.40475,
+    0.61
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.03
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.03
+   ]
+  },
+  "CVE-2016-4029": {
+   "window_auc": 0.5083527255339496,
+   "recording_auc": 0.5823,
+   "paired": 0.56,
+   "recall_any": 0.09,
+   "false_alarm_any": 0.01,
+   "window_auc_ci": [
+    0.48040384693049476,
+    0.5315687857910262
+   ],
+   "recording_auc_ci": [
+    0.500345,
+    0.6687925
+   ],
+   "paired_ci": [
+    0.46,
+    0.67
+   ],
+   "recall_any_ci": [
+    0.04,
+    0.15
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.03
+   ]
+  },
+  "CVE-2016-5487": {
+   "window_auc": 0.5755647840531561,
+   "recording_auc": 0.5861,
+   "paired": 0.55,
+   "recall_any": 0.01,
+   "false_alarm_any": 0.02,
+   "window_auc_ci": [
+    0.5402400724131482,
+    0.6102106866002215
+   ],
+   "recording_auc_ci": [
+    0.49912249999999997,
+    0.667465
+   ],
+   "paired_ci": [
+    0.45475000000000004,
+    0.64
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.03
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.05
+   ]
+  },
+  "CVE-2017-8917": {
+   "window_auc": 0.6166317464230092,
+   "recording_auc": 0.5751,
+   "paired": 0.59,
+   "recall_any": 0.0,
+   "false_alarm_any": 0.02,
+   "window_auc_ci": [
+    0.5848331058332328,
+    0.6438984249027588
+   ],
+   "recording_auc_ci": [
+    0.509235,
+    0.646955
+   ],
+   "paired_ci": [
+    0.51,
+    0.69
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.0
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.05
+   ]
+  },
+  "CVE-2019-17671": {
+   "window_auc": 0.5903,
+   "recording_auc": 0.5824,
+   "paired": 0.55,
+   "recall_any": 0.0,
+   "false_alarm_any": 0.03,
+   "window_auc_ci": [
+    0.5523772916666666,
+    0.6291081249999999
+   ],
+   "recording_auc_ci": [
+    0.4928325,
+    0.6617424999999999
+   ],
+   "paired_ci": [
+    0.45475000000000004,
+    0.64
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.0
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.06
+   ]
+  },
+  "CVE-2019-8341": {
+   "window_auc": 0.5949268018018018,
+   "recording_auc": 0.577,
+   "paired": 0.59,
+   "recall_any": 0.0,
+   "false_alarm_any": 0.02,
+   "window_auc_ci": [
+    0.5509203129853992,
+    0.6424315800365981
+   ],
+   "recording_auc_ci": [
+    0.508275,
+    0.6527725
+   ],
+   "paired_ci": [
+    0.5,
+    0.68
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.0
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.05
+   ]
+  },
+  "CVE-2020-14386": {
+   "window_auc": 0.5351738008500304,
+   "recording_auc": 0.9971,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.24,
+   "window_auc_ci": [
+    0.5127464062777153,
+    0.5560037558036395
+   ],
+   "recording_auc_ci": [
+    0.9933,
+    0.9997
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.15,
+    0.32
+   ]
+  },
+  "CVE-2020-15257": {
+   "window_auc": 0.9999327217125382,
+   "recording_auc": 1.0,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.23,
+   "window_auc_ci": [
+    0.999809676274384,
+    1.0
+   ],
+   "recording_auc_ci": [
+    1.0,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.16,
+    0.31524999999999975
+   ]
+  },
+  "CVE-2021-23132": {
+   "window_auc": 0.5633029801324503,
+   "recording_auc": 0.5677,
+   "paired": 0.56,
+   "recall_any": 0.01,
+   "false_alarm_any": 0.02,
+   "window_auc_ci": [
+    0.5192844444444444,
+    0.5989727247807017
+   ],
+   "recording_auc_ci": [
+    0.49977499999999997,
+    0.6319925
+   ],
+   "paired_ci": [
+    0.47,
+    0.65
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.03
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.05
+   ]
+  },
+  "CVE-2021-25742": {
+   "window_auc": 0.5396944444444445,
+   "recording_auc": 0.5733,
+   "paired": 0.64,
+   "recall_any": 0.02,
+   "false_alarm_any": 0.02,
+   "window_auc_ci": [
+    0.5036666666666666,
+    0.5725554166666667
+   ],
+   "recording_auc_ci": [
+    0.50499,
+    0.6517974999999999
+   ],
+   "paired_ci": [
+    0.55,
+    0.73
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.05
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.05
+   ]
+  },
+  "CVE-2021-25743": {
+   "window_auc": 0.6168323768531803,
+   "recording_auc": 0.9905,
+   "paired": 0.99,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.23,
+   "window_auc_ci": [
+    0.6024246125840067,
+    0.6286160191522236
+   ],
+   "recording_auc_ci": [
+    0.9712,
+    1.0
+   ],
+   "paired_ci": [
+    0.97,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.16,
+    0.31
+   ]
+  },
+  "CVE-2021-30465": {
+   "window_auc": 0.9486736293379994,
+   "recording_auc": 0.9673,
+   "paired": 0.96,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.47,
+   "window_auc_ci": [
+    0.9393084551180879,
+    0.9585551647754446
+   ],
+   "recording_auc_ci": [
+    0.9427,
+    0.9898199999999999
+   ],
+   "paired_ci": [
+    0.92,
+    0.99
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.36,
+    0.56
+   ]
+  },
+  "CVE-2022-1708": {
+   "window_auc": 0.534061654216737,
+   "recording_auc": 0.9993,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.6,
+   "window_auc_ci": [
+    0.515081316336719,
+    0.5532661553674628
+   ],
+   "recording_auc_ci": [
+    0.997895,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.51475,
+    0.69
+   ]
+  },
+  "CVE-2023-23752": {
+   "window_auc": 0.5952104377104377,
+   "recording_auc": 0.6249,
+   "paired": 0.66,
+   "recall_any": 0.03,
+   "false_alarm_any": 0.0,
+   "window_auc_ci": [
+    0.5522549543659949,
+    0.633288661254993
+   ],
+   "recording_auc_ci": [
+    0.545285,
+    0.69491
+   ],
+   "paired_ci": [
+    0.56,
+    0.74
+   ],
+   "recall_any_ci": [
+    0.0,
+    0.07
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "CVE-2024-21626": {
+   "window_auc": 0.9999856658848059,
+   "recording_auc": 1.0,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.07,
+   "window_auc_ci": [
+    0.9999569066752384,
+    1.0
+   ],
+   "recording_auc_ci": [
+    1.0,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.02,
+    0.13
+   ]
+  },
+  "CWE-200": {
+   "window_auc": 0.9901053899427883,
+   "recording_auc": 0.999,
+   "paired": 1.0,
+   "recall_any": 1.0,
+   "false_alarm_any": 0.03,
+   "window_auc_ci": [
+    0.9813386991788094,
+    0.9965277988702784
+   ],
+   "recording_auc_ci": [
+    0.9970475,
+    1.0
+   ],
+   "paired_ci": [
+    1.0,
+    1.0
+   ],
+   "recall_any_ci": [
+    1.0,
+    1.0
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.07
+   ]
+  },
+  "CWE-400": {
+   "window_auc": 0.5364402173913043,
+   "recording_auc": 0.548,
+   "paired": 0.58,
+   "recall_any": 0.1,
+   "false_alarm_any": 0.0,
+   "window_auc_ci": [
+    0.5115804006647596,
+    0.5625348928183398
+   ],
+   "recording_auc_ci": [
+    0.46851,
+    0.637325
+   ],
+   "paired_ci": [
+    0.49,
+    0.67
+   ],
+   "recall_any_ci": [
+    0.04,
+    0.15
+   ],
+   "false_alarm_any_ci": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "A_same_set_summary": {
+  "sets": 18,
+  "median_recording_auc": 0.99025,
+  "median_window_auc": 0.6480148411651885,
+  "above_095": 10,
+  "below_075": 6,
+  "ci_low_above_09": 11,
+  "ci_high_below_075": 5
+ },
+ "A_held_out_summary": {
+  "sets": 18,
+  "median_recording_auc": 0.5842499999999999,
+  "median_window_auc": 0.5829323920265781,
+  "above_095": 7,
+  "below_075": 11,
+  "ci_low_above_09": 7,
+  "ci_high_below_075": 11
+ },
+ "A_same_set_summary_margin_03": {
+  "sets": 19,
+  "median_recording_auc": 1.0,
+  "median_window_auc": 0.7621616073644647,
+  "above_095": 16,
+  "below_075": 0,
+  "ci_low_above_09": 17,
+  "ci_high_below_075": 0
+ },
+ "A_held_out_summary_margin_03": {
+  "sets": 19,
+  "median_recording_auc": 0.9999,
+  "median_window_auc": 0.6275204556020456,
+  "above_095": 13,
+  "below_075": 6,
+  "ci_low_above_09": 13,
+  "ci_high_below_075": 6
+ },
+ "A_helper_removed": {
+  "CVE-2016-4029": {
+   "lead_0.5": {
+    "recording_auc": 1.0,
+    "recording_auc_ci": [
+     1.0,
+     1.0
+    ],
+    "window_auc": 0.5270285055547901
+   },
+   "lead_0.3": {
+    "recording_auc": 1.0,
+    "recording_auc_ci": [
+     1.0,
+     1.0
+    ],
+    "window_auc": 0.5416393246226626
+   },
+   "events_removed_median": 11504.0
+  },
+  "CVE-2017-8917": {
+   "lead_0.5": {
+    "recording_auc": 0.9995,
+    "recording_auc_ci": [
+     0.9969999999999999,
+     1.0
+    ],
+    "window_auc": 0.6823567432622767
+   },
+   "lead_0.3": {
+    "recording_auc": 1.0,
+    "recording_auc_ci": [
+     1.0,
+     1.0
+    ],
+    "window_auc": 0.7621616073644647
+   },
+   "events_removed_median": 11449.0
+  },
+  "CVE-2019-17671": {
+   "lead_0.5": {
+    "recording_auc": 0.992,
+    "recording_auc_ci": [
+     0.9745000000000001,
+     1.0
+    ],
+    "window_auc": 0.7512916666666667
+   },
+   "lead_0.3": {
+    "recording_auc": 0.9995,
+    "recording_auc_ci": [
+     0.9969999999999999,
+     1.0
+    ],
+    "window_auc": 0.8341666666666667
+   },
+   "events_removed_median": 11490.5
+  },
+  "CVE-2019-8341": {
+   "lead_0.5": {
+    "recording_auc": 0.9,
+    "recording_auc_ci": [
+     0.8558,
+     0.9472625
+    ],
+    "window_auc": 0.7812927747300591
+   },
+   "lead_0.3": {
+    "recording_auc": 1.0,
+    "recording_auc_ci": [
+     1.0,
+     1.0
+    ],
+    "window_auc": 0.8690791914733962
+   },
+   "events_removed_median": 11476.0
+  },
+  "CVE-2023-23752": {
+   "lead_0.5": {
+    "recording_auc": 0.9995,
+    "recording_auc_ci": [
+     0.9969999999999999,
+     1.0
+    ],
+    "window_auc": 0.7264754273504274
+   },
+   "lead_0.3": {
+    "recording_auc": 1.0,
+    "recording_auc_ci": [
+     1.0,
+     1.0
+    ],
+    "window_auc": 0.8183008474576271
+   },
+   "events_removed_median": 11445.5
+  }
+ },
+ "A_at_request": {
+  "CVE-2016-4029": {
+   "recordings": 100,
+   "request_offset_median": 6.3698115755,
+   "before": 0.49074999999999996,
+   "at": 0.47400000000000003,
+   "after": 0.5523333333333333,
+   "later": 0.5535
+  },
+  "CWE-400": {
+   "recordings": 100,
+   "request_offset_median": 3.3418322810000003,
+   "before": 0.5370000000000001,
+   "at": 0.5600833333333333,
+   "after": 0.5392916666666666,
+   "later": 0.4241666666666667
+  }
+ },
+ "B_normal_vs_normal": {
+  "Base": {
+   "App1": 0.9994032413285769,
+   "App2": 0.9995273167462765,
+   "Ver1": 0.531443985932241,
+   "Ver2": 0.9960091173388154,
+   "Arch1": 0.9986581589979241,
+   "Arch2": 1.0
+  },
+  "App1": {
+   "Base": 0.9943785018239716,
+   "App2": 0.5751017221446482,
+   "Ver1": 0.992895402609492,
+   "Ver2": 0.9928193925198565,
+   "Arch1": 0.9973033622109114,
+   "Arch2": 1.0
+  },
+  "App2": {
+   "Base": 0.9956601945905638,
+   "App1": 0.5127728230460089,
+   "Ver1": 0.9943968364788373,
+   "Ver2": 0.9958357106036264,
+   "Arch1": 0.9965917451165863,
+   "Arch2": 1.0
+  },
+  "Ver1": {
+   "Base": 0.47594291019207124,
+   "App1": 0.9995336171043346,
+   "App2": 0.999619949551822,
+   "Ver2": 0.9967131110210251,
+   "Arch1": 0.9985805193960232,
+   "Arch2": 1.0
+  },
+  "Ver2": {
+   "Base": 0.9603900250922063,
+   "App1": 0.9904383686420531,
+   "App2": 0.9908634621063115,
+   "Ver1": 0.9612339158896747,
+   "Arch1": 0.9973277605112882,
+   "Arch2": 1.0
+  },
+  "Arch1": {
+   "Base": 0.9803630182195618,
+   "App1": 0.9864311042045153,
+   "App2": 0.9881815258571937,
+   "Ver1": 0.9795639210445976,
+   "Ver2": 0.9900088959956759,
+   "Arch2": 0.9999996872012772
+  },
+  "Arch2": {
+   "Base": 0.9995301509563255,
+   "App1": 0.9999931184280988,
+   "App2": 0.999991554434485,
+   "Ver1": 0.9995398730787902,
+   "Ver2": 0.9998370318654315,
+   "Arch1": 0.9992558518385057
+  }
+ },
+ "B_attack_sets": {
+  "CVE-2015-8562": {
+   "Base": {
+    "preattack_auc": 0.9996086711711711,
+    "attack_auc": 0.9996766568548747,
+    "preattack_windows_flagged": 0.98
+   },
+   "App1": {
+    "preattack_auc": 0.5576482102908278,
+    "attack_auc": 0.5895989766761911,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.5188619267337807,
+     0.6014488954138703
+    ],
+    "attack_auc_ci": [
+     0.5490263497206335,
+     0.6279397676131933
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.4768819910514541,
+    "attack_auc": 0.5255498704232839,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.43476426174496646,
+     0.5154319071588367
+    ],
+    "attack_auc_ci": [
+     0.48866913962068853,
+     0.5712481666750142
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9996812080536913,
+    "attack_auc": 0.9997342016080802,
+    "preattack_windows_flagged": 0.98
+   },
+   "Ver2": {
+    "preattack_auc": 0.9905956375838926,
+    "attack_auc": 0.9922503156355904,
+    "preattack_windows_flagged": 0.905
+   },
+   "Arch1": {
+    "preattack_auc": 0.9884927293064877,
+    "attack_auc": 0.9891936341285136,
+    "preattack_windows_flagged": 0.9
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999972035794183,
+    "attack_auc": 0.9999861563337542,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2016-10033": {
+   "Base": {
+    "preattack_auc": 0.9996537162162162,
+    "attack_auc": 0.9998670152564625,
+    "preattack_windows_flagged": 0.99
+   },
+   "App1": {
+    "preattack_auc": 0.5692953020134228,
+    "attack_auc": 0.6465689746270502,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.5314383389261745,
+     0.6058448685682327
+    ],
+    "attack_auc_ci": [
+     0.6060239682231585,
+     0.6885786426506543
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.5114653243847874,
+    "attack_auc": 0.5543826515125966,
+    "preattack_windows_flagged": 0.0,
+    "preattack_auc_ci": [
+     0.4785034955257271,
+     0.5530618708053692
+    ],
+    "attack_auc_ci": [
+     0.5094406074247041,
+     0.5971653867530162
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9997287472035794,
+    "attack_auc": 0.9998960125009837,
+    "preattack_windows_flagged": 0.99
+   },
+   "Ver2": {
+    "preattack_auc": 0.9905453020134228,
+    "attack_auc": 0.9911020426517374,
+    "preattack_windows_flagged": 0.9
+   },
+   "Arch1": {
+    "preattack_auc": 0.9891778523489932,
+    "attack_auc": 0.9917091048081571,
+    "preattack_windows_flagged": 0.905
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999944071588367,
+    "attack_auc": 0.9999971895270536,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2016-4029": {
+   "Base": {
+    "preattack_auc": 0.999839527027027,
+    "attack_auc": 0.9997250686418027,
+    "preattack_windows_flagged": 0.995
+   },
+   "App1": {
+    "preattack_auc": 0.5498601789709172,
+    "attack_auc": 0.6131476528152292,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.5109753914988814,
+     0.5902058864653243
+    ],
+    "attack_auc_ci": [
+     0.5993931647286503,
+     0.6263576855672303
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.5174468680089486,
+    "attack_auc": 0.5879021013167818,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.48130313199105146,
+     0.5621960989932886
+    ],
+    "attack_auc_ci": [
+     0.5731758250281618,
+     0.6026944297218355
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9998685682326622,
+    "attack_auc": 0.999788403422439,
+    "preattack_windows_flagged": 0.99
+   },
+   "Ver2": {
+    "preattack_auc": 0.9904278523489933,
+    "attack_auc": 0.992034835669034,
+    "preattack_windows_flagged": 0.935
+   },
+   "Arch1": {
+    "preattack_auc": 0.9945357941834452,
+    "attack_auc": 0.9921433467344499,
+    "preattack_windows_flagged": 0.935
+   },
+   "Arch2": {
+    "preattack_auc": 1.0,
+    "attack_auc": 0.9999954787056077,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2016-5487": {
+   "Base": {
+    "preattack_auc": 0.999259572072072,
+    "attack_auc": 0.9998216037819998,
+    "preattack_windows_flagged": 0.97
+   },
+   "App1": {
+    "preattack_auc": 0.5462779642058165,
+    "attack_auc": 0.5871763350831728,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.500048937360179,
+     0.5868280201342282
+    ],
+    "attack_auc_ci": [
+     0.5219515722749052,
+     0.6438531303460981
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.5255173378076062,
+    "attack_auc": 0.5820541785722196,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.4809340044742729,
+     0.5683601789709172
+    ],
+    "attack_auc_ci": [
+     0.5298256307174342,
+     0.6307796572861984
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9994602908277405,
+    "attack_auc": 0.9998837132035351,
+    "preattack_windows_flagged": 0.96
+   },
+   "Ver2": {
+    "preattack_auc": 0.9895805369127517,
+    "attack_auc": 0.990807805612776,
+    "preattack_windows_flagged": 0.895
+   },
+   "Arch1": {
+    "preattack_auc": 0.984065995525727,
+    "attack_auc": 0.9906527565508229,
+    "preattack_windows_flagged": 0.895
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999860178970917,
+    "attack_auc": 0.9999944625335017,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2017-8917": {
+   "Base": {
+    "preattack_auc": 0.9997747747747747,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 1.0
+   },
+   "App1": {
+    "preattack_auc": 0.5857829977628636,
+    "attack_auc": 0.9993736017897091,
+    "preattack_windows_flagged": 0.025,
+    "preattack_auc_ci": [
+     0.5435964765100672,
+     0.631716303131991
+    ],
+    "attack_auc_ci": [
+     0.9989760906040268,
+     0.9997494407158837
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.5048322147651007,
+    "attack_auc": 0.9992393736017897,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.4691442253914989,
+     0.5397077041387024
+    ],
+    "attack_auc_ci": [
+     0.9986628914988814,
+     0.999748322147651
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9998266219239373,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.99
+   },
+   "Ver2": {
+    "preattack_auc": 0.9910794183445191,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.92
+   },
+   "Arch1": {
+    "preattack_auc": 0.9930620805369128,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.92
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999944071588367,
+    "attack_auc": 0.9999944071588367,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2019-17671": {
+   "Base": {
+    "preattack_auc": 0.9994932432432433,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.975
+   },
+   "App1": {
+    "preattack_auc": 0.5573853467561521,
+    "attack_auc": 0.9994071588366891,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.5224807046979866,
+     0.5978129893736018
+    ],
+    "attack_auc_ci": [
+     0.9988907997762864,
+     0.9998322147651006
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.5370413870246085,
+    "attack_auc": 0.9994071588366891,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.5063055788590604,
+     0.5785103467561521
+    ],
+    "attack_auc_ci": [
+     0.9989092561521252,
+     0.9998213087248322
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9995721476510067,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.975
+   },
+   "Ver2": {
+    "preattack_auc": 0.9892114093959732,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.89
+   },
+   "Arch1": {
+    "preattack_auc": 0.9873713646532438,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.89
+   },
+   "Arch2": {
+    "preattack_auc": 0.999991610738255,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2019-5736": {
+   "Base": {
+    "preattack_auc": 0.9998676801801801,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.995
+   },
+   "App1": {
+    "preattack_auc": 0.6304921700223713,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.604670441834452,
+     0.6609589625279643
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.6249552572706936,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.5968311661073825,
+     0.6543976510067114
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.999918903803132,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.995
+   },
+   "Ver2": {
+    "preattack_auc": 0.989326062639821,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.92
+   },
+   "Arch1": {
+    "preattack_auc": 0.9943624161073825,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.925
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999972035794183,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2019-8341": {
+   "Base": {
+    "preattack_auc": 0.9990878378378378,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.965
+   },
+   "App1": {
+    "preattack_auc": 0.544667225950783,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.5092307746085011,
+     0.5826017197986577
+    ],
+    "attack_auc_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.529082774049217,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.4876126258389262,
+     0.570874091163311
+    ],
+    "attack_auc_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9991946308724832,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.95
+   },
+   "Ver2": {
+    "preattack_auc": 0.991826062639821,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.875
+   },
+   "Arch1": {
+    "preattack_auc": 0.9872762863534675,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.875
+   },
+   "Arch2": {
+    "preattack_auc": 0.999991610738255,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2020-14386": {
+   "Base": {
+    "preattack_auc": 0.9997072072072072,
+    "attack_auc": 0.9996881575918984,
+    "preattack_windows_flagged": 0.99
+   },
+   "App1": {
+    "preattack_auc": 0.7033724832214765,
+    "attack_auc": 0.6658111558810562,
+    "preattack_windows_flagged": 0.31,
+    "preattack_auc_ci": [
+     0.6553026426174496,
+     0.7440976649888142
+    ],
+    "attack_auc_ci": [
+     0.6561089142065059,
+     0.6755773395620229
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.6686633109619686,
+    "attack_auc": 0.6411197317069188,
+    "preattack_windows_flagged": 0.31,
+    "preattack_auc_ci": [
+     0.6106977768456375,
+     0.7244611996644296
+    ],
+    "attack_auc_ci": [
+     0.6290439440494454,
+     0.6524577515770702
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.999765100671141,
+    "attack_auc": 0.9997438315452571,
+    "preattack_windows_flagged": 0.985
+   },
+   "Ver2": {
+    "preattack_auc": 0.9957774049217002,
+    "attack_auc": 0.9932028609219615,
+    "preattack_windows_flagged": 0.945
+   },
+   "Arch1": {
+    "preattack_auc": 0.993238255033557,
+    "attack_auc": 0.9929119923578112,
+    "preattack_windows_flagged": 0.945
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999944071588367,
+    "attack_auc": 0.9999951521905975,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2020-15257": {
+   "Base": {
+    "preattack_auc": 0.9952336711711711,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.87
+   },
+   "App1": {
+    "preattack_auc": 0.981403803131991,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.655,
+    "preattack_auc_ci": [
+     0.9734828719239373,
+     0.9877448266219239
+    ],
+    "attack_auc_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.9683249440715883,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.65,
+    "preattack_auc_ci": [
+     0.9595873182326622,
+     0.9776124161073826
+    ],
+    "attack_auc_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9950027964205816,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.855
+   },
+   "Ver2": {
+    "preattack_auc": 0.9979278523489933,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.89
+   },
+   "Arch1": {
+    "preattack_auc": 0.9537332214765101,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.875
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999272930648769,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2021-23132": {
+   "Base": {
+    "preattack_auc": 0.9992483108108108,
+    "attack_auc": 0.9992585407189367,
+    "preattack_windows_flagged": 0.96
+   },
+   "App1": {
+    "preattack_auc": 0.5144910514541386,
+    "attack_auc": 0.6308503333554832,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.48309584731543626,
+     0.5509279222595078
+    ],
+    "attack_auc_ci": [
+     0.5700385906040268,
+     0.6720413345883954
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.49542225950783,
+    "attack_auc": 0.5773362571156444,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.46428782158836684,
+     0.5284317673378076
+    ],
+    "attack_auc_ci": [
+     0.5220265577707593,
+     0.6416777805769761
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9994491051454139,
+    "attack_auc": 0.9994019536181806,
+    "preattack_windows_flagged": 0.96
+   },
+   "Ver2": {
+    "preattack_auc": 0.9855229306487696,
+    "attack_auc": 0.9921534099718696,
+    "preattack_windows_flagged": 0.85
+   },
+   "Arch1": {
+    "preattack_auc": 0.9793791946308725,
+    "attack_auc": 0.9883657828870135,
+    "preattack_windows_flagged": 0.85
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999972035794183,
+    "attack_auc": 0.9999944625335017,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2021-25742": {
+   "Base": {
+    "preattack_auc": 0.997035472972973,
+    "attack_auc": 0.9980292792792793,
+    "preattack_windows_flagged": 0.955
+   },
+   "App1": {
+    "preattack_auc": 0.8282074944071588,
+    "attack_auc": 0.892930648769575,
+    "preattack_windows_flagged": 0.015,
+    "preattack_auc_ci": [
+     0.8082289569351231,
+     0.8473998881431768
+    ],
+    "attack_auc_ci": [
+     0.8622235738255034,
+     0.920302572706935
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.7878775167785235,
+    "attack_auc": 0.8777852348993289,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.7710730564876958,
+     0.8032570609619687
+    ],
+    "attack_auc_ci": [
+     0.843405341163311,
+     0.9008118008948546
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9961828859060403,
+    "attack_auc": 0.9969854586129754,
+    "preattack_windows_flagged": 0.955
+   },
+   "Ver2": {
+    "preattack_auc": 0.9994071588366891,
+    "attack_auc": 0.9991946308724832,
+    "preattack_windows_flagged": 0.965
+   },
+   "Arch1": {
+    "preattack_auc": 0.984505033557047,
+    "attack_auc": 0.9888031319910514,
+    "preattack_windows_flagged": 0.955
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999804250559284,
+    "attack_auc": 0.9999776286353468,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2021-25743": {
+   "Base": {
+    "preattack_auc": 0.9995298423423423,
+    "attack_auc": 0.9997659730585223,
+    "preattack_windows_flagged": 0.99
+   },
+   "App1": {
+    "preattack_auc": 0.8049748322147651,
+    "attack_auc": 0.8997316743552912,
+    "preattack_windows_flagged": 0.495,
+    "preattack_auc_ci": [
+     0.7808996085011186,
+     0.8277646812080537
+    ],
+    "attack_auc_ci": [
+     0.8872260725527841,
+     0.9108945157519933
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.8442897091722595,
+    "attack_auc": 0.8878522999691147,
+    "preattack_windows_flagged": 0.49,
+    "preattack_auc_ci": [
+     0.8222149049217002,
+     0.8624440715883669
+    ],
+    "attack_auc_ci": [
+     0.8760516266022619,
+     0.8988103052655924
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9995497762863534,
+    "attack_auc": 0.9998145252090472,
+    "preattack_windows_flagged": 0.97
+   },
+   "Ver2": {
+    "preattack_auc": 0.98542225950783,
+    "attack_auc": 0.9974025358570978,
+    "preattack_windows_flagged": 0.905
+   },
+   "Arch1": {
+    "preattack_auc": 0.9878355704697986,
+    "attack_auc": 0.995829268412254,
+    "preattack_windows_flagged": 0.905
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999972035794183,
+    "attack_auc": 0.9999955061173998,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2021-30465": {
+   "Base": {
+    "preattack_auc": 0.9999296171171171,
+    "attack_auc": 0.9999996911338107,
+    "preattack_windows_flagged": 1.0
+   },
+   "App1": {
+    "preattack_auc": 0.7028187919463087,
+    "attack_auc": 0.9954204969805407,
+    "preattack_windows_flagged": 0.4,
+    "preattack_auc_ci": [
+     0.6474598713646533,
+     0.7490934004474272
+    ],
+    "attack_auc_ci": [
+     0.9912421767701001,
+     0.9990935624680457
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.689756711409396,
+    "attack_auc": 0.9948771661138253,
+    "preattack_windows_flagged": 0.395,
+    "preattack_auc_ci": [
+     0.6440341862416107,
+     0.7450568372483222
+    ],
+    "attack_auc_ci": [
+     0.9904823162706501,
+     0.9986843065539394
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9999440715883668,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.995
+   },
+   "Ver2": {
+    "preattack_auc": 0.9979194630872483,
+    "attack_auc": 0.9999846603369081,
+    "preattack_windows_flagged": 0.98
+   },
+   "Arch1": {
+    "preattack_auc": 0.9980956375838926,
+    "attack_auc": 0.9999920233751922,
+    "preattack_windows_flagged": 0.98
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999972035794183,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2022-1708": {
+   "Base": {
+    "preattack_auc": 0.9996875,
+    "attack_auc": 0.9999535358529261,
+    "preattack_windows_flagged": 0.995
+   },
+   "App1": {
+    "preattack_auc": 0.9998098434004474,
+    "attack_auc": 0.9999058765755443,
+    "preattack_windows_flagged": 0.99,
+    "preattack_auc_ci": [
+     0.9994818931767339,
+     1.0
+    ],
+    "attack_auc_ci": [
+     0.9998251638346645,
+     0.9999788617163613
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.9993288590604027,
+    "attack_auc": 0.9999224732180207,
+    "preattack_windows_flagged": 0.99,
+    "preattack_auc_ci": [
+     0.99748322147651,
+     1.0
+    ],
+    "attack_auc_ci": [
+     0.9998581436124498,
+     0.9999814412973597
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9997930648769575,
+    "attack_auc": 0.9999281569996908,
+    "preattack_windows_flagged": 0.995
+   },
+   "Ver2": {
+    "preattack_auc": 0.999910514541387,
+    "attack_auc": 0.9999429348320329,
+    "preattack_windows_flagged": 0.995
+   },
+   "Arch1": {
+    "preattack_auc": 0.9965855704697987,
+    "attack_auc": 0.9994782288426911,
+    "preattack_windows_flagged": 0.99
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999972035794183,
+    "attack_auc": 0.9999995452974664,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2023-23752": {
+   "Base": {
+    "preattack_auc": 0.9996903153153153,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.985
+   },
+   "App1": {
+    "preattack_auc": 0.5403104026845638,
+    "attack_auc": 0.9995206136145733,
+    "preattack_windows_flagged": 0.05,
+    "preattack_auc_ci": [
+     0.4995074105145414,
+     0.5812764960850112
+    ],
+    "attack_auc_ci": [
+     0.9991774063808045,
+     0.999802838225657
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.5043540268456376,
+    "attack_auc": 0.9990298132675889,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.46705837527964206,
+     0.5428447287472036
+    ],
+    "attack_auc_ci": [
+     0.9981891235183619,
+     0.9998101299440122
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9997259507829978,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.985
+   },
+   "Ver2": {
+    "preattack_auc": 0.9885570469798658,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.885
+   },
+   "Arch1": {
+    "preattack_auc": 0.987564317673378,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.9
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999888143176734,
+    "attack_auc": 0.9999942930192212,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2024-1086": {
+   "Base": {
+    "preattack_auc": 0.9974915540540541,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.93
+   },
+   "App1": {
+    "preattack_auc": 0.9863562639821029,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.69,
+    "preattack_auc_ci": [
+     0.9814177153243847,
+     0.9900536213646532
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.9780257270693512,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.69,
+    "preattack_auc_ci": [
+     0.9712518176733781,
+     0.9860495665548098
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9969239373601789,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.92
+   },
+   "Ver2": {
+    "preattack_auc": 0.9982326621923937,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.91
+   },
+   "Arch1": {
+    "preattack_auc": 0.9501118568232663,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 0.705
+   },
+   "Arch2": {
+    "preattack_auc": 0.999829418344519,
+    "attack_auc": NaN,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CVE-2024-21626": {
+   "Base": {
+    "preattack_auc": 0.995838963963964,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.91
+   },
+   "App1": {
+    "preattack_auc": 0.9852544742729307,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.73,
+    "preattack_auc_ci": [
+     0.9808552153243848,
+     0.990162192393736
+    ],
+    "attack_auc_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.9716275167785234,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.73,
+    "preattack_auc_ci": [
+     0.9623864653243848,
+     0.9800311800894854
+    ],
+    "attack_auc_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9957410514541387,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.89
+   },
+   "Ver2": {
+    "preattack_auc": 0.998506711409396,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.93
+   },
+   "Arch1": {
+    "preattack_auc": 0.9616303131991052,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 0.89
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999524608501118,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CWE-200": {
+   "Base": {
+    "preattack_auc": 0.9997663288288289,
+    "attack_auc": 0.9999709476060827,
+    "preattack_windows_flagged": 1.0
+   },
+   "App1": {
+    "preattack_auc": 0.5713115212527964,
+    "attack_auc": 0.9945143435076321,
+    "preattack_windows_flagged": 0.01,
+    "preattack_auc_ci": [
+     0.5344392477628636,
+     0.608814946868009
+    ],
+    "attack_auc_ci": [
+     0.9926289606760317,
+     0.995959719078503
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.5599412751677852,
+    "attack_auc": 0.9952302821430338,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.5258123601789708,
+     0.595899678411633
+    ],
+    "attack_auc_ci": [
+     0.9927825166976983,
+     0.9965492847457381
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.9998489932885906,
+    "attack_auc": 0.999994503350208,
+    "preattack_windows_flagged": 0.99
+   },
+   "Ver2": {
+    "preattack_auc": 0.9912835570469799,
+    "attack_auc": 0.9999134277657767,
+    "preattack_windows_flagged": 0.93
+   },
+   "Arch1": {
+    "preattack_auc": 0.9923573825503356,
+    "attack_auc": 0.9999477818269764,
+    "preattack_windows_flagged": 0.93
+   },
+   "Arch2": {
+    "preattack_auc": 0.999991610738255,
+    "attack_auc": 1.0,
+    "preattack_windows_flagged": 1.0
+   }
+  },
+  "CWE-400": {
+   "Base": {
+    "preattack_auc": 0.9992539414414414,
+    "attack_auc": 0.9995876157847989,
+    "preattack_windows_flagged": 0.955
+   },
+   "App1": {
+    "preattack_auc": 0.522913870246085,
+    "attack_auc": 0.5565988523735003,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.49069484060402685,
+     0.5614041526845637
+    ],
+    "attack_auc_ci": [
+     0.540741084067343,
+     0.5764811639333492
+    ]
+   },
+   "App2": {
+    "preattack_auc": 0.47640380313199104,
+    "attack_auc": 0.527155475732846,
+    "preattack_windows_flagged": 0.005,
+    "preattack_auc_ci": [
+     0.4429327460850112,
+     0.514459451901566
+    ],
+    "attack_auc_ci": [
+     0.5073922900092382,
+     0.5453794554566432
+    ]
+   },
+   "Ver1": {
+    "preattack_auc": 0.999423937360179,
+    "attack_auc": 0.9996507756456712,
+    "preattack_windows_flagged": 0.955
+   },
+   "Ver2": {
+    "preattack_auc": 0.9919099552572707,
+    "attack_auc": 0.9939240213840838,
+    "preattack_windows_flagged": 0.91
+   },
+   "Arch1": {
+    "preattack_auc": 0.9860934004474273,
+    "attack_auc": 0.9893648492996258,
+    "preattack_windows_flagged": 0.91
+   },
+   "Arch2": {
+    "preattack_auc": 0.9999944071588367,
+    "attack_auc": 0.9999842455178498,
+    "preattack_windows_flagged": 1.0
+   }
+  }
+ },
+ "B_summary": {
+  "attack_sets": 20,
+  "min_preattack_auc_vs_wordpress_normals": 0.9501118568232663,
+  "sets_like_app_normals": [
+   "CVE-2015-8562",
+   "CVE-2016-10033",
+   "CVE-2016-4029",
+   "CVE-2016-5487",
+   "CVE-2017-8917",
+   "CVE-2019-17671",
+   "CVE-2019-5736",
+   "CVE-2019-8341",
+   "CVE-2021-23132",
+   "CVE-2023-23752",
+   "CWE-200",
+   "CWE-400"
+  ],
+  "n_like": 12,
+  "attack_auc_app2_of_those": {
+   "CVE-2015-8562": 0.5255498704232839,
+   "CVE-2016-10033": 0.5543826515125966,
+   "CVE-2016-4029": 0.5879021013167818,
+   "CVE-2016-5487": 0.5820541785722196,
+   "CVE-2017-8917": 0.9992393736017897,
+   "CVE-2019-17671": 0.9994071588366891,
+   "CVE-2019-5736": NaN,
+   "CVE-2019-8341": 1.0,
+   "CVE-2021-23132": 0.5773362571156444,
+   "CVE-2023-23752": 0.9990298132675889,
+   "CWE-200": 0.9952302821430338,
+   "CWE-400": 0.527155475732846
+  },
+  "n_like_attack_above_095": 5,
+  "n_like_with_attack_windows": 11
+ },
+ "B_newfstatat_per_10k": {
+  "Base": {
+   "event": 0.0,
+   "generic syscall": 982.6436039613467
+  },
+  "App1": {
+   "event": 1262.6967011025058,
+   "generic syscall": 0.0
+  },
+  "App2": {
+   "event": 2153.6888624233816,
+   "generic syscall": 0.0
+  },
+  "Ver1": {
+   "event": 0.0,
+   "generic syscall": 991.0045088542977
+  },
+  "Ver2": {
+   "event": 0.0,
+   "generic syscall": 878.2899104837231
+  },
+  "Arch1": {
+   "event": 0.0,
+   "generic syscall": 3899.159349486571
+  },
+  "Arch2": {
+   "event": 0.0,
+   "generic syscall": 321.8339469439434
+  },
+  "pre-attack windows, all attack sets": {
+   "event": 1308.001722471995,
+   "generic syscall": 0.0
+  }
+ },
+ "B_merged_by_name": {
+  "CVE-2015-8562": {
+   "Base": {
+    "preattack_auc": 0.9922578828828829,
+    "attack_auc": 0.9906230487913656
+   },
+   "App1": {
+    "preattack_auc": 0.5463562639821029,
+    "attack_auc": 0.58009945289831
+   },
+   "App2": {
+    "preattack_auc": 0.48149888143176733,
+    "attack_auc": 0.5182570270449863
+   },
+   "Ver1": {
+    "preattack_auc": 0.9926286353467562,
+    "attack_auc": 0.991450151726582
+   },
+   "Ver2": {
+    "preattack_auc": 0.6756291946308725,
+    "attack_auc": 0.6942958557600727
+   },
+   "Arch1": {
+    "preattack_auc": 0.9558892617449665,
+    "attack_auc": 0.9570181850399805
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993819910514541,
+    "attack_auc": 0.9993548851529448
+   }
+  },
+  "CVE-2016-10033": {
+   "Base": {
+    "preattack_auc": 0.9921565315315315,
+    "attack_auc": 0.9943410747430848
+   },
+   "App1": {
+    "preattack_auc": 0.5605704697986578,
+    "attack_auc": 0.6340848537991973
+   },
+   "App2": {
+    "preattack_auc": 0.5057102908277404,
+    "attack_auc": 0.5669342236911628
+   },
+   "Ver1": {
+    "preattack_auc": 0.992564317673378,
+    "attack_auc": 0.9948090564680224
+   },
+   "Ver2": {
+    "preattack_auc": 0.6898154362416108,
+    "attack_auc": 0.7462339662518409
+   },
+   "Arch1": {
+    "preattack_auc": 0.9635850111856823,
+    "attack_auc": 0.9686857104313514
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993791946308724,
+    "attack_auc": 0.9994013692624195
+   }
+  },
+  "CVE-2016-4029": {
+   "Base": {
+    "preattack_auc": 0.9938203828828829,
+    "attack_auc": 0.9937093520359487
+   },
+   "App1": {
+    "preattack_auc": 0.5402768456375839,
+    "attack_auc": 0.6046616353702668
+   },
+   "App2": {
+    "preattack_auc": 0.5108724832214765,
+    "attack_auc": 0.5849998824463458
+   },
+   "Ver1": {
+    "preattack_auc": 0.9942897091722596,
+    "attack_auc": 0.994665324746491
+   },
+   "Ver2": {
+    "preattack_auc": 0.6591778523489933,
+    "attack_auc": 0.7093436165652992
+   },
+   "Arch1": {
+    "preattack_auc": 0.9666946308724832,
+    "attack_auc": 0.9721180817413856
+   },
+   "Arch2": {
+    "preattack_auc": 0.9994043624161074,
+    "attack_auc": 0.9994239870944173
+   }
+  },
+  "CVE-2016-5487": {
+   "Base": {
+    "preattack_auc": 0.990106981981982,
+    "attack_auc": 0.9945143162964946
+   },
+   "App1": {
+    "preattack_auc": 0.5403551454138702,
+    "attack_auc": 0.5794626442510022
+   },
+   "App2": {
+    "preattack_auc": 0.5278076062639822,
+    "attack_auc": 0.5683434115223603
+   },
+   "Ver1": {
+    "preattack_auc": 0.9908109619686801,
+    "attack_auc": 0.9946951070946021
+   },
+   "Ver2": {
+    "preattack_auc": 0.6906767337807607,
+    "attack_auc": 0.7176667331162646
+   },
+   "Arch1": {
+    "preattack_auc": 0.9467785234899329,
+    "attack_auc": 0.9694940970607128
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993680089485458,
+    "attack_auc": 0.9993798037521873
+   }
+  },
+  "CVE-2017-8917": {
+   "Base": {
+    "preattack_auc": 0.9919847972972973,
+    "attack_auc": 0.999786036036036
+   },
+   "App1": {
+    "preattack_auc": 0.5747958612975391,
+    "attack_auc": 0.9998042505592841
+   },
+   "App2": {
+    "preattack_auc": 0.5238282997762863,
+    "attack_auc": 0.9999552572706936
+   },
+   "Ver1": {
+    "preattack_auc": 0.9927572706935123,
+    "attack_auc": 1.0
+   },
+   "Ver2": {
+    "preattack_auc": 0.6842980984340045,
+    "attack_auc": 1.0
+   },
+   "Arch1": {
+    "preattack_auc": 0.9676426174496644,
+    "attack_auc": 0.9999440715883668
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993819910514541,
+    "attack_auc": 0.9993400447427293
+   }
+  },
+  "CVE-2019-17671": {
+   "Base": {
+    "preattack_auc": 0.9914161036036035,
+    "attack_auc": 0.999847972972973
+   },
+   "App1": {
+    "preattack_auc": 0.5513982102908277,
+    "attack_auc": 0.9998434004474273
+   },
+   "App2": {
+    "preattack_auc": 0.5447958612975391,
+    "attack_auc": 0.9999944071588367
+   },
+   "Ver1": {
+    "preattack_auc": 0.9916414988814317,
+    "attack_auc": 1.0
+   },
+   "Ver2": {
+    "preattack_auc": 0.697743288590604,
+    "attack_auc": 1.0
+   },
+   "Arch1": {
+    "preattack_auc": 0.9604949664429531,
+    "attack_auc": 1.0
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993987695749441,
+    "attack_auc": 0.9994071588366891
+   }
+  },
+  "CVE-2019-5736": {
+   "Base": {
+    "preattack_auc": 0.9933896396396397,
+    "attack_auc": NaN
+   },
+   "App1": {
+    "preattack_auc": 0.6178215883668904,
+    "attack_auc": NaN
+   },
+   "App2": {
+    "preattack_auc": 0.5891974272930649,
+    "attack_auc": NaN
+   },
+   "Ver1": {
+    "preattack_auc": 0.9940855704697986,
+    "attack_auc": NaN
+   },
+   "Ver2": {
+    "preattack_auc": 0.6945525727069352,
+    "attack_auc": NaN
+   },
+   "Arch1": {
+    "preattack_auc": 0.9661269574944071,
+    "attack_auc": NaN
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993791946308724,
+    "attack_auc": NaN
+   }
+  },
+  "CVE-2019-8341": {
+   "Base": {
+    "preattack_auc": 0.9908924549549549,
+    "attack_auc": 0.9999882695195195
+   },
+   "App1": {
+    "preattack_auc": 0.5433585011185682,
+    "attack_auc": 1.0
+   },
+   "App2": {
+    "preattack_auc": 0.5310346756152126,
+    "attack_auc": 1.0
+   },
+   "Ver1": {
+    "preattack_auc": 0.9916107382550335,
+    "attack_auc": 1.0
+   },
+   "Ver2": {
+    "preattack_auc": 0.6757941834451902,
+    "attack_auc": 1.0
+   },
+   "Arch1": {
+    "preattack_auc": 0.9572790827740493,
+    "attack_auc": 1.0
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993987695749441,
+    "attack_auc": 0.9999417412378822
+   }
+  },
+  "CVE-2020-14386": {
+   "Base": {
+    "preattack_auc": 0.9951351351351352,
+    "attack_auc": 0.9935073074899717
+   },
+   "App1": {
+    "preattack_auc": 0.6939513422818792,
+    "attack_auc": 0.6582567379447738
+   },
+   "App2": {
+    "preattack_auc": 0.6657326621923937,
+    "attack_auc": 0.6325360472901256
+   },
+   "Ver1": {
+    "preattack_auc": 0.9956236017897092,
+    "attack_auc": 0.9941895177093029
+   },
+   "Ver2": {
+    "preattack_auc": 0.783643736017897,
+    "attack_auc": 0.7487375283724425
+   },
+   "Arch1": {
+    "preattack_auc": 0.9765659955257271,
+    "attack_auc": 0.9730022942895867
+   },
+   "Arch2": {
+    "preattack_auc": 0.9994882550335571,
+    "attack_auc": 0.9994897042734205
+   }
+  },
+  "CVE-2020-15257": {
+   "Base": {
+    "preattack_auc": 0.9895917792792793,
+    "attack_auc": 1.0
+   },
+   "App1": {
+    "preattack_auc": 0.9780620805369128,
+    "attack_auc": 1.0
+   },
+   "App2": {
+    "preattack_auc": 0.9703439597315436,
+    "attack_auc": 1.0
+   },
+   "Ver1": {
+    "preattack_auc": 0.9879977628635347,
+    "attack_auc": 1.0
+   },
+   "Ver2": {
+    "preattack_auc": 0.9898993288590604,
+    "attack_auc": 1.0
+   },
+   "Arch1": {
+    "preattack_auc": 0.8582522371364654,
+    "attack_auc": 1.0
+   },
+   "Arch2": {
+    "preattack_auc": 0.999326062639821,
+    "attack_auc": 0.9997098054113377
+   }
+  },
+  "CVE-2021-23132": {
+   "Base": {
+    "preattack_auc": 0.9904222972972972,
+    "attack_auc": 0.9938843546516813
+   },
+   "App1": {
+    "preattack_auc": 0.5120357941834451,
+    "attack_auc": 0.6231200301238178
+   },
+   "App2": {
+    "preattack_auc": 0.5013087248322148,
+    "attack_auc": 0.5853877334042129
+   },
+   "Ver1": {
+    "preattack_auc": 0.9912639821029082,
+    "attack_auc": 0.9945511329656456
+   },
+   "Ver2": {
+    "preattack_auc": 0.7022035794183445,
+    "attack_auc": 0.7170409994019536
+   },
+   "Arch1": {
+    "preattack_auc": 0.9476258389261745,
+    "attack_auc": 0.9666367643475757
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993931767337808,
+    "attack_auc": 0.9994296409506722
+   }
+  },
+  "CVE-2021-25742": {
+   "Base": {
+    "preattack_auc": 0.5920495495495496,
+    "attack_auc": 0.7751801801801802
+   },
+   "App1": {
+    "preattack_auc": 0.8065967561521252,
+    "attack_auc": 0.8838310961968681
+   },
+   "App2": {
+    "preattack_auc": 0.7770469798657718,
+    "attack_auc": 0.8692337807606264
+   },
+   "Ver1": {
+    "preattack_auc": 0.5685570469798658,
+    "attack_auc": 0.7704418344519016
+   },
+   "Ver2": {
+    "preattack_auc": 0.9531040268456376,
+    "attack_auc": 0.9702348993288591
+   },
+   "Arch1": {
+    "preattack_auc": 0.9620637583892617,
+    "attack_auc": 0.9590771812080537
+   },
+   "Arch2": {
+    "preattack_auc": 0.999163870246085,
+    "attack_auc": 0.9991946308724832
+   }
+  },
+  "CVE-2021-25743": {
+   "Base": {
+    "preattack_auc": 0.9964527027027027,
+    "attack_auc": 0.996772155647247
+   },
+   "App1": {
+    "preattack_auc": 0.7985011185682327,
+    "attack_auc": 0.8989448363654785
+   },
+   "App2": {
+    "preattack_auc": 0.8258529082774049,
+    "attack_auc": 0.8884369132419196
+   },
+   "Ver1": {
+    "preattack_auc": 0.9965492170022371,
+    "attack_auc": 0.9972885546529661
+   },
+   "Ver2": {
+    "preattack_auc": 0.9067002237136466,
+    "attack_auc": 0.9343402898635984
+   },
+   "Arch1": {
+    "preattack_auc": 0.978076062639821,
+    "attack_auc": 0.9906711082568148
+   },
+   "Arch2": {
+    "preattack_auc": 0.9997315436241611,
+    "attack_auc": 0.9995783921051471
+   }
+  },
+  "CVE-2021-30465": {
+   "Base": {
+    "preattack_auc": 0.9963344594594594,
+    "attack_auc": 0.9998316679268408
+   },
+   "App1": {
+    "preattack_auc": 0.6971196868008949,
+    "attack_auc": 0.9956159242883317
+   },
+   "App2": {
+    "preattack_auc": 0.654667225950783,
+    "attack_auc": 0.9947274510020482
+   },
+   "Ver1": {
+    "preattack_auc": 0.9965771812080537,
+    "attack_auc": 0.9998306501194653
+   },
+   "Ver2": {
+    "preattack_auc": 0.7502488814317674,
+    "attack_auc": 0.9959757927844679
+   },
+   "Arch1": {
+    "preattack_auc": 0.9845749440715884,
+    "attack_auc": 0.9997223520980364
+   },
+   "Arch2": {
+    "preattack_auc": 0.9994043624161074,
+    "attack_auc": 0.9999552081837716
+   }
+  },
+  "CVE-2022-1708": {
+   "Base": {
+    "preattack_auc": 0.9998338963963964,
+    "attack_auc": 0.9999528491906541
+   },
+   "App1": {
+    "preattack_auc": 0.9997035794183445,
+    "attack_auc": 0.9998865517178662
+   },
+   "App2": {
+    "preattack_auc": 0.9993008948545862,
+    "attack_auc": 0.9998967825248722
+   },
+   "Ver1": {
+    "preattack_auc": 0.9998098434004474,
+    "attack_auc": 0.9999320219712264
+   },
+   "Ver2": {
+    "preattack_auc": 0.9999804250559284,
+    "attack_auc": 0.9999802204397883
+   },
+   "Arch1": {
+    "preattack_auc": 0.8053048098434005,
+    "attack_auc": 0.7381922846074098
+   },
+   "Arch2": {
+    "preattack_auc": 0.9990044742729306,
+    "attack_auc": 0.9988964369509467
+   }
+  },
+  "CVE-2023-23752": {
+   "Base": {
+    "preattack_auc": 0.994625563063063,
+    "attack_auc": 0.9999540356683214
+   },
+   "App1": {
+    "preattack_auc": 0.5320749440715884,
+    "attack_auc": 0.9998630324613067
+   },
+   "App2": {
+    "preattack_auc": 0.5001118568232662,
+    "attack_auc": 0.9998402045381911
+   },
+   "Ver1": {
+    "preattack_auc": 0.9950727069351231,
+    "attack_auc": 1.0
+   },
+   "Ver2": {
+    "preattack_auc": 0.6650251677852349,
+    "attack_auc": 1.0
+   },
+   "Arch1": {
+    "preattack_auc": 0.9586213646532439,
+    "attack_auc": 0.9999657581153266
+   },
+   "Arch2": {
+    "preattack_auc": 0.9994127516778524,
+    "attack_auc": 0.99943500890289
+   }
+  },
+  "CVE-2024-1086": {
+   "Base": {
+    "preattack_auc": 0.9907066441441441,
+    "attack_auc": NaN
+   },
+   "App1": {
+    "preattack_auc": 0.9824440715883669,
+    "attack_auc": NaN
+   },
+   "App2": {
+    "preattack_auc": 0.9782270693512304,
+    "attack_auc": NaN
+   },
+   "Ver1": {
+    "preattack_auc": 0.9898657718120806,
+    "attack_auc": NaN
+   },
+   "Ver2": {
+    "preattack_auc": 0.9921196868008949,
+    "attack_auc": NaN
+   },
+   "Arch1": {
+    "preattack_auc": 0.915763422818792,
+    "attack_auc": NaN
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993148769574944,
+    "attack_auc": NaN
+   }
+  },
+  "CVE-2024-21626": {
+   "Base": {
+    "preattack_auc": 0.9909712837837837,
+    "attack_auc": 1.0
+   },
+   "App1": {
+    "preattack_auc": 0.9834815436241611,
+    "attack_auc": 1.0
+   },
+   "App2": {
+    "preattack_auc": 0.9736381431767338,
+    "attack_auc": 1.0
+   },
+   "Ver1": {
+    "preattack_auc": 0.9894099552572707,
+    "attack_auc": 1.0
+   },
+   "Ver2": {
+    "preattack_auc": 0.9929278523489933,
+    "attack_auc": 1.0
+   },
+   "Arch1": {
+    "preattack_auc": 0.8742421700223714,
+    "attack_auc": 1.0
+   },
+   "Arch2": {
+    "preattack_auc": 0.999342841163311,
+    "attack_auc": 1.0
+   }
+  },
+  "CWE-200": {
+   "Base": {
+    "preattack_auc": 0.9909487612612613,
+    "attack_auc": 0.9993691480177966
+   },
+   "App1": {
+    "preattack_auc": 0.5618120805369128,
+    "attack_auc": 0.9939990325896366
+   },
+   "App2": {
+    "preattack_auc": 0.5468400447427293,
+    "attack_auc": 0.9958500294070763
+   },
+   "Ver1": {
+    "preattack_auc": 0.9921616331096197,
+    "attack_auc": 0.9995575196917479
+   },
+   "Ver2": {
+    "preattack_auc": 0.6520246085011185,
+    "attack_auc": 0.9973574856125191
+   },
+   "Arch1": {
+    "preattack_auc": 0.9641974272930649,
+    "attack_auc": 0.9992400881662626
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993847874720357,
+    "attack_auc": 0.9996317244639392
+   }
+  },
+  "CWE-400": {
+   "Base": {
+    "preattack_auc": 0.9897381756756757,
+    "attack_auc": 0.9901997067490025
+   },
+   "App1": {
+    "preattack_auc": 0.5154194630872483,
+    "attack_auc": 0.5468888398749444
+   },
+   "App2": {
+    "preattack_auc": 0.5040156599552573,
+    "attack_auc": 0.5313470432338
+   },
+   "Ver1": {
+    "preattack_auc": 0.9907326621923938,
+    "attack_auc": 0.9908851568271173
+   },
+   "Ver2": {
+    "preattack_auc": 0.685852908277405,
+    "attack_auc": 0.6642317239254568
+   },
+   "Arch1": {
+    "preattack_auc": 0.9543791946308725,
+    "attack_auc": 0.9602715722623086
+   },
+   "Arch2": {
+    "preattack_auc": 0.9993708053691275,
+    "attack_auc": 0.9993645692199431
+   }
+  }
+ },
+ "B_merged_normal_vs_normal": {
+  "Base": {
+   "App1": 0.9909642234516396,
+   "App2": 0.9916447487756213,
+   "Ver1": 0.5344643091077654,
+   "Ver2": 0.995515649878066,
+   "Arch1": 0.9988077423060645,
+   "Arch2": 1.0
+  },
+  "App1": {
+   "Base": 0.8166347975492271,
+   "App2": 0.5645863674809443,
+   "Ver1": 0.835604252060718,
+   "Ver2": 0.8519686300416898,
+   "Arch1": 0.9954650441171319,
+   "Arch2": 1.0
+  },
+  "App2": {
+   "Base": 0.7989266531632303,
+   "App1": 0.5070110705723967,
+   "Ver1": 0.816377452967584,
+   "Ver2": 0.8467574033201708,
+   "Arch1": 0.9946323739170908,
+   "Arch2": 1.0
+  },
+  "Ver1": {
+   "Base": 0.47502934981961825,
+   "App1": 0.9917927871116917,
+   "App2": 0.9925897982573357,
+   "Ver2": 0.9961269262145349,
+   "Arch1": 0.9986681030384017,
+   "Arch2": 1.0
+  },
+  "Ver2": {
+   "Base": 0.9616543976862769,
+   "App1": 0.6671061488721729,
+   "App2": 0.6955933541532163,
+   "Ver1": 0.9633997342462052,
+   "Arch1": 0.9978263616754,
+   "Arch2": 1.0
+  },
+  "Arch1": {
+   "Base": 0.9733855079912127,
+   "App1": 0.9559992292639471,
+   "App2": 0.9605132276323889,
+   "Ver1": 0.9732344388891391,
+   "Ver2": 0.9844382635416823,
+   "Arch2": 1.0
+  },
+  "Arch2": {
+   "Base": 0.9992788509986497,
+   "App1": 0.9993956728675886,
+   "App2": 0.999392232081638,
+   "Ver1": 0.9993030844456456,
+   "Ver2": 0.9994435310721739,
+   "Arch1": 0.9991016420681751
+  }
+ },
+ "B_call_rates_per_10k": [
+  {
+   "call": "tgkill",
+   "base_normal": 37.554480519035174,
+   "app2_normal": 1.927498181179908,
+   "preattack": 2.184133295421247
+  },
+  {
+   "call": "sigaltstack",
+   "base_normal": 11.607651105212986,
+   "app2_normal": 0.0,
+   "preattack": 0.0
+  },
+  {
+   "call": "getpid",
+   "base_normal": 39.51659362590787,
+   "app2_normal": 4.981967639356069,
+   "preattack": 5.98775179000427
+  },
+  {
+   "call": "signaldeliver",
+   "base_normal": 22.186559128723193,
+   "app2_normal": 2.4918040316700254,
+   "preattack": 2.9907734329347755
+  },
+  {
+   "call": "gettid",
+   "base_normal": 5.803825552606493,
+   "app2_normal": 0.03444890366364091,
+   "preattack": 0.009307386202079177
+  },
+  {
+   "call": "rt_sigreturn",
+   "base_normal": 19.764726457214575,
+   "app2_normal": 2.4918040316700254,
+   "preattack": 2.9907734329347755
+  },
+  {
+   "call": "rseq",
+   "base_normal": 0.0,
+   "app2_normal": 4.575142491328308,
+   "preattack": 5.668198197066219
+  },
+  {
+   "call": "madvise",
+   "base_normal": 4.337866661180037,
+   "app2_normal": 25.124733738682103,
+   "preattack": 29.87050478453944
+  },
+  {
+   "call": "ioctl",
+   "base_normal": 0.0,
+   "app2_normal": 3.1988267687666556,
+   "preattack": 3.798964801481984
+  },
+  {
+   "call": "fstatfs",
+   "base_normal": 0.0,
+   "app2_normal": 3.0364247943523486,
+   "preattack": 3.7555303325389477
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "bgl": {
+  "Phi-3.5-mini-instruct": {
+   "share_yes": 0.2315035799522673,
+   "kappa_between_prompts": [
+    0.3026749402078671,
+    0.3112734012157048,
+    0.542206215603755
+   ]
+  },
+  "Qwen2.5-3B-Instruct": {
+   "share_yes": 0.10501193317422435,
+   "kappa_between_prompts": [
+    -3.0404146883525534e-16,
+    0.2802016043160359,
+    0.0
+   ]
+  },
+  "Qwen2.5-7B-Instruct": {
+   "share_yes": 0.45823389021479716,
+   "kappa_between_prompts": [
+    0.871172350965097,
+    0.5887549074593381,
+    0.5289836147478625
+   ]
+  },
+  "kappa Phi-3.5-mini-instruct vs Qwen2.5-3B-Instruct": 0.4611518904695011,
+  "kappa Phi-3.5-mini-instruct vs Qwen2.5-7B-Instruct": 0.5052538673473038,
+  "kappa Qwen2.5-3B-Instruct vs Qwen2.5-7B-Instruct": 0.24364541152363753
+ },
+ "tb": {
+  "Phi-3.5-mini-instruct": {
+   "share_yes": 0.15518441196938065,
+   "kappa_between_prompts": [
+    0.47330856980635677,
+    0.49373395742110815,
+    0.7678998679866564
+   ]
+  },
+  "Qwen2.5-3B-Instruct": {
+   "share_yes": 0.09742519137091162,
+   "kappa_between_prompts": [
+    0.0,
+    0.40019507994323367,
+    0.0
+   ]
+  },
+  "Qwen2.5-7B-Instruct": {
+   "share_yes": 0.2581767571329158,
+   "kappa_between_prompts": [
+    0.8341690966261337,
+    0.5149970951946218,
+    0.5498384325886976
+   ]
+  },
+  "kappa Phi-3.5-mini-instruct vs Qwen2.5-3B-Instruct": 0.5524934068829744,
+  "kappa Phi-3.5-mini-instruct vs Qwen2.5-7B-Instruct": 0.6449851187016068,
+  "kappa Qwen2.5-3B-Instruct vs Qwen2.5-7B-Instruct": 0.4643392494293551
+ },
+ "syscalls": {
+  "Phi-3.5-mini-instruct": {
+   "share_yes": 0.376425855513308,
+   "kappa_between_prompts": [
+    0.19895408309867252,
+    0.015793971181895818,
+    0.007677040849708808
+   ]
+  },
+  "Qwen2.5-3B-Instruct": {
+   "share_yes": 0.019011406844106463,
+   "kappa_between_prompts": [
+    0.3741075678248457,
+    0.0,
+    0.0
+   ]
+  },
+  "Qwen2.5-7B-Instruct": {
+   "share_yes": 0.07604562737642585,
+   "kappa_between_prompts": [
+    0.24692276226246707,
+    0.381176470588235,
+    0.06420173267326706
+   ]
+  },
+  "kappa Phi-3.5-mini-instruct vs Qwen2.5-3B-Instruct": 0.06221075790911178,
+  "kappa Phi-3.5-mini-instruct vs Qwen2.5-7B-Instruct": 0.20148516662398952,
+  "kappa Qwen2.5-3B-Instruct vs Qwen2.5-7B-Instruct": 0.381176470588235
+ }
+}

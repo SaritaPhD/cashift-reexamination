@@ -1,0 +1,676 @@
+{
+ "Bruteforce_CWE-307": {
+  "training": 210,
+  "validation": 60,
+  "test": 907,
+  "names_in_training": 38,
+  "gated_names_in_training": [
+   "clone",
+   "setgid",
+   "setgroups",
+   "setuid"
+  ],
+  "names_unrated": [],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 139,
+   "detected": 0,
+   "normals": 768,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 139,
+   "detected": 0,
+   "normals": 768,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2012-2122": {
+  "training": 210,
+  "validation": 60,
+  "test": 882,
+  "names_in_training": 31,
+  "gated_names_in_training": [
+   "clone"
+  ],
+  "names_unrated": [],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 120,
+   "detected": 0,
+   "normals": 762,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 120,
+   "detected": 120,
+   "normals": 762,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "shutdown": 120
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2014-0160": {
+  "training": 210,
+  "validation": 60,
+  "test": 878,
+  "names_in_training": 38,
+  "gated_names_in_training": [
+   "clone",
+   "setgid",
+   "setgroups",
+   "setuid"
+  ],
+  "names_unrated": [],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 120,
+   "detected": 0,
+   "normals": 758,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 120,
+   "detected": 0,
+   "normals": 758,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2017-12635_6": {
+  "training": 208,
+  "validation": 58,
+  "test": 872,
+  "names_in_training": 23,
+  "gated_names_in_training": [],
+  "names_unrated": [
+   "sigreturn"
+  ],
+  "exploit_steps": [
+   "port-scan",
+   "privilege-escalation",
+   "remote-code"
+  ],
+  "gated_novelty": {
+   "attacks": 119,
+   "detected": 119,
+   "normals": 753,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "execve": 117,
+    "clone": 2
+   }
+  },
+  "novelty_no_gate": {
+   "attacks": 119,
+   "detected": 119,
+   "normals": 753,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "pipe": 112,
+    "access": 1,
+    "setsid": 3,
+    "brk": 1,
+    "execve": 1,
+    "set_robust_list": 1
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2017-7529": {
+  "training": 210,
+  "validation": 52,
+  "test": 848,
+  "names_in_training": 13,
+  "gated_names_in_training": [],
+  "names_unrated": [],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 119,
+   "detected": 0,
+   "normals": 729,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 119,
+   "detected": 0,
+   "normals": 729,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2018-3760": {
+  "training": 210,
+  "validation": 60,
+  "test": 859,
+  "names_in_training": 41,
+  "gated_names_in_training": [],
+  "names_unrated": [
+   "sigreturn"
+  ],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 122,
+   "detected": 0,
+   "normals": 737,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 122,
+   "detected": 122,
+   "normals": 737,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "mkdir": 122
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2019-5418": {
+  "training": 210,
+  "validation": 60,
+  "test": 880,
+  "names_in_training": 41,
+  "gated_names_in_training": [
+   "clone"
+  ],
+  "names_unrated": [
+   "sigreturn"
+  ],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 120,
+   "detected": 0,
+   "normals": 760,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 120,
+   "detected": 0,
+   "normals": 760,
+   "normal_false_alarms": 2,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.002631578947368421,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2020-13942": {
+  "training": 211,
+  "validation": 60,
+  "test": 874,
+  "names_in_training": 53,
+  "gated_names_in_training": [
+   "clone"
+  ],
+  "names_unrated": [
+   "sigreturn"
+  ],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 118,
+   "detected": 117,
+   "normals": 756,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.9915254237288136,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 0.9957446808510638,
+   "first_alarm_names": {
+    "execve": 117
+   }
+  },
+  "novelty_no_gate": {
+   "attacks": 118,
+   "detected": 118,
+   "normals": 756,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "ioctl": 117,
+    "shutdown": 1
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2020-23839": {
+  "training": 210,
+  "validation": 57,
+  "test": 880,
+  "names_in_training": 53,
+  "gated_names_in_training": [
+   "clone",
+   "setgid",
+   "setgroups",
+   "setuid"
+  ],
+  "names_unrated": [
+   "sigreturn"
+  ],
+  "exploit_steps": [
+   "execute reverse shell",
+   "trick admin"
+  ],
+  "gated_novelty": {
+   "attacks": 120,
+   "detected": 120,
+   "normals": 760,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "execve": 120
+   }
+  },
+  "novelty_no_gate": {
+   "attacks": 120,
+   "detected": 120,
+   "normals": 760,
+   "normal_false_alarms": 4,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.005263157894736842,
+   "precision": 0.967741935483871,
+   "f1": 0.9836065573770492,
+   "first_alarm_names": {
+    "pipe": 120
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CVE-2020-9484": {
+  "training": 210,
+  "validation": 60,
+  "test": 879,
+  "names_in_training": 31,
+  "gated_names_in_training": [
+   "clone"
+  ],
+  "names_unrated": [
+   "sigreturn"
+  ],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 120,
+   "detected": 120,
+   "normals": 759,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "execve": 120
+   }
+  },
+  "novelty_no_gate": {
+   "attacks": 120,
+   "detected": 120,
+   "normals": 759,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "mkdir": 120
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "CWE-89-SQL-injection": {
+  "training": 210,
+  "validation": 60,
+  "test": 880,
+  "names_in_training": 62,
+  "gated_names_in_training": [
+   "clone",
+   "setgid",
+   "setgroups",
+   "setuid"
+  ],
+  "names_unrated": [
+   "utime"
+  ],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 120,
+   "detected": 0,
+   "normals": 760,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 120,
+   "detected": 120,
+   "normals": 760,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "openat": 120
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "EPS_CWE-434": {
+  "training": 210,
+  "validation": 60,
+  "test": 880,
+  "names_in_training": 50,
+  "gated_names_in_training": [
+   "clone",
+   "execve"
+  ],
+  "names_unrated": [
+   "clock_getres",
+   "mremap",
+   "sigreturn"
+  ],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 121,
+   "detected": 0,
+   "normals": 759,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 121,
+   "detected": 121,
+   "normals": 759,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "clock_getres": 121
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "Juice-Shop": {
+  "training": 210,
+  "validation": 60,
+  "test": 881,
+  "names_in_training": 31,
+  "gated_names_in_training": [],
+  "names_unrated": [],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 121,
+   "detected": 0,
+   "normals": 760,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 121,
+   "detected": 75,
+   "normals": 760,
+   "normal_false_alarms": 1,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.6198347107438017,
+   "fpr": 0.0013157894736842105,
+   "precision": 0.9868421052631579,
+   "f1": 0.7614213197969543,
+   "first_alarm_names": {
+    "pwrite": 75
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "PHP_CWE-434": {
+  "training": 210,
+  "validation": 59,
+  "test": 878,
+  "names_in_training": 62,
+  "gated_names_in_training": [
+   "clone",
+   "setgid",
+   "setgroups",
+   "setuid"
+  ],
+  "names_unrated": [
+   "clock_getres",
+   "sigreturn",
+   "utime"
+  ],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 118,
+   "detected": 118,
+   "normals": 760,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "first_alarm_names": {
+    "execve": 118
+   }
+  },
+  "novelty_no_gate": {
+   "attacks": 118,
+   "detected": 118,
+   "normals": 760,
+   "normal_false_alarms": 2,
+   "pre_exploit_false_alarms": 0,
+   "recall": 1.0,
+   "fpr": 0.002631578947368421,
+   "precision": 0.9833333333333333,
+   "f1": 0.9915966386554621,
+   "first_alarm_names": {
+    "pipe": 118
+   }
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ },
+ "ZipSlip": {
+  "training": 210,
+  "validation": 59,
+  "test": 878,
+  "names_in_training": 61,
+  "gated_names_in_training": [
+   "clone",
+   "execve"
+  ],
+  "names_unrated": [
+   "clock_getres",
+   "sigreturn"
+  ],
+  "exploit_steps": [
+   "attack"
+  ],
+  "gated_novelty": {
+   "attacks": 118,
+   "detected": 0,
+   "normals": 760,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "novelty_no_gate": {
+   "attacks": 118,
+   "detected": 0,
+   "normals": 760,
+   "normal_false_alarms": 0,
+   "pre_exploit_false_alarms": 0,
+   "recall": 0.0,
+   "fpr": 0.0,
+   "precision": 0.0,
+   "f1": 0.0,
+   "first_alarm_names": {}
+  },
+  "validation_recordings_with_gated_novel": 0,
+  "validation_recordings_with_any_novel": 0,
+  "attack_recordings_without_exploit_time": 0
+ }
+}

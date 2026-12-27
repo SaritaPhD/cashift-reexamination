@@ -1,0 +1,673 @@
+{
+ "CVE-2017-8917": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/nice",
+    10
+   ],
+   [
+    "/usr/local/sbin/du",
+    10
+   ],
+   [
+    "/usr/local/bin/du",
+    10
+   ],
+   [
+    "/usr/sbin/du",
+    10
+   ],
+   [
+    "/usr/bin/du",
+    10
+   ],
+   [
+    "/usr/bin/find",
+    10
+   ],
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [
+   [
+    "/bin/bash",
+    12
+   ],
+   [
+    "/usr/bin/sudo",
+    12
+   ],
+   [
+    "grep -E ^[0-9]+:freezer: /proc/#/cgroup egrep cpuset=/docker/48f6bd#e75cd9bc31c8bab",
+    12
+   ],
+   [
+    "/usr/sbin/sshd",
+    4
+   ],
+   [
+    "/usr/sbin/sshd -D -R sshd cpuset=/docker/48f6bd#e75cd9bc31c8babf0ad7a#f#",
+    4
+   ],
+   [
+    "bash -c sudo pgrep -xnf kube-apiserver.\\*minikube.\\* bash cpuset=/docker/48f6bd#e75cd9",
+    4
+   ],
+   [
+    "sudo pgrep -xnf kube-apiserver.*minikube.* sudo cpuset=/docker/48f6bd#e75cd9bc31c8babf",
+    4
+   ],
+   [
+    "/usr/bin/pgrep",
+    4
+   ]
+  ],
+  "rest of interval": [
+   [
+    "/usr/sbin/iptables",
+    1
+   ],
+   [
+    "iptables -w -W # -L KUBE-KUBELET-CANARY -t mangle @B iptables cpuset=/docker/48f6bd32",
+    1
+   ]
+  ]
+ },
+ "CVE-2021-23132": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ],
+   [
+    "/proc/self/exe",
+    4
+   ],
+   [
+    "runc init exe cpuset=/docker/7beec3cedcbaf00dc#ad#b#b#d4f44cf#e#ec#ba8a3",
+    4
+   ],
+   [
+    "runc init cpuset=/docker/7beec3cedcbaf00dc#ad#b#b#d4f44cf#e#ec#ba8a#c ",
+    4
+   ],
+   [
+    "/usr/bin/logger",
+    4
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [
+   [
+    "/usr/bin/nice",
+    9
+   ],
+   [
+    "/usr/local/sbin/du",
+    9
+   ],
+   [
+    "/usr/local/bin/du",
+    9
+   ],
+   [
+    "/usr/sbin/du",
+    9
+   ],
+   [
+    "/usr/bin/du",
+    9
+   ],
+   [
+    "/usr/bin/find",
+    9
+   ],
+   [
+    "du -x -s -B /var/log/pods/kube-system_kindnet-rls5k_#a-56e4-#a-b53a-77ef5e25c31e/k",
+    4
+   ],
+   [
+    "du -x -s -B /var/log/pods/kube-system_storage-provisioner_#ac31-aa05-#e-aebd-d08e5b05",
+    4
+   ]
+  ],
+  "rest of interval": []
+ },
+ "CVE-2019-17671": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/nice",
+    9
+   ],
+   [
+    "/usr/local/sbin/du",
+    9
+   ],
+   [
+    "/usr/local/bin/du",
+    9
+   ],
+   [
+    "/usr/sbin/du",
+    9
+   ],
+   [
+    "/usr/bin/du",
+    9
+   ],
+   [
+    "/usr/bin/find",
+    9
+   ],
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [
+   [
+    "/bin/bash",
+    12
+   ],
+   [
+    "/usr/bin/sudo",
+    12
+   ],
+   [
+    "grep -E ^[0-9]+:freezer: /proc/#/cgroup egrep cpuset=/docker/bbc6c2cfe40e#a#e31",
+    12
+   ],
+   [
+    "/usr/sbin/sshd",
+    4
+   ],
+   [
+    "/usr/sbin/sshd -D -R sshd cpuset=/docker/bbc6c2cfe40e#a#e31b6a32f7f0fbef6b#d3b2",
+    4
+   ],
+   [
+    "bash -c sudo pgrep -xnf kube-apiserver.\\*minikube.\\* bash cpuset=/docker/bbc6c2cfe40e#",
+    4
+   ],
+   [
+    "sudo pgrep -xnf kube-apiserver.*minikube.* sudo cpuset=/docker/bbc6c2cfe40e#a#e31b",
+    4
+   ],
+   [
+    "/usr/bin/pgrep",
+    4
+   ]
+  ],
+  "rest of interval": []
+ },
+ "CVE-2023-23752": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ],
+   [
+    "/proc/self/exe",
+    4
+   ],
+   [
+    "/usr/bin/logger",
+    4
+   ],
+   [
+    "runc init %# %# %# exe cpuset=/docker/9f#f#caebbd42e1d#c#cffd#a8f41b2e#d7bb9",
+    1
+   ],
+   [
+    "runc init %# %# %# cpuset=/docker/9f#f#caebbd42e1d#c#cffd#a8f41b2e#d7bb93fdb",
+    1
+   ],
+   [
+    "runc init '# '# &# exe cpuset=/docker/9f#f#caebbd42e1d#c#cffd#a8f41b2e#d7bb9",
+    1
+   ],
+   [
+    "runc init '# '# &# cpuset=/docker/9f#f#caebbd42e1d#c#cffd#a8f41b2e#d7bb93fdb",
+    1
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [
+   [
+    "/bin/bash",
+    12
+   ],
+   [
+    "/usr/bin/sudo",
+    12
+   ],
+   [
+    "/usr/sbin/sshd",
+    4
+   ],
+   [
+    "/usr/bin/pgrep",
+    4
+   ],
+   [
+    "/usr/bin/egrep",
+    4
+   ],
+   [
+    "/usr/local/sbin/grep",
+    4
+   ],
+   [
+    "/usr/local/bin/grep",
+    4
+   ],
+   [
+    "/usr/sbin/grep",
+    4
+   ]
+  ],
+  "rest of interval": []
+ },
+ "CVE-2019-8341": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ],
+   [
+    "/proc/self/exe",
+    4
+   ],
+   [
+    "runc init exe cpuset=/docker/d07d1ee24edea7dd#ee6d#a2e1ec1f0af7c14fea93fc#a7d#",
+    4
+   ],
+   [
+    "runc init cpuset=/docker/d07d1ee24edea7dd#ee6d#a2e1ec1f0af7c14fea93fc#a7d#e7c ",
+    4
+   ],
+   [
+    "/usr/bin/logger",
+    4
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [
+   [
+    "/bin/bash",
+    12
+   ],
+   [
+    "/usr/bin/sudo",
+    12
+   ],
+   [
+    "grep -E ^[0-9]+:freezer: /proc/#/cgroup egrep cpuset=/docker/d07d1ee24edea7dd#ee6d#",
+    12
+   ],
+   [
+    "/usr/sbin/sshd",
+    4
+   ],
+   [
+    "/usr/sbin/sshd -D -R Yc$ sshd cpuset=/docker/d07d1ee24edea7dd#ee6d#a2e1ec1f0af7c14f",
+    4
+   ],
+   [
+    "bash -c sudo pgrep -xnf kube-apiserver.\\*minikube.\\* bash cpuset=/docker/d07d1ee24edea7dd9",
+    4
+   ],
+   [
+    "sudo pgrep -xnf kube-apiserver.*minikube.* sudo cpuset=/docker/d07d1ee24edea7dd#ee6d#",
+    4
+   ],
+   [
+    "/usr/bin/pgrep",
+    4
+   ]
+  ],
+  "rest of interval": []
+ },
+ "CVE-2016-4029": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ],
+   [
+    "/proc/self/exe",
+    4
+   ],
+   [
+    "runc init exe cpuset=/docker/5a26dd6b6b0cc55f54d#af1fd0de90a5ba81a#c#b58abfb#cc",
+    4
+   ],
+   [
+    "runc init cpuset=/docker/5a26dd6b6b0cc55f54d#af1fd0de90a5ba81a#c#b58abfb#cc2bd ",
+    4
+   ],
+   [
+    "/usr/bin/logger",
+    4
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [
+   [
+    "/bin/bash",
+    12
+   ],
+   [
+    "/usr/bin/sudo",
+    12
+   ],
+   [
+    "grep -E ^[0-9]+:freezer: /proc/#/cgroup egrep cpuset=/docker/5a26dd6b6b0cc55f54d#af1f",
+    12
+   ],
+   [
+    "/usr/sbin/sshd",
+    4
+   ],
+   [
+    "/usr/sbin/sshd -D -R LG sshd cpuset=/docker/5a26dd6b6b0cc55f54d#af1fd0de90a5ba81a#c3",
+    4
+   ],
+   [
+    "bash -c sudo pgrep -xnf kube-apiserver.\\*minikube.\\* bash cpuset=/docker/5a26dd6b6b0cc55f5",
+    4
+   ],
+   [
+    "sudo pgrep -xnf kube-apiserver.*minikube.* sudo cpuset=/docker/5a26dd6b6b0cc55f54d#af1fd",
+    4
+   ],
+   [
+    "/usr/bin/pgrep",
+    4
+   ]
+  ],
+  "rest of interval": [
+   [
+    "/usr/bin/nice",
+    30
+   ],
+   [
+    "/usr/local/sbin/du",
+    30
+   ],
+   [
+    "/usr/local/bin/du",
+    30
+   ],
+   [
+    "/usr/sbin/du",
+    30
+   ],
+   [
+    "/usr/bin/du",
+    30
+   ],
+   [
+    "/usr/bin/find",
+    30
+   ],
+   [
+    "du -x -s -B /var/log/pods/kube-system_kube-apiserver-minikube_#e#eb11d8e41cf1df",
+    12
+   ],
+   [
+    "du -x -s -B /var/log/pods/kube-system_kube-controller-manager-minikube_93c67add#b5ef51",
+    12
+   ]
+  ]
+ },
+ "CVE-2015-8562": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ],
+   [
+    "/proc/self/exe",
+    4
+   ],
+   [
+    "/usr/bin/logger",
+    4
+   ],
+   [
+    "runc init exe cpuset=/docker/#a#d7f2a22b9caa#bf7b86a6a#e1b#b83a#e7",
+    2
+   ],
+   [
+    "runc init cpuset=/docker/#a#d7f2a22b9caa#bf7b86a6a#e1b#b83a#e78d9 ",
+    2
+   ],
+   [
+    "runc init yv exe cpuset=/docker/#a#d7f2a22b9caa#bf7b86a6a#e1b#b83a#",
+    1
+   ],
+   [
+    "runc init yv cpuset=/docker/#a#d7f2a22b9caa#bf7b86a6a#e1b#b83a#e78",
+    1
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [],
+  "rest of interval": [
+   [
+    "/usr/bin/nice",
+    10
+   ],
+   [
+    "/usr/local/sbin/du",
+    10
+   ],
+   [
+    "/usr/local/bin/du",
+    10
+   ],
+   [
+    "/usr/sbin/du",
+    10
+   ],
+   [
+    "/usr/bin/du",
+    10
+   ],
+   [
+    "/usr/bin/find",
+    10
+   ],
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ]
+  ]
+ },
+ "CVE-2016-10033": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ],
+   [
+    "/proc/self/exe",
+    4
+   ],
+   [
+    "runc init exe cpuset=/docker/#e31d1bbab#c4f01dd#b6fe0fc6d4d77b3e12f#ba#b64",
+    4
+   ],
+   [
+    "runc init cpuset=/docker/#e31d1bbab#c4f01dd#b6fe0fc6d4d77b3e12f#ba#b64cd3 ",
+    4
+   ],
+   [
+    "/usr/bin/logger",
+    4
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [],
+  "rest of interval": [
+   [
+    "/usr/bin/nice",
+    10
+   ],
+   [
+    "/usr/local/sbin/du",
+    10
+   ],
+   [
+    "/usr/local/bin/du",
+    10
+   ],
+   [
+    "/usr/sbin/du",
+    10
+   ],
+   [
+    "/usr/bin/du",
+    10
+   ],
+   [
+    "/usr/bin/find",
+    10
+   ],
+   [
+    "du -x -s -B /var/log/pods/kube-system_coredns-66bff#f8-jm2ng_cb7be36d-#-48ea-a2f8-f78",
+    4
+   ],
+   [
+    "du -x -s -B /var/log/pods/default_wordpress-#d77f68-5ffkf_a#ab7-d#-#-a#-1b59a",
+    4
+   ]
+  ]
+ },
+ "CVE-2016-5487": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ],
+   [
+    "/proc/self/exe",
+    4
+   ],
+   [
+    "runc init exe cpuset=/docker/6cfe0f9e47ce41d49dbd99c1c29b1f#b#ecbc#a93b6c#",
+    4
+   ],
+   [
+    "runc init cpuset=/docker/6cfe0f9e47ce41d49dbd99c1c29b1f#b#ecbc#a93b6c#bfe ",
+    4
+   ],
+   [
+    "/usr/bin/logger",
+    4
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [],
+  "rest of interval": []
+ },
+ "CWE-400": {
+  "marker (-0.2..+0.15 s)": [
+   [
+    "/usr/bin/runc",
+    4
+   ],
+   [
+    "runc --root /run/containerd/runc/k8s.io --log /run/containerd/io.containerd.runtime.v2.tas",
+    4
+   ],
+   [
+    "/proc/self/exe",
+    4
+   ],
+   [
+    "runc init exe cpuset=/docker/34ab#d7e#ff6c06d#cb4b#f#f#dfc#b7c12d#",
+    4
+   ],
+   [
+    "runc init cpuset=/docker/34ab#d7e#ff6c06d#cb4b#f#f#dfc#b7c12d#db2 ",
+    4
+   ],
+   [
+    "/usr/bin/logger",
+    4
+   ]
+  ],
+  "burst (+0.15..+0.6 s)": [],
+  "rest of interval": [
+   [
+    "/usr/bin/nice",
+    20
+   ],
+   [
+    "/usr/local/sbin/du",
+    20
+   ],
+   [
+    "/usr/local/bin/du",
+    20
+   ],
+   [
+    "/usr/sbin/du",
+    20
+   ],
+   [
+    "/usr/bin/du",
+    20
+   ],
+   [
+    "/usr/bin/find",
+    20
+   ],
+   [
+    "du -x -s -B /var/log/pods/kube-system_kube-apiserver-minikube_e#eb37afea#a#",
+    8
+   ],
+   [
+    "du -x -s -B /var/log/pods/kube-system_kindnet-#w7_85f#-c3a0-4c38-b#-#c#/k",
+    8
+   ]
+  ]
+ }
+}

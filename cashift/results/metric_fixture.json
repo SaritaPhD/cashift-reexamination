@@ -1,0 +1,286 @@
+{
+ "algebra": [
+  {
+   "P": 200,
+   "N": 150,
+   "TP": 1,
+   "FP": 1,
+   "released_precision": 0.5012594458438288,
+   "released_recall": 0.995,
+   "released_f1": 0.6666666666666666,
+   "f1_of_complemented_predictions": 0.7262773722627737
+  },
+  {
+   "P": 10,
+   "N": 119,
+   "TP": 1,
+   "FP": 19,
+   "released_precision": -9.0,
+   "released_recall": 0.9,
+   "released_f1": 2.0,
+   "f1_of_complemented_predictions": 0.15126050420168066
+  },
+  {
+   "P": 100,
+   "N": 100,
+   "TP": 1,
+   "FP": 1,
+   "released_precision": 0.5025380710659898,
+   "released_recall": 0.99,
+   "released_f1": 0.6666666666666666,
+   "f1_of_complemented_predictions": 0.6644295302013423
+  },
+  {
+   "P": 10,
+   "N": 1500,
+   "TP": 1,
+   "FP": 1,
+   "released_precision": 0.5294117647058824,
+   "released_recall": 0.9,
+   "released_f1": 0.6666666666666666,
+   "f1_of_complemented_predictions": 0.011857707509881422
+  },
+  {
+   "P": 200,
+   "N": 150,
+   "TP": 100,
+   "FP": 75,
+   "released_precision": 0.8,
+   "released_recall": 0.5,
+   "released_f1": 0.6153846153846154,
+   "f1_of_complemented_predictions": 0.5333333333333333
+  }
+ ],
+ "cases": [
+  {
+   "name": "ordinary scores, threshold chosen by the function",
+   "note": "no inversion, no replacement",
+   "attack_logs": 200,
+   "normal_logs": 150,
+   "supplied_threshold": -1,
+   "inverted": false,
+   "replaced": false,
+   "released_output": {
+    "precision": 0.8564814814814815,
+    "recall": 0.925,
+    "f1": 0.889423076923077
+   },
+   "released_output_is_a_valid_metric": true,
+   "ordinary_metrics_of_the_same_predictions": {
+    "precision": 0.8564814814814815,
+    "recall": 0.925,
+    "f1": 0.889423076923077,
+    "TP": 185,
+    "FP": 31
+   },
+   "original_function": {
+    "auc": 0.9293333333333333,
+    "precision": 0.8564814814814815,
+    "recall": 0.925,
+    "f1": 0.889423076923077,
+    "threshold": 0.6795690299867065
+   }
+  },
+  {
+   "name": "inverted scores with a supplied threshold",
+   "note": "AUC below 0.5: scores and threshold negated, threshold negative, replacement applied",
+   "attack_logs": 200,
+   "normal_logs": 150,
+   "supplied_threshold": 1.5,
+   "inverted": true,
+   "replaced": true,
+   "released_output": {
+    "precision": 0.8124999999999999,
+    "recall": 0.06499999999999995,
+    "f1": 0.12037037037037028
+   },
+   "released_output_is_a_valid_metric": true,
+   "ordinary_metrics_of_the_same_predictions": {
+    "precision": 0.949238578680203,
+    "recall": 0.935,
+    "f1": 0.942065491183879,
+    "TP": 187,
+    "FP": 10
+   },
+   "original_function": {
+    "auc": 0.9851,
+    "precision": 0.8124999999999999,
+    "recall": 0.06499999999999995,
+    "f1": 0.12037037037037028,
+    "threshold": -1.5
+   }
+  },
+  {
+   "name": "negative threshold without inversion",
+   "note": "scores are not inverted; the replacement is applied because the threshold is negative; 1 of 10 attack and 19 of 119 normal logs are above it",
+   "attack_logs": 10,
+   "normal_logs": 119,
+   "supplied_threshold": -1.5,
+   "inverted": false,
+   "replaced": true,
+   "released_output": {
+    "precision": -9.0,
+    "recall": 0.9,
+    "f1": 2.0
+   },
+   "released_output_is_a_valid_metric": false,
+   "ordinary_metrics_of_the_same_predictions": {
+    "precision": 0.05,
+    "recall": 0.1,
+    "f1": 0.06666666666666667,
+    "TP": 1,
+    "FP": 19
+   },
+   "original_function": {
+    "auc": 0.8563025210084034,
+    "precision": -9.0,
+    "recall": 0.9,
+    "f1": 2.0,
+    "threshold": -1.5
+   }
+  },
+  {
+   "name": "inverted scores, perfect separation",
+   "note": "after inversion every attack log and no normal log is above the threshold; the ordinary F1 of 1 is replaced by 0",
+   "attack_logs": 20,
+   "normal_logs": 30,
+   "supplied_threshold": 0.5,
+   "inverted": true,
+   "replaced": true,
+   "released_output": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "released_output_is_a_valid_metric": true,
+   "ordinary_metrics_of_the_same_predictions": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "TP": 20,
+    "FP": 0
+   },
+   "original_function": {
+    "auc": 1.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "threshold": -0.5
+   }
+  },
+  {
+   "name": "inverted scores, almost nothing above the threshold",
+   "note": "after inversion one attack and one normal log are above the threshold; the replacement returns 2/3",
+   "attack_logs": 200,
+   "normal_logs": 150,
+   "supplied_threshold": 4.0,
+   "inverted": true,
+   "replaced": true,
+   "released_output": {
+    "precision": 0.5012594458438288,
+    "recall": 0.995,
+    "f1": 0.6666666666666667
+   },
+   "released_output_is_a_valid_metric": true,
+   "ordinary_metrics_of_the_same_predictions": {
+    "precision": 0.5,
+    "recall": 0.005,
+    "f1": 0.009900990099009901,
+    "TP": 1,
+    "FP": 1
+   },
+   "original_function": {
+    "auc": 0.9933666666666666,
+    "precision": 0.5012594458438288,
+    "recall": 0.995,
+    "f1": 0.6666666666666667,
+    "threshold": -4.0
+   }
+  },
+  {
+   "name": "inverted scores, nothing above the threshold",
+   "note": "after inversion no log is above the threshold: the formula divides 0 by 0",
+   "attack_logs": 20,
+   "normal_logs": 30,
+   "supplied_threshold": 4.0,
+   "inverted": true,
+   "replaced": true,
+   "released_output": {
+    "precision": NaN,
+    "recall": 1.0,
+    "f1": NaN
+   },
+   "released_output_is_a_valid_metric": false,
+   "ordinary_metrics_of_the_same_predictions": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "TP": 0,
+    "FP": 0
+   },
+   "original_function": {
+    "error": "ZeroDivisionError"
+   }
+  },
+  {
+   "name": "tied scores",
+   "note": "AUC exactly 0.5",
+   "attack_logs": 100,
+   "normal_logs": 100,
+   "supplied_threshold": -1,
+   "inverted": false,
+   "replaced": false,
+   "released_output": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666
+   },
+   "released_output_is_a_valid_metric": true,
+   "ordinary_metrics_of_the_same_predictions": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "TP": 100,
+    "FP": 100
+   },
+   "original_function": {
+    "auc": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "threshold": 0.0
+   }
+  },
+  {
+   "name": "scores that are negative by nature, threshold chosen by the function",
+   "note": "a detector whose scores are log-likelihoods: the chosen threshold is negative",
+   "attack_logs": 200,
+   "normal_logs": 150,
+   "supplied_threshold": -1,
+   "inverted": false,
+   "replaced": true,
+   "released_output": {
+    "precision": 1.3333333333333335,
+    "recall": 0.07999999999999996,
+    "f1": 0.15094339622641503
+   },
+   "released_output_is_a_valid_metric": false,
+   "ordinary_metrics_of_the_same_predictions": {
+    "precision": 0.9019607843137255,
+    "recall": 0.92,
+    "f1": 0.9108910891089109,
+    "TP": 184,
+    "FP": 20
+   },
+   "original_function": {
+    "auc": 0.9478333333333333,
+    "precision": 1.3333333333333335,
+    "recall": 0.07999999999999996,
+    "f1": 0.15094339622641503,
+    "threshold": -3.218129377322531
+   }
+  }
+ ],
+ "original_function_run": true,
+ "max_abs_difference_copy_vs_original": 0.0
+}

@@ -1,0 +1,15 @@
+normal captures have a fixed time limit & \texttt{Dataset/record/record.sh} & 6, 24 \\
+attack captures start without a time limit; markers written with kubectl exec; capture stopped by the script after the stop marker & \texttt{Dataset/attack/*/*/attack.sh} & Table~\ref{tab:scripts} \\
+web address looked up before the capture starts & \texttt{Dataset/attack/application/*/attack.sh} & 10 \\
+helper call inside the exploit script & \texttt{Dataset/attack/application/CVE-2017-8917/exploit.py} & 4 \\
+training logs of 10,000 events & \texttt{Dataset/data\_process/parse\_dataset.py} & 68 \\
+normal test logs of random length 5,000-15,000 events & \texttt{Dataset/data\_process/parse\_dataset.py} & 102 \\
+each attack recording written as one log & \texttt{Dataset/data\_process/parse\_dataset.py} & 123-139 \\
+commented-out block, marked for the CB-DS dataset, that slices an attack trace like normal logs & \texttt{Dataset/data\_process/parse\_dataset.py} & 141-170 \\
+divergence term summed, not averaged & \texttt{Benchmark/model.py} & 96 \\
+score sign flipped when test AUC is below 0.5 & \texttt{Benchmark/test\_auto.py} & 36-40 \\
+threshold that maximises F1 on the labelled test set & \texttt{Benchmark/test\_auto.py} & 43-47 \\
+recall and precision replaced when the threshold is negative & \texttt{Benchmark/test\_auto.py} & 53-58 \\
+loop over a list of attack sets and a list of shifts; the Base threshold is reused for the shifts & \texttt{Benchmark/test\_auto.py} & 131-145 \\
+the call at the end of the file passes one aggregated attack set and no shift; a commented-out list names the 20 sets and six shifts & \texttt{Benchmark/test\_auto.py} & 155-166 \\
+\bottomrule

@@ -1,0 +1,274 @@
+{
+ "Bruteforce_CWE-307": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 537,
+  "threshold": 8,
+  "attacks": 139,
+  "detected": 139,
+  "normals": 768,
+  "normal_false_alarms": 6,
+  "pre_exploit_false_alarms": 0,
+  "recall": 1.0,
+  "fpr": 0.0078125
+ },
+ "CVE-2012-2122": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 1342,
+  "threshold": 15,
+  "attacks": 120,
+  "detected": 119,
+  "normals": 762,
+  "normal_false_alarms": 3,
+  "pre_exploit_false_alarms": 1,
+  "recall": 0.9916666666666667,
+  "fpr": 0.003937007874015748
+ },
+ "CVE-2014-0160": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 414,
+  "threshold": 5,
+  "attacks": 120,
+  "detected": 119,
+  "normals": 758,
+  "normal_false_alarms": 14,
+  "pre_exploit_false_alarms": 1,
+  "recall": 0.9916666666666667,
+  "fpr": 0.018469656992084433
+ },
+ "CVE-2017-12635_6": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 112280,
+  "threshold": 50,
+  "attacks": 119,
+  "detected": 119,
+  "normals": 753,
+  "normal_false_alarms": 13,
+  "pre_exploit_false_alarms": 0,
+  "recall": 1.0,
+  "fpr": 0.017264276228419653
+ },
+ "CVE-2017-7529": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 362,
+  "threshold": 6,
+  "attacks": 119,
+  "detected": 118,
+  "normals": 729,
+  "normal_false_alarms": 11,
+  "pre_exploit_false_alarms": 1,
+  "recall": 0.9915966386554622,
+  "fpr": 0.015089163237311385
+ },
+ "CVE-2018-3760": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 28985,
+  "threshold": 37,
+  "attacks": 122,
+  "detected": 122,
+  "normals": 737,
+  "normal_false_alarms": 2,
+  "pre_exploit_false_alarms": 0,
+  "recall": 1.0,
+  "fpr": 0.0027137042062415195
+ },
+ "CVE-2019-5418": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 26994,
+  "threshold": 67,
+  "attacks": 120,
+  "detected": 0,
+  "normals": 760,
+  "normal_false_alarms": 14,
+  "pre_exploit_false_alarms": 0,
+  "recall": 0.0,
+  "fpr": 0.018421052631578946
+ },
+ "CVE-2020-13942": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 55326,
+  "threshold": 22,
+  "attacks": 118,
+  "detected": 117,
+  "normals": 756,
+  "normal_false_alarms": 12,
+  "pre_exploit_false_alarms": 0,
+  "recall": 0.9915254237288136,
+  "fpr": 0.015873015873015872
+ },
+ "CVE-2020-23839": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 4092,
+  "threshold": 15,
+  "attacks": 120,
+  "detected": 117,
+  "normals": 760,
+  "normal_false_alarms": 8,
+  "pre_exploit_false_alarms": 3,
+  "recall": 0.975,
+  "fpr": 0.010526315789473684
+ },
+ "CVE-2020-9484": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 22990,
+  "threshold": 25,
+  "attacks": 120,
+  "detected": 120,
+  "normals": 759,
+  "normal_false_alarms": 3,
+  "pre_exploit_false_alarms": 0,
+  "recall": 1.0,
+  "fpr": 0.003952569169960474
+ },
+ "CWE-89-SQL-injection": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 2709,
+  "threshold": 42,
+  "attacks": 120,
+  "detected": 120,
+  "normals": 760,
+  "normal_false_alarms": 1,
+  "pre_exploit_false_alarms": 0,
+  "recall": 1.0,
+  "fpr": 0.0013157894736842105
+ },
+ "EPS_CWE-434": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 1447,
+  "threshold": 6,
+  "attacks": 121,
+  "detected": 119,
+  "normals": 759,
+  "normal_false_alarms": 15,
+  "pre_exploit_false_alarms": 2,
+  "recall": 0.9834710743801653,
+  "fpr": 0.019762845849802372
+ },
+ "Juice-Shop": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 65470,
+  "threshold": 78,
+  "attacks": 121,
+  "detected": 38,
+  "normals": 760,
+  "normal_false_alarms": 2,
+  "pre_exploit_false_alarms": 0,
+  "recall": 0.3140495867768595,
+  "fpr": 0.002631578947368421
+ },
+ "PHP_CWE-434": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 2583,
+  "threshold": 14,
+  "attacks": 118,
+  "detected": 118,
+  "normals": 760,
+  "normal_false_alarms": 4,
+  "pre_exploit_false_alarms": 0,
+  "recall": 1.0,
+  "fpr": 0.005263157894736842
+ },
+ "ZipSlip": {
+  "ngram": 7,
+  "window": 1000,
+  "training_ngrams": 19596,
+  "threshold": 14,
+  "attacks": 118,
+  "detected": 92,
+  "normals": 760,
+  "normal_false_alarms": 28,
+  "pre_exploit_false_alarms": 5,
+  "recall": 0.7796610169491526,
+  "fpr": 0.03684210526315789
+ },
+ "_total": {
+  "scenarios": 15,
+  "attacks": 1815,
+  "detected": 1577,
+  "normals": 11341,
+  "normal_false_alarms": 136,
+  "pre_exploit_false_alarms": 13,
+  "recall": 0.8688705234159779,
+  "fpr": 0.011991887840578433,
+  "scenarios_recall_ge_0p9": 12
+ },
+ "_first_alarm_rule": {
+  "per_scenario": {
+   "Bruteforce_CWE-307": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 0
+   },
+   "CVE-2012-2122": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 120
+   },
+   "CVE-2014-0160": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 0
+   },
+   "CVE-2017-12635_6": {
+    "gated_novelty": 119,
+    "novelty_no_gate": 119
+   },
+   "CVE-2017-7529": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 0
+   },
+   "CVE-2018-3760": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 122
+   },
+   "CVE-2019-5418": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 0
+   },
+   "CVE-2020-13942": {
+    "gated_novelty": 117,
+    "novelty_no_gate": 118
+   },
+   "CVE-2020-23839": {
+    "gated_novelty": 120,
+    "novelty_no_gate": 120
+   },
+   "CVE-2020-9484": {
+    "gated_novelty": 120,
+    "novelty_no_gate": 120
+   },
+   "CWE-89-SQL-injection": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 120
+   },
+   "EPS_CWE-434": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 121
+   },
+   "Juice-Shop": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 75
+   },
+   "PHP_CWE-434": {
+    "gated_novelty": 118,
+    "novelty_no_gate": 118
+   },
+   "ZipSlip": {
+    "gated_novelty": 0,
+    "novelty_no_gate": 0
+   }
+  },
+  "gated_novelty": 594,
+  "novelty_no_gate": 1153
+ }
+}

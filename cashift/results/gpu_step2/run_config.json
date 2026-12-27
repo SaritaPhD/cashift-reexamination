@@ -1,0 +1,1 @@
+{"N_TRAIN_REC": 60, "N_TEST_REC": 8, "ATT_FULL": 10, "ATT_WINDOWS": 20, "SEED": 0, "chunks_embedded": 734268, "torch": "2.14.1+cu130", "gpu": "Tesla T4"}

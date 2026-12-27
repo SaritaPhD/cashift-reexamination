@@ -1,0 +1,675 @@
+{
+ "thresholds": {
+  "gate-count": 28.0,
+  "gated-novelty": 0.5,
+  "novelty": 0.5,
+  "PCA": 21.181860826993088
+ },
+ "pca_components": 10,
+ "normal_fpr": {
+  "Base": {
+   "gate-count": 0.007297297297297297,
+   "gated-novelty": 0.0,
+   "novelty": 0.0,
+   "PCA": 0.00891891891891892,
+   "PCA + reset": 0.00891891891891892
+  },
+  "App1": {
+   "gate-count": 0.04993288590604027,
+   "gated-novelty": 0.0,
+   "novelty": 0.8891275167785235,
+   "PCA": 0.9817449664429531,
+   "PCA + reset": 0.011275167785234899
+  },
+  "App2": {
+   "gate-count": 0.05046979865771812,
+   "gated-novelty": 0.0,
+   "novelty": 0.8920805369127517,
+   "PCA": 0.9884563758389262,
+   "PCA + reset": 0.006711409395973154
+  },
+  "Ver1": {
+   "gate-count": 0.004832214765100671,
+   "gated-novelty": 0.0,
+   "novelty": 0.0,
+   "PCA": 0.011275167785234899,
+   "PCA + reset": 0.006442953020134228
+  },
+  "Ver2": {
+   "gate-count": 0.049664429530201344,
+   "gated-novelty": 0.0,
+   "novelty": 0.05046979865771812,
+   "PCA": 0.9004026845637584,
+   "PCA + reset": 0.00697986577181208
+  },
+  "Arch1": {
+   "gate-count": 0.0,
+   "gated-novelty": 0.0,
+   "novelty": 0.8574496644295302,
+   "PCA": 0.9645637583892618,
+   "PCA + reset": 0.00832214765100671
+  },
+  "Arch2": {
+   "gate-count": 0.00026845637583892615,
+   "gated-novelty": 0.007248322147651007,
+   "novelty": 1.0,
+   "PCA": 1.0,
+   "PCA + reset": 0.004295302013422818
+  }
+ },
+ "attack": {
+  "CVE-2015-8562": {
+   "windows": 200,
+   "gate-count": {
+    "recall": 0.055,
+    "pre_fpr": 0.06,
+    "auc": 0.4998375,
+    "segment_recall": 0.11
+   },
+   "gated-novelty": {
+    "recall": 0.0,
+    "pre_fpr": 0.0,
+    "auc": 0.5,
+    "segment_recall": 0.0
+   },
+   "novelty": {
+    "recall": 0.955,
+    "pre_fpr": 0.9,
+    "auc": 0.504475,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 0.99,
+    "pre_fpr": 0.995,
+    "auc": 0.5239,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.01,
+    "pre_fpr": 0.03,
+    "auc": 0.5155
+   }
+  },
+  "CVE-2016-10033": {
+   "windows": 178,
+   "gate-count": {
+    "recall": 0.06741573033707865,
+    "pre_fpr": 0.055,
+    "auc": 0.5043539325842696,
+    "segment_recall": 0.12
+   },
+   "gated-novelty": {
+    "recall": 0.0,
+    "pre_fpr": 0.0,
+    "auc": 0.5,
+    "segment_recall": 0.0
+   },
+   "novelty": {
+    "recall": 0.9662921348314607,
+    "pre_fpr": 0.9,
+    "auc": 0.5354213483146067,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.995,
+    "auc": 0.5991573033707865,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.03125,
+    "pre_fpr": 0.02,
+    "auc": 0.62328125
+   }
+  },
+  "CVE-2016-4029": {
+   "windows": 1200,
+   "gate-count": {
+    "recall": 0.085,
+    "pre_fpr": 0.05,
+    "auc": 0.5234375,
+    "segment_recall": 0.76
+   },
+   "gated-novelty": {
+    "recall": 0.05,
+    "pre_fpr": 0.0,
+    "auc": 0.525,
+    "segment_recall": 0.6
+   },
+   "novelty": {
+    "recall": 0.9208333333333333,
+    "pre_fpr": 0.935,
+    "auc": 0.5307270833333333,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 0.9925,
+    "pre_fpr": 1.0,
+    "auc": 0.5441416666666666,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.07833333333333334,
+    "pre_fpr": 0.03,
+    "auc": 0.5306833333333333
+   }
+  },
+  "CVE-2016-5487": {
+   "windows": 100,
+   "gate-count": {
+    "recall": 0.06,
+    "pre_fpr": 0.05,
+    "auc": 0.50005,
+    "segment_recall": 0.06
+   },
+   "gated-novelty": {
+    "recall": 0.0,
+    "pre_fpr": 0.0,
+    "auc": 0.5,
+    "segment_recall": 0.0
+   },
+   "novelty": {
+    "recall": 0.99,
+    "pre_fpr": 0.89,
+    "auc": 0.538875,
+    "segment_recall": 0.99
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.97,
+    "auc": 0.66845,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.2,
+    "pre_fpr": 0.05,
+    "auc": 0.6318
+   }
+  },
+  "CVE-2017-8917": {
+   "windows": 100,
+   "gate-count": {
+    "recall": 0.92,
+    "pre_fpr": 0.055,
+    "auc": 0.9257,
+    "segment_recall": 0.92
+   },
+   "gated-novelty": {
+    "recall": 0.94,
+    "pre_fpr": 0.0,
+    "auc": 0.97,
+    "segment_recall": 0.94
+   },
+   "novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.92,
+    "auc": 0.80275,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.995,
+    "auc": 0.98175,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.98,
+    "pre_fpr": 0.0,
+    "auc": 0.9932
+   }
+  },
+  "CVE-2019-17671": {
+   "windows": 47,
+   "gate-count": {
+    "recall": 0.9361702127659575,
+    "pre_fpr": 0.055,
+    "auc": 0.9465425531914894,
+    "segment_recall": 0.9361702127659575
+   },
+   "gated-novelty": {
+    "recall": 0.9787234042553191,
+    "pre_fpr": 0.0,
+    "auc": 0.9893617021276596,
+    "segment_recall": 0.9787234042553191
+   },
+   "novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.89,
+    "auc": 0.8653191489361702,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.98,
+    "auc": 1.0,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 1.0,
+    "pre_fpr": 0.01,
+    "auc": 1.0
+   }
+  },
+  "CVE-2019-8341": {
+   "windows": 1,
+   "gate-count": {
+    "recall": 1.0,
+    "pre_fpr": 0.04,
+    "auc": 1.0,
+    "segment_recall": 1.0
+   },
+   "gated-novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.0,
+    "auc": 1.0,
+    "segment_recall": 1.0
+   },
+   "novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.87,
+    "auc": 0.99,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.97,
+    "auc": 1.0,
+    "segment_recall": 1.0
+   }
+  },
+  "CVE-2020-14386": {
+   "windows": 2192,
+   "gate-count": {
+    "recall": 0.1491788321167883,
+    "pre_fpr": 0.065,
+    "auc": 0.5595688868613139,
+    "segment_recall": 1.0
+   },
+   "gated-novelty": {
+    "recall": 0.13184306569343066,
+    "pre_fpr": 0.005,
+    "auc": 0.5636279653284672,
+    "segment_recall": 1.0
+   },
+   "novelty": {
+    "recall": 0.9361313868613139,
+    "pre_fpr": 0.945,
+    "auc": 0.5292324361313868,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 0.9908759124087592,
+    "pre_fpr": 0.98,
+    "auc": 0.523533302919708,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.10978956999085086,
+    "pre_fpr": 0.01,
+    "auc": 0.5316193961573651
+   }
+  },
+  "CVE-2020-15257": {
+   "windows": 207,
+   "gate-count": {
+    "recall": 0.5362318840579711,
+    "pre_fpr": 0.115,
+    "auc": 0.7253985507246377,
+    "segment_recall": 1.0
+   },
+   "gated-novelty": {
+    "recall": 0.5797101449275363,
+    "pre_fpr": 0.195,
+    "auc": 0.7215942028985507,
+    "segment_recall": 1.0
+   },
+   "novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.835,
+    "auc": 0.7780434782608696,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.86,
+    "auc": 0.8515700483091787,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.51,
+    "pre_fpr": 0.0,
+    "auc": 0.8556
+   }
+  },
+  "CVE-2021-23132": {
+   "windows": 101,
+   "gate-count": {
+    "recall": 0.0297029702970297,
+    "pre_fpr": 0.055,
+    "auc": 0.4896039603960396,
+    "segment_recall": 0.03
+   },
+   "gated-novelty": {
+    "recall": 0.0,
+    "pre_fpr": 0.0,
+    "auc": 0.5,
+    "segment_recall": 0.0
+   },
+   "novelty": {
+    "recall": 0.9801980198019802,
+    "pre_fpr": 0.85,
+    "auc": 0.5287376237623762,
+    "segment_recall": 0.98
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.98,
+    "auc": 0.6795049504950496,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.0,
+    "pre_fpr": 0.0,
+    "auc": 0.6778
+   }
+  },
+  "CVE-2021-25742": {
+   "windows": 100,
+   "gate-count": {
+    "recall": 0.07,
+    "pre_fpr": 0.05,
+    "auc": 0.5105,
+    "segment_recall": 0.07
+   },
+   "gated-novelty": {
+    "recall": 0.01,
+    "pre_fpr": 0.005,
+    "auc": 0.502525,
+    "segment_recall": 0.01
+   },
+   "novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.955,
+    "auc": 0.51945,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.955,
+    "auc": 0.6596,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.0,
+    "pre_fpr": 0.0,
+    "auc": 0.695
+   }
+  },
+  "CVE-2021-25743": {
+   "windows": 1368,
+   "gate-count": {
+    "recall": 0.30116959064327486,
+    "pre_fpr": 0.08,
+    "auc": 0.6311476608187134,
+    "segment_recall": 1.0
+   },
+   "gated-novelty": {
+    "recall": 0.3019005847953216,
+    "pre_fpr": 0.0,
+    "auc": 0.6509502923976608,
+    "segment_recall": 1.0
+   },
+   "novelty": {
+    "recall": 0.9656432748538012,
+    "pre_fpr": 0.905,
+    "auc": 0.5657328216374269,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 0.9926900584795322,
+    "pre_fpr": 0.975,
+    "auc": 0.6604312865497076,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.4092219020172911,
+    "pre_fpr": 0.0,
+    "auc": 0.6748559077809798
+   }
+  },
+  "CVE-2021-30465": {
+   "windows": 1799,
+   "gate-count": {
+    "recall": 0.8421345191773207,
+    "pre_fpr": 0.08,
+    "auc": 0.9319399666481378,
+    "segment_recall": 0.96
+   },
+   "gated-novelty": {
+    "recall": 0.9132851584213452,
+    "pre_fpr": 0.045,
+    "auc": 0.9478224013340745,
+    "segment_recall": 0.94
+   },
+   "novelty": {
+    "recall": 0.9988882712618121,
+    "pre_fpr": 0.98,
+    "auc": 0.8970566981656476,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 1.0,
+    "auc": 0.9603085047248472,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.8881987577639752,
+    "pre_fpr": 0.04,
+    "auc": 0.9683747412008281
+   }
+  },
+  "CVE-2022-1708": {
+   "windows": 2436,
+   "gate-count": {
+    "recall": 0.09770114942528736,
+    "pre_fpr": 0.0,
+    "auc": 0.5788895730706075,
+    "segment_recall": 1.0
+   },
+   "gated-novelty": {
+    "recall": 0.17364532019704434,
+    "pre_fpr": 0.01,
+    "auc": 0.5820207307060755,
+    "segment_recall": 1.0
+   },
+   "novelty": {
+    "recall": 0.9971264367816092,
+    "pre_fpr": 0.99,
+    "auc": 0.5409893267651888,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 0.9983579638752053,
+    "pre_fpr": 0.995,
+    "auc": 0.45287151067323483,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.10260723296888141,
+    "pre_fpr": 0.0,
+    "auc": 0.46935239697224557
+   }
+  },
+  "CVE-2023-23752": {
+   "windows": 1,
+   "gate-count": {
+    "recall": 1.0,
+    "pre_fpr": 0.055,
+    "auc": 1.0,
+    "segment_recall": 1.0
+   },
+   "gated-novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.0,
+    "auc": 1.0,
+    "segment_recall": 1.0
+   },
+   "novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.885,
+    "auc": 0.94,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.985,
+    "auc": 1.0,
+    "segment_recall": 1.0
+   }
+  },
+  "CVE-2024-21626": {
+   "windows": 498,
+   "gate-count": {
+    "recall": 1.0,
+    "pre_fpr": 0.055,
+    "auc": 0.9664859437751004,
+    "segment_recall": 1.0
+   },
+   "gated-novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.175,
+    "auc": 0.9621285140562249,
+    "segment_recall": 1.0
+   },
+   "novelty": {
+    "recall": 1.0,
+    "pre_fpr": 0.875,
+    "auc": 1.0,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.91,
+    "auc": 0.9998995983935743,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 1.0,
+    "pre_fpr": 0.01,
+    "auc": 1.0
+   }
+  },
+  "CWE-200": {
+   "windows": 400,
+   "gate-count": {
+    "recall": 0.0525,
+    "pre_fpr": 0.045,
+    "auc": 0.66549375,
+    "segment_recall": 0.2
+   },
+   "gated-novelty": {
+    "recall": 0.3675,
+    "pre_fpr": 0.0,
+    "auc": 0.68375,
+    "segment_recall": 1.0
+   },
+   "novelty": {
+    "recall": 0.9475,
+    "pre_fpr": 0.93,
+    "auc": 0.53865,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 1.0,
+    "pre_fpr": 0.995,
+    "auc": 0.5073875,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.085,
+    "pre_fpr": 0.01,
+    "auc": 0.50215
+   }
+  },
+  "CWE-400": {
+   "windows": 615,
+   "gate-count": {
+    "recall": 0.04878048780487805,
+    "pre_fpr": 0.055,
+    "auc": 0.4999349593495935,
+    "segment_recall": 0.3
+   },
+   "gated-novelty": {
+    "recall": 0.0,
+    "pre_fpr": 0.0,
+    "auc": 0.5,
+    "segment_recall": 0.0
+   },
+   "novelty": {
+    "recall": 0.9203252032520325,
+    "pre_fpr": 0.91,
+    "auc": 0.5118211382113821,
+    "segment_recall": 1.0
+   },
+   "PCA": {
+    "recall": 0.991869918699187,
+    "pre_fpr": 0.975,
+    "auc": 0.5215365853658537,
+    "segment_recall": 1.0
+   },
+   "PCA + reset": {
+    "recall": 0.01929260450160772,
+    "pre_fpr": 0.02,
+    "auc": 0.5361736334405145
+   }
+  }
+ },
+ "summary": {
+  "gate-count": {
+   "sets": 18,
+   "median_auc": 0.6050186169446605,
+   "sets_auc_ge_0p9": 6,
+   "median_pre_fpr": 0.055,
+   "max_pre_fpr": 0.115,
+   "sets_usable": 6,
+   "max_normal_fpr": 0.05046979865771812
+  },
+  "gated-novelty": {
+   "sets": 18,
+   "median_auc": 0.6164855115518681,
+   "sets_auc_ge_0p9": 6,
+   "median_pre_fpr": 0.0,
+   "max_pre_fpr": 0.195,
+   "sets_usable": 5,
+   "max_normal_fpr": 0.007248322147651007
+  },
+  "novelty": {
+   "sets": 18,
+   "median_auc": 0.5399321633825944,
+   "sets_auc_ge_0p9": 3,
+   "median_pre_fpr": 0.9025000000000001,
+   "max_pre_fpr": 0.99,
+   "sets_usable": 0,
+   "max_normal_fpr": 1.0
+  },
+  "PCA": {
+   "sets": 18,
+   "median_auc": 0.6644406432748537,
+   "sets_auc_ge_0p9": 6,
+   "median_pre_fpr": 0.98,
+   "max_pre_fpr": 1.0,
+   "sets_usable": 0,
+   "max_normal_fpr": 1.0
+  },
+  "PCA + reset": {
+   "sets": 16,
+   "median_auc": 0.6533279538904899,
+   "sets_auc_ge_0p9": 4,
+   "median_pre_fpr": 0.01,
+   "max_pre_fpr": 0.05,
+   "sets_usable": 5,
+   "max_normal_fpr": 0.011275167785234899
+  }
+ }
+}

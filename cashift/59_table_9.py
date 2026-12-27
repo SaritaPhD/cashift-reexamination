@@ -1,0 +1,14 @@
+"""Appends Table 9 (SemPCA-style baseline) to TABLES.md from results/sempca_results.json."""
+import json, numpy as np
+R=json.load(open('results/sempca_results.json')); C=['Base','App1','App2','Ver1','Ver2','Arch1','Arch2']
+L=['\n## Table 9. SemPCA-style baseline three ways (CPU, all recordings; `58_sempca.py`)\n',
+'Our implementation following the SemPCA paper (GloVe 6B 300-d word vectors, TF-IDF-weighted event vectors, sequence vector = sum of event vectors, PCA residual); the authors\' artifact requires Python 3.8 and scikit-learn 0.24.2 and starts from raw log files, so it was not run. Trained on Base normal logs. All 2,000 attack recordings and all normal test recordings (last 10%% of each set). F1 at the paper\'s mix of 200 attack : 150 normal logs, threshold = best F1 on the labelled Base test set (as in the CAShift code); flagging everything gives 0.727. Whole-log rows are means over 5 random draws of the log boundaries. Only %.0f%% of normal test events have a name with any GloVe vector (execve, epoll, futex and most other system-call names are not words), so this detector sees about a third of the trace.\n'%(100*R['coverage_events']),
+'**9a. Whole logs**\n','| Sequence vector | Test | F1: '+' / '.join(C)+' | AUC: '+' / '.join(C)+' | Rank correlation of score with log length | Median events: attack / normal log |','|---|---|---|---|---|---|']
+for rep,name in [('sum','sum (as in SemPCA)'),('mean','mean (length removed)')]:
+    for lab,r in R['A_B'][rep].items(): L.append('| %s | %s | %s | %s | %+.2f | %d / %d |'%(name,lab,' / '.join('%.3f'%r['f1'][k][0] for k in C),' / '.join('%.2f'%r['auc'][k][0] for k in C),r['corr'][0],r['median_events_attack'],r['median_events_normal']))
+d=R['C']; v=[x['auc'] for x in d['attack'].values()]
+L+=['\n**9b. Corrected 0.5 s windows (same windows as Table 7; threshold = 99th percentile of Base validation windows)**\n','| Normal windows flagged: '+' / '.join(C)+' | Pre-attack windows flagged (median over sets) | AUC attack vs pre-attack windows, median | Sets below 0.75 | Sets above 0.95 |','|---|---|---|---|---|',
+ '| %s | %.2f | %.3f | %d of %d | %d (%s) |'%(' / '.join('%.3f'%d['normal_fpr'][k] for k in C),np.median([x['pre_fpr'] for x in d['attack'].values()]),np.median(v),sum(x<0.75 for x in v),len(v),sum(x>0.95 for x in v),', '.join(a for a,x in d['attack'].items() if x['auc']>0.95)),
+ '\nReading: the same pattern as Tables 4 and 8. As published the detector is near-perfect on Base and its score follows log length; with lengths equalised a random slice of an attack recording is at or below the flag-everything level in five of the six shifted conditions (all but Ver1); on the corrected windows it separates attack from pre-attack windows in few sets and flags most normal windows in the cri-o condition.\n']
+t=open('TABLES.md').read(); i=t.find('\n## Table 9.'); t=t[:i] if i>=0 else t.rstrip('\n')+'\n'
+open('TABLES.md','w').write(t+'\n'.join(L)); print('written',len(L))

@@ -1,0 +1,246 @@
+{
+ "same_set": {
+  "CVE-2015-8562": {
+   "auc_attack": 0.5705681015842196,
+   "auc_marker": 0.8465383329528035,
+   "n_pre_test": 1720,
+   "n_attack_test": 1054
+  },
+  "CVE-2016-10033": {
+   "auc_attack": 0.4609766332729404,
+   "auc_marker": 0.78529269760412,
+   "n_pre_test": 1232,
+   "n_attack_test": 853
+  },
+  "CVE-2016-4029": {
+   "auc_attack": 0.4357470561594203,
+   "auc_marker": 0.7793047454931071,
+   "n_pre_test": 1840,
+   "n_attack_test": 1200
+  },
+  "CVE-2016-5487": {
+   "auc_attack": 0.44145564909611157,
+   "auc_marker": 0.8491150381318009,
+   "n_pre_test": 1174,
+   "n_attack_test": 515
+  },
+  "CVE-2017-8917": {
+   "auc_attack": 0.6287515069318866,
+   "auc_marker": 0.8526154160424895,
+   "n_pre_test": 1400,
+   "n_attack_test": 474
+  },
+  "CVE-2019-17671": {
+   "auc_attack": 0.5552546864265384,
+   "auc_marker": 0.8274090065195804,
+   "n_pre_test": 1150,
+   "n_attack_test": 443
+  },
+  "CVE-2019-5736": {
+   "auc_attack": NaN,
+   "auc_marker": 0.824949939630352,
+   "n_pre_test": 1455,
+   "n_attack_test": 0
+  },
+  "CVE-2019-8341": {
+   "auc_attack": 0.36878386514148104,
+   "auc_marker": 0.749683567640031,
+   "n_pre_test": 1661,
+   "n_attack_test": 300
+  },
+  "CVE-2020-14386": {
+   "auc_attack": 0.6290730553947115,
+   "auc_marker": 0.7408305393849781,
+   "n_pre_test": 1727,
+   "n_attack_test": 1200
+  },
+  "CVE-2020-15257": {
+   "auc_attack": 0.7727982695810565,
+   "auc_marker": 0.7040145429212114,
+   "n_pre_test": 915,
+   "n_attack_test": 1200
+  },
+  "CVE-2021-23132": {
+   "auc_attack": 0.5385248715390639,
+   "auc_marker": 0.7740201105499764,
+   "n_pre_test": 1449,
+   "n_attack_test": 386
+  },
+  "CVE-2021-25742": {
+   "auc_attack": 0.4115785160898152,
+   "auc_marker": 0.6892706031528214,
+   "n_pre_test": 2139,
+   "n_attack_test": 453
+  },
+  "CVE-2021-25743": {
+   "auc_attack": 0.7276440531177829,
+   "auc_marker": 0.8493331525651934,
+   "n_pre_test": 4330,
+   "n_attack_test": 1200
+  },
+  "CVE-2021-30465": {
+   "auc_attack": 0.8418896133093525,
+   "auc_marker": 0.8257168225636489,
+   "n_pre_test": 1112,
+   "n_attack_test": 1200
+  },
+  "CVE-2022-1708": {
+   "auc_attack": 0.6779032534246575,
+   "auc_marker": 0.8110530821917808,
+   "n_pre_test": 1460,
+   "n_attack_test": 1200
+  },
+  "CVE-2023-23752": {
+   "auc_attack": 0.5714553330467388,
+   "auc_marker": 0.9018698881428462,
+   "n_pre_test": 1642,
+   "n_attack_test": 408
+  },
+  "CVE-2024-1086": {
+   "auc_attack": NaN,
+   "auc_marker": 0.6158661119386842,
+   "n_pre_test": 1153,
+   "n_attack_test": 0
+  },
+  "CVE-2024-21626": {
+   "auc_attack": 0.8045933424845573,
+   "auc_marker": 0.6429114457111736,
+   "n_pre_test": 1457,
+   "n_attack_test": 1200
+  },
+  "CWE-200": {
+   "auc_attack": 0.706917007597896,
+   "auc_marker": 0.8160690176196884,
+   "n_pre_test": 1711,
+   "n_attack_test": 1200
+  },
+  "CWE-400": {
+   "auc_attack": 0.5481543171440432,
+   "auc_marker": 0.808964269823258,
+   "n_pre_test": 803,
+   "n_attack_test": 1200
+  }
+ },
+ "held_out_set": {
+  "CVE-2015-8562": {
+   "auc_attack": 0.4660442730668089,
+   "auc_marker": 0.8003161733545268,
+   "n_pre_test": 4554,
+   "n_attack_test": 2292
+  },
+  "CVE-2016-10033": {
+   "auc_attack": 0.4569317305104512,
+   "auc_marker": 0.7854483267350902,
+   "n_pre_test": 3550,
+   "n_attack_test": 2355
+  },
+  "CVE-2016-4029": {
+   "auc_attack": 0.49468123920552676,
+   "auc_marker": 0.7739490927237744,
+   "n_pre_test": 3088,
+   "n_attack_test": 3000
+  },
+  "CVE-2016-5487": {
+   "auc_attack": 0.4665394208401505,
+   "auc_marker": 0.7829816515731958,
+   "n_pre_test": 3309,
+   "n_attack_test": 1382
+  },
+  "CVE-2017-8917": {
+   "auc_attack": 0.5252766320803124,
+   "auc_marker": 0.7510700255883519,
+   "n_pre_test": 4275,
+   "n_attack_test": 1493
+  },
+  "CVE-2019-17671": {
+   "auc_attack": 0.5661584915724852,
+   "auc_marker": 0.8151716004673488,
+   "n_pre_test": 3043,
+   "n_attack_test": 1035
+  },
+  "CVE-2019-5736": {
+   "auc_attack": NaN,
+   "auc_marker": 0.8048546283199749,
+   "n_pre_test": 3024,
+   "n_attack_test": 0
+  },
+  "CVE-2019-8341": {
+   "auc_attack": 0.5002148256145438,
+   "auc_marker": 0.7867725169720173,
+   "n_pre_test": 3128,
+   "n_attack_test": 628
+  },
+  "CVE-2020-14386": {
+   "auc_attack": 0.6190813019519941,
+   "auc_marker": 0.7872906728284635,
+   "n_pre_test": 3569,
+   "n_attack_test": 3000
+  },
+  "CVE-2020-15257": {
+   "auc_attack": 0.6969261949884186,
+   "auc_marker": 0.5946342775706764,
+   "n_pre_test": 3166,
+   "n_attack_test": 3000
+  },
+  "CVE-2021-23132": {
+   "auc_attack": 0.474846057432075,
+   "auc_marker": 0.7912352133847461,
+   "n_pre_test": 3432,
+   "n_attack_test": 1366
+  },
+  "CVE-2021-25742": {
+   "auc_attack": 0.48297043043410914,
+   "auc_marker": 0.7702890112032531,
+   "n_pre_test": 3908,
+   "n_attack_test": 1348
+  },
+  "CVE-2021-25743": {
+   "auc_attack": 0.6695094194540562,
+   "auc_marker": 0.795811335262925,
+   "n_pre_test": 8670,
+   "n_attack_test": 3000
+  },
+  "CVE-2021-30465": {
+   "auc_attack": 0.8233941041574198,
+   "auc_marker": 0.7802837003703731,
+   "n_pre_test": 4506,
+   "n_attack_test": 3000
+  },
+  "CVE-2022-1708": {
+   "auc_attack": 0.6479830866807611,
+   "auc_marker": 0.7474039550586837,
+   "n_pre_test": 3311,
+   "n_attack_test": 3000
+  },
+  "CVE-2023-23752": {
+   "auc_attack": 0.5546793230690549,
+   "auc_marker": 0.7592395906061519,
+   "n_pre_test": 4671,
+   "n_attack_test": 1152
+  },
+  "CVE-2024-1086": {
+   "auc_attack": NaN,
+   "auc_marker": 0.6702227949592058,
+   "n_pre_test": 2116,
+   "n_attack_test": 0
+  },
+  "CVE-2024-21626": {
+   "auc_attack": 0.7902917428397319,
+   "auc_marker": 0.5951604031227347,
+   "n_pre_test": 3282,
+   "n_attack_test": 3000
+  },
+  "CWE-200": {
+   "auc_attack": 0.7097038158691702,
+   "auc_marker": 0.77265119341891,
+   "n_pre_test": 3302,
+   "n_attack_test": 3000
+  },
+  "CWE-400": {
+   "auc_attack": 0.4946610159617849,
+   "auc_marker": 0.7845549447290638,
+   "n_pre_test": 2861,
+   "n_attack_test": 3000
+  }
+ }
+}

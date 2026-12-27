@@ -1,0 +1,26 @@
+{
+ "4": {
+  "recall": 0.4031327287716406,
+  "false_alarm": 0.0,
+  "balanced_accuracy": 0.7015663643858203,
+  "normal_prefixes": 6
+ },
+ "6": {
+  "recall": 0.4031327287716406,
+  "false_alarm": 0.0002962085308056872,
+  "balanced_accuracy": 0.7014182601204175,
+  "normal_prefixes": 9
+ },
+ "8": {
+  "recall": 0.4031327287716406,
+  "false_alarm": 0.0002986857825567503,
+  "balanced_accuracy": 0.701417021494542,
+  "normal_prefixes": 11
+ },
+ "12": {
+  "recall": 0.4031327287716406,
+  "false_alarm": 0.0002992220227408737,
+  "balanced_accuracy": 0.7014167533744499,
+  "normal_prefixes": 17
+ }
+}

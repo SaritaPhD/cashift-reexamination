@@ -1,0 +1,998 @@
+{
+ "CVE-2015-8562": {
+  "gap": 1.863405873,
+  "new_in_marker": 139.0,
+  "new_in_attack": 12.0,
+  "rate_ratio": 1.2076363579086395,
+  "top_new": [
+   [
+    "epoll_wait>",
+    0.87
+   ],
+   [
+    "epoll_wait<",
+    0.87
+   ],
+   [
+    "ftruncate>",
+    0.87
+   ],
+   [
+    "ftruncate<",
+    0.87
+   ],
+   [
+    "gettid>",
+    0.87
+   ],
+   [
+    "gettid<",
+    0.87
+   ],
+   [
+    "timerfd_settime>",
+    0.87
+   ],
+   [
+    "timerfd_settime<",
+    0.87
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2016-10033": {
+  "gap": 1.5938577065000001,
+  "new_in_marker": 137.0,
+  "new_in_attack": 10.0,
+  "rate_ratio": 0.98669125943188,
+  "top_new": [
+   [
+    "epoll_wait>",
+    0.88
+   ],
+   [
+    "epoll_wait<",
+    0.88
+   ],
+   [
+    "ftruncate>",
+    0.88
+   ],
+   [
+    "ftruncate<",
+    0.88
+   ],
+   [
+    "gettid>",
+    0.88
+   ],
+   [
+    "gettid<",
+    0.88
+   ],
+   [
+    "timerfd_settime>",
+    0.88
+   ],
+   [
+    "timerfd_settime<",
+    0.88
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2016-4029": {
+  "gap": 6.984281417,
+  "new_in_marker": 162.5,
+  "new_in_attack": 104.0,
+  "rate_ratio": 1.6746589940621641,
+  "top_new": [
+   [
+    "epoll_wait>",
+    1.0
+   ],
+   [
+    "epoll_wait<",
+    1.0
+   ],
+   [
+    "poll>",
+    1.0
+   ],
+   [
+    "poll<",
+    1.0
+   ],
+   [
+    "geteuid>",
+    1.0
+   ],
+   [
+    "geteuid<",
+    1.0
+   ],
+   [
+    "getegid>",
+    1.0
+   ],
+   [
+    "getegid<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2016-5487": {
+  "gap": 1.2881531220000002,
+  "new_in_marker": 138.0,
+  "new_in_attack": 8.0,
+  "rate_ratio": 0.8958008071776772,
+  "top_new": [
+   [
+    "epoll_wait>",
+    0.91
+   ],
+   [
+    "epoll_wait<",
+    0.91
+   ],
+   [
+    "ftruncate>",
+    0.91
+   ],
+   [
+    "ftruncate<",
+    0.91
+   ],
+   [
+    "gettid>",
+    0.91
+   ],
+   [
+    "gettid<",
+    0.91
+   ],
+   [
+    "timerfd_settime>",
+    0.91
+   ],
+   [
+    "timerfd_settime<",
+    0.91
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2017-8917": {
+  "gap": 1.2079928785000003,
+  "new_in_marker": 149.0,
+  "new_in_attack": 126.0,
+  "rate_ratio": 2.1600888048494506,
+  "top_new": [
+   [
+    "epoll_wait>",
+    1.0
+   ],
+   [
+    "epoll_wait<",
+    1.0
+   ],
+   [
+    "poll>",
+    1.0
+   ],
+   [
+    "poll<",
+    1.0
+   ],
+   [
+    "geteuid>",
+    1.0
+   ],
+   [
+    "geteuid<",
+    1.0
+   ],
+   [
+    "getegid>",
+    1.0
+   ],
+   [
+    "getegid<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2019-17671": {
+  "gap": 1.0758251264999998,
+  "new_in_marker": 153.0,
+  "new_in_attack": 123.0,
+  "rate_ratio": 2.155860395356606,
+  "top_new": [
+   [
+    "poll>",
+    1.0
+   ],
+   [
+    "poll<",
+    1.0
+   ],
+   [
+    "geteuid>",
+    1.0
+   ],
+   [
+    "geteuid<",
+    1.0
+   ],
+   [
+    "getegid>",
+    1.0
+   ],
+   [
+    "getegid<",
+    1.0
+   ],
+   [
+    "ppoll>",
+    1.0
+   ],
+   [
+    "ppoll<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2019-5736": {
+  "gap": 0.11674745799999997,
+  "new_in_marker": 139.0,
+  "new_in_attack": null,
+  "rate_ratio": null,
+  "top_new": [],
+  "n": 0
+ },
+ "CVE-2019-8341": {
+  "gap": 0.9761122029999999,
+  "new_in_marker": 149.0,
+  "new_in_attack": 128.0,
+  "rate_ratio": 3.389217620545301,
+  "top_new": [
+   [
+    "poll>",
+    1.0
+   ],
+   [
+    "poll<",
+    1.0
+   ],
+   [
+    "geteuid>",
+    1.0
+   ],
+   [
+    "geteuid<",
+    1.0
+   ],
+   [
+    "getegid>",
+    1.0
+   ],
+   [
+    "getegid<",
+    1.0
+   ],
+   [
+    "ppoll>",
+    1.0
+   ],
+   [
+    "ppoll<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2020-14386": {
+  "gap": 11.7253821585,
+  "new_in_marker": 139.0,
+  "new_in_attack": 186.0,
+  "rate_ratio": 2.171333070940484,
+  "top_new": [
+   [
+    "listen>",
+    1.0
+   ],
+   [
+    "listen<",
+    1.0
+   ],
+   [
+    "shutdown>",
+    1.0
+   ],
+   [
+    "shutdown<",
+    1.0
+   ],
+   [
+    "socketpair>",
+    1.0
+   ],
+   [
+    "socketpair<",
+    1.0
+   ],
+   [
+    "getcwd>",
+    1.0
+   ],
+   [
+    "getcwd<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2020-15257": {
+  "gap": 1.699628454,
+  "new_in_marker": 129.0,
+  "new_in_attack": 119.0,
+  "rate_ratio": 4.389825286555848,
+  "top_new": [
+   [
+    "epoll_wait>",
+    1.0
+   ],
+   [
+    "epoll_wait<",
+    1.0
+   ],
+   [
+    "pwrite>",
+    1.0
+   ],
+   [
+    "pwrite<",
+    1.0
+   ],
+   [
+    "ioctl>",
+    1.0
+   ],
+   [
+    "ioctl<",
+    1.0
+   ],
+   [
+    "renameat>",
+    1.0
+   ],
+   [
+    "renameat<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2021-23132": {
+  "gap": 1.3355929034999998,
+  "new_in_marker": 138.0,
+  "new_in_attack": 8.0,
+  "rate_ratio": 0.7646911772919551,
+  "top_new": [
+   [
+    "epoll_wait>",
+    0.91
+   ],
+   [
+    "epoll_wait<",
+    0.91
+   ],
+   [
+    "ftruncate>",
+    0.91
+   ],
+   [
+    "ftruncate<",
+    0.91
+   ],
+   [
+    "gettid>",
+    0.91
+   ],
+   [
+    "gettid<",
+    0.91
+   ],
+   [
+    "timerfd_settime>",
+    0.91
+   ],
+   [
+    "timerfd_settime<",
+    0.91
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2021-25742": {
+  "gap": 1.2438892125,
+  "new_in_marker": 133.0,
+  "new_in_attack": 8.0,
+  "rate_ratio": 0.9249454235629548,
+  "top_new": [
+   [
+    "epoll_wait>",
+    0.99
+   ],
+   [
+    "epoll_wait<",
+    0.99
+   ],
+   [
+    "ftruncate>",
+    0.99
+   ],
+   [
+    "ftruncate<",
+    0.99
+   ],
+   [
+    "gettid>",
+    0.99
+   ],
+   [
+    "gettid<",
+    0.99
+   ],
+   [
+    "timerfd_settime>",
+    0.99
+   ],
+   [
+    "timerfd_settime<",
+    0.99
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2021-25743": {
+  "gap": 8.368159898,
+  "new_in_marker": 137.0,
+  "new_in_attack": 176.0,
+  "rate_ratio": 3.0347799107609226,
+  "top_new": [
+   [
+    "bind>",
+    1.0
+   ],
+   [
+    "bind<",
+    1.0
+   ],
+   [
+    "listen>",
+    1.0
+   ],
+   [
+    "listen<",
+    1.0
+   ],
+   [
+    "sendto>",
+    1.0
+   ],
+   [
+    "sendto<",
+    1.0
+   ],
+   [
+    "recvfrom>",
+    1.0
+   ],
+   [
+    "recvfrom<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2021-30465": {
+  "gap": 10.3944775525,
+  "new_in_marker": 139.0,
+  "new_in_attack": 179.0,
+  "rate_ratio": 5.466556141047425,
+  "top_new": [
+   [
+    "accept4>",
+    0.96
+   ],
+   [
+    "accept4<",
+    0.96
+   ],
+   [
+    "listen>",
+    0.93
+   ],
+   [
+    "listen<",
+    0.93
+   ],
+   [
+    "setuid>",
+    0.93
+   ],
+   [
+    "setuid<",
+    0.93
+   ],
+   [
+    "setgid>",
+    0.93
+   ],
+   [
+    "setgid<",
+    0.93
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2022-1708": {
+  "gap": 14.416566771,
+  "new_in_marker": 107.0,
+  "new_in_attack": 167.0,
+  "rate_ratio": 2.8080077427029853,
+  "top_new": [
+   [
+    "open>",
+    1.0
+   ],
+   [
+    "open<",
+    1.0
+   ],
+   [
+    "shutdown>",
+    1.0
+   ],
+   [
+    "shutdown<",
+    1.0
+   ],
+   [
+    "socketpair>",
+    1.0
+   ],
+   [
+    "socketpair<",
+    1.0
+   ],
+   [
+    "poll>",
+    1.0
+   ],
+   [
+    "poll<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2023-23752": {
+  "gap": 1.0162761985,
+  "new_in_marker": 155.0,
+  "new_in_attack": 124.0,
+  "rate_ratio": 1.933294266173664,
+  "top_new": [
+   [
+    "poll>",
+    1.0
+   ],
+   [
+    "poll<",
+    1.0
+   ],
+   [
+    "geteuid>",
+    1.0
+   ],
+   [
+    "geteuid<",
+    1.0
+   ],
+   [
+    "getegid>",
+    1.0
+   ],
+   [
+    "getegid<",
+    1.0
+   ],
+   [
+    "ppoll>",
+    1.0
+   ],
+   [
+    "ppoll<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CVE-2024-1086": {
+  "gap": 0.5200555925000001,
+  "new_in_marker": 123.0,
+  "new_in_attack": null,
+  "rate_ratio": null,
+  "top_new": [],
+  "n": 0
+ },
+ "CVE-2024-21626": {
+  "gap": 3.228647608,
+  "new_in_marker": 106.0,
+  "new_in_attack": 135.0,
+  "rate_ratio": 13.44536566862495,
+  "top_new": [
+   [
+    "listen>",
+    1.0
+   ],
+   [
+    "listen<",
+    1.0
+   ],
+   [
+    "shutdown>",
+    1.0
+   ],
+   [
+    "shutdown<",
+    1.0
+   ],
+   [
+    "socketpair>",
+    1.0
+   ],
+   [
+    "socketpair<",
+    1.0
+   ],
+   [
+    "sendmsg>",
+    1.0
+   ],
+   [
+    "sendmsg<",
+    1.0
+   ]
+  ],
+  "n": 100
+ },
+ "CWE-200": {
+  "gap": 2.8868186755,
+  "new_in_marker": 166.0,
+  "new_in_attack": 73.0,
+  "rate_ratio": 2.4757544672197094,
+  "top_new": [
+   [
+    "ppoll>",
+    1.0
+   ],
+   [
+    "ppoll<",
+    1.0
+   ],
+   [
+    "clone3>",
+    1.0
+   ],
+   [
+    "clone3<",
+    1.0
+   ],
+   [
+    "sigaltstack>",
+    1.0
+   ],
+   [
+    "sigaltstack<",
+    1.0
+   ],
+   [
+    "gettid>",
+    0.99
+   ],
+   [
+    "gettid<",
+    0.99
+   ]
+  ],
+  "n": 100
+ },
+ "CWE-400": {
+  "gap": 3.955838614,
+  "new_in_marker": 139.0,
+  "new_in_attack": 26.0,
+  "rate_ratio": 1.297661501721961,
+  "top_new": [
+   [
+    "epoll_wait>",
+    0.9
+   ],
+   [
+    "epoll_wait<",
+    0.9
+   ],
+   [
+    "gettid>",
+    0.9
+   ],
+   [
+    "gettid<",
+    0.9
+   ],
+   [
+    "timerfd_settime>",
+    0.9
+   ],
+   [
+    "timerfd_settime<",
+    0.9
+   ],
+   [
+    "ftruncate>",
+    0.89
+   ],
+   [
+    "ftruncate<",
+    0.89
+   ]
+  ],
+  "n": 100
+ },
+ "_marker_top": [
+  [
+   "setuid>",
+   1.0
+  ],
+  [
+   "setuid<",
+   1.0
+  ],
+  [
+   "setgid>",
+   1.0
+  ],
+  [
+   "setgid<",
+   1.0
+  ],
+  [
+   "setns>",
+   1.0
+  ],
+  [
+   "setns<",
+   1.0
+  ],
+  [
+   "setsid>",
+   1.0
+  ],
+  [
+   "setsid<",
+   1.0
+  ],
+  [
+   "unshare>",
+   1.0
+  ],
+  [
+   "unshare<",
+   1.0
+  ],
+  [
+   "capset>",
+   1.0
+  ],
+  [
+   "capset<",
+   1.0
+  ],
+  [
+   "setgroups>",
+   1.0
+  ],
+  [
+   "setgroups<",
+   1.0
+  ],
+  [
+   "keyctl>",
+   1.0
+  ],
+  [
+   "keyctl<",
+   1.0
+  ],
+  [
+   "shutdown>",
+   0.998
+  ],
+  [
+   "shutdown<",
+   0.998
+  ],
+  [
+   "socketpair>",
+   0.998
+  ],
+  [
+   "socketpair<",
+   0.998
+  ],
+  [
+   "chdir>",
+   0.998
+  ],
+  [
+   "chdir<",
+   0.998
+  ],
+  [
+   "mount>",
+   0.998
+  ],
+  [
+   "mount<",
+   0.998
+  ],
+  [
+   "unlink>",
+   0.998
+  ],
+  [
+   "unlink<",
+   0.998
+  ],
+  [
+   "execveat>",
+   0.998
+  ],
+  [
+   "mkdirat>",
+   0.997
+  ],
+  [
+   "mkdirat<",
+   0.997
+  ],
+  [
+   "prctl>",
+   0.997
+  ],
+  [
+   "prctl<",
+   0.997
+  ],
+  [
+   "lseek>",
+   0.996
+  ],
+  [
+   "lseek<",
+   0.996
+  ],
+  [
+   "umount2>",
+   0.9935
+  ],
+  [
+   "umount2<",
+   0.9935
+  ],
+  [
+   "accept4>",
+   0.9755
+  ],
+  [
+   "accept4<",
+   0.9755
+  ],
+  [
+   "geteuid>",
+   0.9565
+  ],
+  [
+   "geteuid<",
+   0.9565
+  ],
+  [
+   "getuid>",
+   0.9545
+  ],
+  [
+   "getuid<",
+   0.9545
+  ],
+  [
+   "capget>",
+   0.9545
+  ],
+  [
+   "capget<",
+   0.9545
+  ],
+  [
+   "clone3>",
+   0.954
+  ],
+  [
+   "clone3<",
+   0.954
+  ],
+  [
+   "epoll_create1>",
+   0.952
+  ],
+  [
+   "epoll_create1<",
+   0.952
+  ],
+  [
+   "listen>",
+   0.95
+  ],
+  [
+   "listen<",
+   0.95
+  ],
+  [
+   "getgid>",
+   0.9495
+  ],
+  [
+   "getgid<",
+   0.9495
+  ],
+  [
+   "getegid>",
+   0.9495
+  ],
+  [
+   "getegid<",
+   0.9495
+  ],
+  [
+   "mknodat>",
+   0.948
+  ],
+  [
+   "mknodat<",
+   0.948
+  ],
+  [
+   "getppid>",
+   0.948
+  ],
+  [
+   "getppid<",
+   0.948
+  ],
+  [
+   "renameat>",
+   0.9465
+  ],
+  [
+   "renameat<",
+   0.9465
+  ],
+  [
+   "sendmsg>",
+   0.9395
+  ]
+ ]
+}

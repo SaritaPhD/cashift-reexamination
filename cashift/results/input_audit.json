@@ -1,0 +1,1320 @@
+{
+ "conditions": [
+  "Base",
+  "App1",
+  "App2",
+  "Ver1",
+  "Ver2",
+  "Arch1",
+  "Arch2"
+ ],
+ "check_rank_correlation_score_vs_chunks_within_condition": {
+  "Base": 0.9891063653765859,
+  "App1": 0.98867747958629,
+  "App2": 0.9859187542430521,
+  "Ver1": 0.9905810455474968,
+  "Ver2": 0.983961534116324,
+  "Arch1": 0.9467715647592084,
+  "Arch2": 0.9253207280002254
+ },
+ "normal_logs": {
+  "Base": {
+   "logs": 119,
+   "recordings": 8,
+   "chunks_min": 63,
+   "chunks_max": 188,
+   "events_min": 5040,
+   "events_max": 15040
+  },
+  "App1": {
+   "logs": 103,
+   "recordings": 8,
+   "chunks_min": 63,
+   "chunks_max": 188,
+   "events_min": 5040,
+   "events_max": 15040
+  },
+  "App2": {
+   "logs": 150,
+   "recordings": 8,
+   "chunks_min": 63,
+   "chunks_max": 188,
+   "events_min": 5040,
+   "events_max": 15040
+  },
+  "Ver1": {
+   "logs": 125,
+   "recordings": 8,
+   "chunks_min": 64,
+   "chunks_max": 188,
+   "events_min": 5120,
+   "events_max": 15040
+  },
+  "Ver2": {
+   "logs": 138,
+   "recordings": 8,
+   "chunks_min": 63,
+   "chunks_max": 188,
+   "events_min": 5040,
+   "events_max": 15040
+  },
+  "Arch1": {
+   "logs": 150,
+   "recordings": 8,
+   "chunks_min": 63,
+   "chunks_max": 188,
+   "events_min": 5040,
+   "events_max": 15040
+  },
+  "Arch2": {
+   "logs": 150,
+   "recordings": 8,
+   "chunks_min": 63,
+   "chunks_max": 188,
+   "events_min": 5040,
+   "events_max": 15040
+  }
+ },
+ "attack_logs": {
+  "logs_pooled_test": 200,
+  "logs_all": 400,
+  "chunks_min": 370,
+  "chunks_median": 1181,
+  "chunks_max": 9155,
+  "events_min": 29545,
+  "events_max": 732383,
+  "chunks_min_all": 370
+ },
+ "chunk_count_rule": {
+  "Base": {
+   "auc": 1.0,
+   "normal_logs_as_long_as_the_shortest_attack_log": 0
+  },
+  "App1": {
+   "auc": 1.0,
+   "normal_logs_as_long_as_the_shortest_attack_log": 0
+  },
+  "App2": {
+   "auc": 1.0,
+   "normal_logs_as_long_as_the_shortest_attack_log": 0
+  },
+  "Ver1": {
+   "auc": 1.0,
+   "normal_logs_as_long_as_the_shortest_attack_log": 0
+  },
+  "Ver2": {
+   "auc": 1.0,
+   "normal_logs_as_long_as_the_shortest_attack_log": 0
+  },
+  "Arch1": {
+   "auc": 1.0,
+   "normal_logs_as_long_as_the_shortest_attack_log": 0
+  },
+  "Arch2": {
+   "auc": 1.0,
+   "normal_logs_as_long_as_the_shortest_attack_log": 0
+  }
+ },
+ "label_free_threshold": {
+  "VAE_60": {
+   "seeds": 5,
+   "Base": {
+    "false_alarm_rate": 0.005042016806722689,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.015517241379310345
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9985037406483791,
+    "f1_ci": [
+     0.9955334987593052,
+     1.0
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0375,
+    "recordings": 8,
+    "logs": 119
+   },
+   "App1": {
+    "false_alarm_rate": 0.033009708737864074,
+    "false_alarm_rate_ci": [
+     0.01583684890228153,
+     0.052000000000000005
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9916069858859237,
+    "f1_ci": [
+     0.9876855275045278,
+     0.9960174807108988
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.08,
+    "recordings": 8,
+    "logs": 103
+   },
+   "App2": {
+    "false_alarm_rate": 0.048,
+    "false_alarm_rate_ci": [
+     0.027586206896551724,
+     0.06853146853146853
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9823544879900197,
+    "f1_ci": [
+     0.9751340883064438,
+     0.9901383908306766
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.1,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Ver1": {
+    "false_alarm_rate": 0.014400000000000001,
+    "false_alarm_rate_ci": [
+     0.0031746031746031746,
+     0.02992719660042491
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9955334619988857,
+    "f1_ci": [
+     0.9906703259226887,
+     0.9990049751243781
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.06666666666666668,
+    "recordings": 8,
+    "logs": 125
+   },
+   "Ver2": {
+    "false_alarm_rate": 0.02753623188405797,
+    "false_alarm_rate_ci": [
+     0.011676716386332381,
+     0.044448441247002375
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9906414066504038,
+    "f1_ci": [
+     0.985346492839045,
+     0.9960297522289542
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.08,
+    "recordings": 8,
+    "logs": 138
+   },
+   "Arch1": {
+    "false_alarm_rate": 0.19733333333333333,
+    "false_alarm_rate_ci": [
+     0.14729036155360659,
+     0.24511591478696737
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9314473854250144,
+    "f1_ci": [
+     0.9120428532498259,
+     0.950450895140678
+    ],
+    "false_alarm_rate_per_recording_min": 0.07058823529411765,
+    "false_alarm_rate_per_recording_max": 0.29565217391304344,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Arch2": {
+    "false_alarm_rate": 0.3213333333333333,
+    "false_alarm_rate_ci": [
+     0.23950617283950618,
+     0.4027777777777778
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.8931435902165779,
+    "f1_ci": [
+     0.8734962038813853,
+     0.9152136952822635
+    ],
+    "false_alarm_rate_per_recording_min": 0.11428571428571428,
+    "false_alarm_rate_per_recording_max": 0.5222222222222221,
+    "recordings": 8,
+    "logs": 150
+   }
+  },
+  "VAE_165": {
+   "seeds": 5,
+   "Base": {
+    "false_alarm_rate": 0.025210084033613446,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.05469826525590545
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9925558312655088,
+    "f1_ci": [
+     0.9828009828009827,
+     1.0
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.1,
+    "recordings": 8,
+    "logs": 119
+   },
+   "App1": {
+    "false_alarm_rate": 0.013592233009708738,
+    "false_alarm_rate_ci": [
+     0.0017532613585245164,
+     0.03302752293577982
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9965161537842739,
+    "f1_ci": [
+     0.9915755292099379,
+     0.9995012468827931
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.07142857142857142,
+    "recordings": 8,
+    "logs": 103
+   },
+   "App2": {
+    "false_alarm_rate": 0.012,
+    "false_alarm_rate_ci": [
+     0.00245398773006135,
+     0.02706766917293233
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9955285177529551,
+    "f1_ci": [
+     0.9906048615726035,
+     0.9990049751243781
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.07142857142857142,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Ver1": {
+    "false_alarm_rate": 0.016,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.03333333333333333
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9950248756218907,
+    "f1_ci": [
+     0.9900990099009901,
+     1.0
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.06666666666666667,
+    "recordings": 8,
+    "logs": 125
+   },
+   "Ver2": {
+    "false_alarm_rate": 0.017391304347826087,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.048120300751879695
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9940470728503602,
+    "f1_ci": [
+     0.9843105699205974,
+     1.0
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.125,
+    "recordings": 8,
+    "logs": 138
+   },
+   "Arch1": {
+    "false_alarm_rate": 0.14133333333333334,
+    "false_alarm_rate_ci": [
+     0.10780141843971631,
+     0.17375265522875816
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.9499942972589072,
+    "f1_ci": [
+     0.9370312397471493,
+     0.9632793318741076
+    ],
+    "false_alarm_rate_per_recording_min": 0.07777777777777777,
+    "false_alarm_rate_per_recording_max": 0.21111111111111108,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Arch2": {
+    "false_alarm_rate": 0.8560000000000001,
+    "false_alarm_rate_ci": [
+     0.8,
+     0.9063829787234041
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "f1": 0.7570377948121608,
+    "f1_ci": [
+     0.7466060985214549,
+     0.7675083273811542
+    ],
+    "false_alarm_rate_per_recording_min": 0.6952380952380953,
+    "false_alarm_rate_per_recording_max": 0.9555555555555555,
+    "recordings": 8,
+    "logs": 150
+   }
+  },
+  "VAE_400": {
+   "seeds": 5,
+   "Base": {
+    "false_alarm_rate": 0.025210084033613446,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.053846153846153856
+    ],
+    "recall": 0.985,
+    "recall_ci": [
+     0.9730000000000001,
+     0.9949999999999999
+    ],
+    "f1": 0.9849514962486934,
+    "f1_ci": [
+     0.9734297007318206,
+     0.9944911966315366
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.1,
+    "recordings": 8,
+    "logs": 119
+   },
+   "App1": {
+    "false_alarm_rate": 0.009708737864077669,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.029126213592233007
+    ],
+    "recall": 0.985,
+    "recall_ci": [
+     0.9719999999999999,
+     0.9949999999999999
+    ],
+    "f1": 0.9899009937085248,
+    "f1_ci": [
+     0.9817040823127503,
+     0.9964658481647156
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.07142857142857142,
+    "recordings": 8,
+    "logs": 103
+   },
+   "App2": {
+    "false_alarm_rate": 0.006666666666666666,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.022222222222222223
+    ],
+    "recall": 0.985,
+    "recall_ci": [
+     0.9730000000000001,
+     0.9949999999999999
+    ],
+    "f1": 0.9899009937085248,
+    "f1_ci": [
+     0.9813791404119738,
+     0.9964760385813017
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.07142857142857142,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Ver1": {
+    "false_alarm_rate": 0.024,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.05737704918032786
+    ],
+    "recall": 0.985,
+    "recall_ci": [
+     0.9730000000000001,
+     0.9949999999999999
+    ],
+    "f1": 0.9849514962486934,
+    "f1_ci": [
+     0.9732897349240853,
+     0.994974684500869
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.13333333333333333,
+    "recordings": 8,
+    "logs": 125
+   },
+   "Ver2": {
+    "false_alarm_rate": 0.011594202898550725,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.03609022556390977
+    ],
+    "recall": 0.985,
+    "recall_ci": [
+     0.9730000000000001,
+     0.9949999999999999
+    ],
+    "f1": 0.988414672198866,
+    "f1_ci": [
+     0.9785300151519394,
+     0.9964658481647156
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.1,
+    "recordings": 8,
+    "logs": 138
+   },
+   "Arch1": {
+    "false_alarm_rate": 0.04666666666666667,
+    "false_alarm_rate_ci": [
+     0.019607157548334017,
+     0.08143233082706765
+    ],
+    "recall": 0.985,
+    "recall_ci": [
+     0.9719999999999999,
+     0.9949999999999999
+    ],
+    "f1": 0.9752834243721967,
+    "f1_ci": [
+     0.9622823959380883,
+     0.9865093984883436
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.1411764705882353,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Arch2": {
+    "false_alarm_rate": 0.8253333333333334,
+    "false_alarm_rate_ci": [
+     0.7823899371069182,
+     0.8681159420289856
+    ],
+    "recall": 0.985,
+    "recall_ci": [
+     0.9730000000000001,
+     0.9949999999999999
+    ],
+    "f1": 0.7564943863401286,
+    "f1_ci": [
+     0.7450309876773877,
+     0.7688566010242711
+    ],
+    "false_alarm_rate_per_recording_min": 0.7142857142857143,
+    "false_alarm_rate_per_recording_max": 0.9111111111111111,
+    "recordings": 8,
+    "logs": 150
+   }
+  },
+  "VAE_1067": {
+   "seeds": 3,
+   "Base": {
+    "false_alarm_rate": 0.02521008403361345,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.05469826525590545
+    ],
+    "recall": 0.9183333333333333,
+    "recall_ci": [
+     0.8982916666666667,
+     0.9383333333333334
+    ],
+    "f1": 0.9484731833051768,
+    "f1_ci": [
+     0.9329137802756827,
+     0.9633424667874108
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.10000000000000002,
+    "recordings": 8,
+    "logs": 119
+   },
+   "App1": {
+    "false_alarm_rate": 0.009708737864077669,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.02941176470588235
+    ],
+    "recall": 0.9183333333333333,
+    "recall_ci": [
+     0.8983333333333333,
+     0.9366666666666666
+    ],
+    "f1": 0.9534037046166848,
+    "f1_ci": [
+     0.9400355002450107,
+     0.9649521894263675
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.07142857142857142,
+    "recordings": 8,
+    "logs": 103
+   },
+   "App2": {
+    "false_alarm_rate": 0.006666666666666667,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.022388059701492536
+    ],
+    "recall": 0.9183333333333333,
+    "recall_ci": [
+     0.8983333333333333,
+     0.9383333333333334
+    ],
+    "f1": 0.9534037046166848,
+    "f1_ci": [
+     0.9406890877572384,
+     0.9655288326873688
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.07142857142857142,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Ver1": {
+    "false_alarm_rate": 0.024000000000000004,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.05737704918032787
+    ],
+    "recall": 0.9183333333333333,
+    "recall_ci": [
+     0.8983333333333333,
+     0.9383333333333334
+    ],
+    "f1": 0.9484731833051768,
+    "f1_ci": [
+     0.9329432236379025,
+     0.9624386010858437
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.13333333333333333,
+    "recordings": 8,
+    "logs": 125
+   },
+   "Ver2": {
+    "false_alarm_rate": 0.00966183574879227,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.03007518796992481
+    ],
+    "recall": 0.9183333333333333,
+    "recall_ci": [
+     0.8983333333333334,
+     0.9383333333333334
+    ],
+    "f1": 0.9525775670296218,
+    "f1_ci": [
+     0.9392262410036086,
+     0.9645854755413066
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.08333333333333333,
+    "recordings": 8,
+    "logs": 138
+   },
+   "Arch1": {
+    "false_alarm_rate": 0.6444444444444444,
+    "false_alarm_rate_ci": [
+     0.6099773242630385,
+     0.6732456140350878
+    ],
+    "recall": 0.9183333333333333,
+    "recall_ci": [
+     0.8982916666666667,
+     0.9383333333333334
+    ],
+    "f1": 0.7635918683916153,
+    "f1_ci": [
+     0.7399850488421965,
+     0.7851935226671943
+    ],
+    "false_alarm_rate_per_recording_min": 0.55,
+    "false_alarm_rate_per_recording_max": 0.6956521739130435,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Arch2": {
+    "false_alarm_rate": 0.7999999999999999,
+    "false_alarm_rate_ci": [
+     0.7581699346405228,
+     0.8333333333333334
+    ],
+    "recall": 0.9183333333333333,
+    "recall_ci": [
+     0.8966666666666666,
+     0.9383333333333334
+    ],
+    "f1": 0.7282172372304209,
+    "f1_ci": [
+     0.7130678639730923,
+     0.7429040397514393
+    ],
+    "false_alarm_rate_per_recording_min": 0.6825396825396824,
+    "false_alarm_rate_per_recording_max": 0.8703703703703703,
+    "recordings": 8,
+    "logs": 150
+   }
+  },
+  "AE_60": {
+   "seeds": 5,
+   "Base": {
+    "false_alarm_rate": 0.025210084033613446,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.053846153846153856
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09389671361502347,
+    "f1_ci": [
+     0.09216589861751152,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.1,
+    "recordings": 8,
+    "logs": 119
+   },
+   "App1": {
+    "false_alarm_rate": 0.0,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09523809523809523,
+    "f1_ci": [
+     0.09523809523809523,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0,
+    "recordings": 8,
+    "logs": 103
+   },
+   "App2": {
+    "false_alarm_rate": 0.0,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09523809523809523,
+    "f1_ci": [
+     0.09523809523809523,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Ver1": {
+    "false_alarm_rate": 0.024,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.05692223110755691
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09389671361502347,
+    "f1_ci": [
+     0.09216589861751152,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.13333333333333333,
+    "recordings": 8,
+    "logs": 125
+   },
+   "Ver2": {
+    "false_alarm_rate": 0.007246376811594203,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.022727272727272728
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.0947867298578199,
+    "f1_ci": [
+     0.09389671361502347,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0625,
+    "recordings": 8,
+    "logs": 138
+   },
+   "Arch1": {
+    "false_alarm_rate": 0.029333333333333333,
+    "false_alarm_rate_ci": [
+     0.002797202797202797,
+     0.06474921471273684
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09328731126809316,
+    "f1_ci": [
+     0.09108781636993231,
+     0.09505757037680493
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.15294117647058825,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Arch2": {
+    "false_alarm_rate": 0.6653333333333332,
+    "false_alarm_rate_ci": [
+     0.6242363636363637,
+     0.7044025157232705
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.06478652974624058,
+    "f1_ci": [
+     0.062385129045878444,
+     0.06736976481126278
+    ],
+    "false_alarm_rate_per_recording_min": 0.5733333333333334,
+    "false_alarm_rate_per_recording_max": 0.7523809523809524,
+    "recordings": 8,
+    "logs": 150
+   }
+  },
+  "AE_165": {
+   "seeds": 5,
+   "Base": {
+    "false_alarm_rate": 0.025210084033613446,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.057561388905404555
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09389671361502347,
+    "f1_ci": [
+     0.09174311926605505,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.1,
+    "recordings": 8,
+    "logs": 119
+   },
+   "App1": {
+    "false_alarm_rate": 0.0,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09523809523809523,
+    "f1_ci": [
+     0.09523809523809523,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0,
+    "recordings": 8,
+    "logs": 103
+   },
+   "App2": {
+    "false_alarm_rate": 0.0,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09523809523809523,
+    "f1_ci": [
+     0.09523809523809523,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Ver1": {
+    "false_alarm_rate": 0.024,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.05600000000000001
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09389671361502347,
+    "f1_ci": [
+     0.09216589861751152,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.13333333333333333,
+    "recordings": 8,
+    "logs": 125
+   },
+   "Ver2": {
+    "false_alarm_rate": 0.007246376811594203,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.022388059701492536
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.0947867298578199,
+    "f1_ci": [
+     0.09389671361502347,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0625,
+    "recordings": 8,
+    "logs": 138
+   },
+   "Arch1": {
+    "false_alarm_rate": 0.03333333333333333,
+    "false_alarm_rate_ci": [
+     0.008748641304347824,
+     0.06666666666666667
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09304763497207882,
+    "f1_ci": [
+     0.09109225687995313,
+     0.09462365591397849
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.12941176470588237,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Arch2": {
+    "false_alarm_rate": 0.6346666666666667,
+    "false_alarm_rate_ci": [
+     0.5829787234042553,
+     0.6855345911949685
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.06570314224203079,
+    "f1_ci": [
+     0.06289237829553604,
+     0.0687171486003887
+    ],
+    "false_alarm_rate_per_recording_min": 0.52,
+    "false_alarm_rate_per_recording_max": 0.7428571428571429,
+    "recordings": 8,
+    "logs": 150
+   }
+  },
+  "AE_400": {
+   "seeds": 5,
+   "Base": {
+    "false_alarm_rate": 0.025210084033613446,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.0546875
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09389671361502347,
+    "f1_ci": [
+     0.09216589861751152,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.1,
+    "recordings": 8,
+    "logs": 119
+   },
+   "App1": {
+    "false_alarm_rate": 0.0,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09523809523809523,
+    "f1_ci": [
+     0.09523809523809523,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0,
+    "recordings": 8,
+    "logs": 103
+   },
+   "App2": {
+    "false_alarm_rate": 0.0,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09523809523809523,
+    "f1_ci": [
+     0.09523809523809523,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Ver1": {
+    "false_alarm_rate": 0.024,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.056910569105691054
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09389671361502347,
+    "f1_ci": [
+     0.09216589861751152,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.13333333333333333,
+    "recordings": 8,
+    "logs": 125
+   },
+   "Ver2": {
+    "false_alarm_rate": 0.007246376811594203,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.022556390977443608
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.0947867298578199,
+    "f1_ci": [
+     0.09389671361502347,
+     0.09523809523809523
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.0625,
+    "recordings": 8,
+    "logs": 138
+   },
+   "Arch1": {
+    "false_alarm_rate": 0.06266666666666666,
+    "false_alarm_rate_ci": [
+     0.04096088579670796,
+     0.08695947944395149
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.09146858734932237,
+    "f1_ci": [
+     0.09009213410801611,
+     0.09276123903873851
+    ],
+    "false_alarm_rate_per_recording_min": 0.02,
+    "false_alarm_rate_per_recording_max": 0.11764705882352941,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Arch2": {
+    "false_alarm_rate": 0.6599999999999999,
+    "false_alarm_rate_ci": [
+     0.6217578231292517,
+     0.6948856209150326
+    ],
+    "recall": 0.05,
+    "recall_ci": [
+     0.05,
+     0.05
+    ],
+    "f1": 0.0650440846827159,
+    "f1_ci": [
+     0.06280643739299997,
+     0.0676325621230874
+    ],
+    "false_alarm_rate_per_recording_min": 0.5733333333333334,
+    "false_alarm_rate_per_recording_max": 0.7238095238095238,
+    "recordings": 8,
+    "logs": 150
+   }
+  },
+  "AE_1067": {
+   "seeds": 3,
+   "Base": {
+    "false_alarm_rate": 0.047619047619047616,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.10594889463106515
+    ],
+    "recall": 0.09499999999999999,
+    "recall_ci": [
+     0.08833333333333333,
+     0.10166666666666667
+    ],
+    "f1": 0.16680538556845123,
+    "f1_ci": [
+     0.15500506278835408,
+     0.17987244018889714
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.20000000000000004,
+    "recordings": 8,
+    "logs": 119
+   },
+   "App1": {
+    "false_alarm_rate": 0.006472491909385113,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.01941747572815534
+    ],
+    "recall": 0.09499999999999999,
+    "recall_ci": [
+     0.08833333333333333,
+     0.10166666666666667
+    ],
+    "f1": 0.17070286263702336,
+    "f1_ci": [
+     0.15905054072600497,
+     0.1823551420364066
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.047619047619047616,
+    "recordings": 8,
+    "logs": 103
+   },
+   "App2": {
+    "false_alarm_rate": 0.011111111111111112,
+    "false_alarm_rate_ci": [
+     0.0,
+     0.027454361054766716
+    ],
+    "recall": 0.09499999999999999,
+    "recall_ci": [
+     0.08833333333333333,
+     0.10166666666666667
+    ],
+    "f1": 0.16993854518082455,
+    "f1_ci": [
+     0.15833670497996954,
+     0.1820909647608974
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.047619047619047616,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Ver1": {
+    "false_alarm_rate": 0.02666666666666667,
+    "false_alarm_rate_ci": [
+     0.005291005291005291,
+     0.05913978494623656
+    ],
+    "recall": 0.09499999999999999,
+    "recall_ci": [
+     0.08833333333333333,
+     0.10166666666666667
+    ],
+    "f1": 0.16858967112867876,
+    "f1_ci": [
+     0.15681012427698837,
+     0.18001547113003388
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.13333333333333333,
+    "recordings": 8,
+    "logs": 125
+   },
+   "Ver2": {
+    "false_alarm_rate": 0.0748792270531401,
+    "false_alarm_rate_ci": [
+     0.04136205888455082,
+     0.10869693699249665
+    ],
+    "recall": 0.09499999999999999,
+    "recall_ci": [
+     0.08833333333333333,
+     0.10166666666666667
+    ],
+    "f1": 0.16325671793306948,
+    "f1_ci": [
+     0.1514510440272961,
+     0.17544947436210195
+    ],
+    "false_alarm_rate_per_recording_min": 0.0,
+    "false_alarm_rate_per_recording_max": 0.14814814814814814,
+    "recordings": 8,
+    "logs": 138
+   },
+   "Arch1": {
+    "false_alarm_rate": 0.64,
+    "false_alarm_rate_ci": [
+     0.5942862640873707,
+     0.677706033848418
+    ],
+    "recall": 0.09499999999999999,
+    "recall_ci": [
+     0.08833333333333333,
+     0.10166666666666667
+    ],
+    "f1": 0.11999760364246344,
+    "f1_ci": [
+     0.11068266683186057,
+     0.12971082481548663
+    ],
+    "false_alarm_rate_per_recording_min": 0.5,
+    "false_alarm_rate_per_recording_max": 0.7101449275362318,
+    "recordings": 8,
+    "logs": 150
+   },
+   "Arch2": {
+    "false_alarm_rate": 0.8977777777777778,
+    "false_alarm_rate_ci": [
+     0.833306100217865,
+     0.9527186761229314
+    ],
+    "recall": 0.09499999999999999,
+    "recall_ci": [
+     0.08833333333333333,
+     0.10166666666666667
+    ],
+    "f1": 0.10650412389542824,
+    "f1_ci": [
+     0.09906421149437909,
+     0.11443762503516405
+    ],
+    "false_alarm_rate_per_recording_min": 0.7142857142857143,
+    "false_alarm_rate_per_recording_max": 1.0,
+    "recordings": 8,
+    "logs": 150
+   }
+  }
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "CVE-2015-8562__50.scap": {
+  "reader_events": 51401,
+  "sysdig_lines": 47953,
+  "matched": 47953,
+  "name_and_direction_agree": 47953,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 4174
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 2750,
+   "groupadded": 460,
+   "useradded": 238
+  }
+ },
+ "CVE-2016-4029__50.scap": {
+  "reader_events": 128495,
+  "sysdig_lines": 121225,
+  "matched": 121225,
+  "name_and_direction_agree": 121225,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 13490
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 6536,
+   "groupadded": 483,
+   "useradded": 251
+  }
+ },
+ "CVE-2017-8917__50.scap": {
+  "reader_events": 120244,
+  "sysdig_lines": 116915,
+  "matched": 116915,
+  "name_and_direction_agree": 116915,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 22146
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 2720,
+   "groupadded": 399,
+   "useradded": 210
+  }
+ },
+ "CVE-2020-15257__50.scap": {
+  "reader_events": 167560,
+  "sysdig_lines": 163960,
+  "matched": 163960,
+  "name_and_direction_agree": 163960,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 6094
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 3249,
+   "groupadded": 224,
+   "useradded": 127
+  }
+ },
+ "CVE-2021-30465__50.scap": {
+  "reader_events": 573944,
+  "sysdig_lines": 562786,
+  "matched": 562786,
+  "name_and_direction_agree": 562786,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 43002
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 10425,
+   "groupadded": 482,
+   "useradded": 251
+  }
+ },
+ "CVE-2022-1708__50.scap": {
+  "reader_events": 613305,
+  "sysdig_lines": 602595,
+  "matched": 602595,
+  "name_and_direction_agree": 602595,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 43184
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 10351,
+   "groupadded": 229,
+   "useradded": 130
+  }
+ },
+ "CWE-400__50.scap": {
+  "reader_events": 69619,
+  "sysdig_lines": 64332,
+  "matched": 64332,
+  "name_and_direction_agree": 64332,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 6318
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 4680,
+   "groupadded": 398,
+   "useradded": 209
+  }
+ },
+ "jinja-2-containerd-runc__50.scap": {
+  "reader_events": 130152,
+  "sysdig_lines": 119530,
+  "matched": 119530,
+  "name_and_direction_agree": 119530,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 16384
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 10051,
+   "groupadded": 375,
+   "useradded": 196
+  }
+ },
+ "joomla-3-containerd-runc__50.scap": {
+  "reader_events": 173921,
+  "sysdig_lines": 162349,
+  "matched": 162349,
+  "name_and_direction_agree": 162349,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "dedicated event, printed as newfstatat": 32626
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 10904,
+   "groupadded": 439,
+   "useradded": 229
+  }
+ },
+ "wordpress-4-containerd-runc__50.scap": {
+  "reader_events": 183650,
+  "sysdig_lines": 174695,
+  "matched": 174695,
+  "name_and_direction_agree": 174695,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "generic event, printed as newfstatat": 17288
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 8528,
+   "groupadded": 275,
+   "useradded": 152
+  }
+ },
+ "wordpress-5-containerd-runc__50.scap": {
+  "reader_events": 190727,
+  "sysdig_lines": 180534,
+  "matched": 180534,
+  "name_and_direction_agree": 180534,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "generic event, printed as newfstatat": 14804
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 9530,
+   "groupadded": 434,
+   "useradded": 229
+  }
+ },
+ "wordpress-6-containerd-gvisor__50.scap": {
+  "reader_events": 575096,
+  "sysdig_lines": 562250,
+  "matched": 562250,
+  "name_and_direction_agree": 562250,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "generic event, printed as newfstatat": 236516
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 12317,
+   "groupadded": 340,
+   "useradded": 189
+  }
+ },
+ "wordpress-6-containerd-runc__51.scap": {
+  "reader_events": 172022,
+  "sysdig_lines": 163076,
+  "matched": 163076,
+  "name_and_direction_agree": 163076,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "generic event, printed as newfstatat": 16754
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 8549,
+   "groupadded": 254,
+   "useradded": 143
+  }
+ },
+ "wordpress-6-crio-runc__50.scap": {
+  "reader_events": 364418,
+  "sysdig_lines": 356545,
+  "matched": 356545,
+  "name_and_direction_agree": 356545,
+  "sysdig_lines_without_reader_event": 0,
+  "disagreements": [],
+  "newfstatat": {
+   "generic event, printed as newfstatat": 9912
+  },
+  "not_printed_by_sysdig": {
+   "procinfo": 7659,
+   "groupadded": 131,
+   "useradded": 83
+  }
+ }
+}

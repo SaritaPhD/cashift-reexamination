@@ -1,0 +1,3 @@
+Qwen2.5-7B-Instruct ok in 1902 s
+Phi-3.5-mini-instruct ok in 631 s
+Qwen2.5-3B-Instruct ok in 509 s

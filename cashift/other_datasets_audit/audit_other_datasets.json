@@ -1,0 +1,137 @@
+{
+ "ADFA-LD": {
+  "note": "parts 0/1/2 = normal (3567/892/746), part 3 = attack (746); attack has no training part, so the rule is fitted on normal train + first half of attacks and scored on normal test + second half",
+  "sequence length": {
+   "normal": {
+    "n": 746,
+    "min": 81,
+    "q25": 161,
+    "median": 343,
+    "q75": 447,
+    "max": 3666
+   },
+   "attack": {
+    "n": 373,
+    "min": 77,
+    "q25": 147,
+    "median": 330,
+    "q75": 666,
+    "max": 2203
+   },
+   "auc": 0.5222257760783158,
+   "rule": "flag if sequence length < 187",
+   "balanced_accuracy": 0.5140750670241288
+  },
+  "distinct call numbers": {
+   "normal": {
+    "n": 746,
+    "min": 1,
+    "q25": 15,
+    "median": 24,
+    "q75": 26,
+    "max": 52
+   },
+   "attack": {
+    "n": 373,
+    "min": 1,
+    "q25": 5,
+    "median": 8,
+    "q75": 17,
+    "max": 36
+   },
+   "auc": 0.8122210322793953,
+   "rule": "flag if distinct call numbers < 11",
+   "balanced_accuracy": 0.7339142091152815
+  }
+ },
+ "PLAID": {
+  "note": "parts 0/1/2 = normal, part 3 = attack (1145); same fitting scheme as ADFA-LD",
+  "sequence length": {
+   "normal": {
+    "n": 1145,
+    "min": 9,
+    "q25": 62,
+    "median": 72,
+    "q75": 292,
+    "max": 2677
+   },
+   "attack": {
+    "n": 573,
+    "min": 8,
+    "q25": 55,
+    "median": 61,
+    "q75": 122,
+    "max": 3650
+   },
+   "auc": 0.6394003825723801,
+   "rule": "flag if sequence length < 62",
+   "balanced_accuracy": 0.7150171090636122
+  },
+  "distinct call numbers": {
+   "normal": {
+    "n": 1145,
+    "min": 4,
+    "q25": 24,
+    "median": 25,
+    "q75": 27,
+    "max": 49
+   },
+   "attack": {
+    "n": 573,
+    "min": 3,
+    "q25": 15,
+    "median": 16,
+    "q75": 26,
+    "max": 47
+   },
+   "auc": 0.6866991319722292,
+   "rule": "flag if distinct call numbers < 18",
+   "balanced_accuracy": 0.7512883239214431
+  }
+ },
+ "DongTing": {
+  "note": "DT-Normal parts 0/1 vs DT-Abnormal parts 0/1 (class given by file name); rule fitted on part 0, scored on part 1",
+  "sequence length": {
+   "normal": {
+    "n": 656,
+    "min": 20,
+    "q25": 42,
+    "median": 61,
+    "q75": 105,
+    "max": 4403
+   },
+   "attack": {
+    "n": 789,
+    "min": 27,
+    "q25": 31,
+    "median": 33,
+    "q75": 38,
+    "max": 4484
+   },
+   "auc": 0.7941822003771368,
+   "rule": "flag if sequence length < 39",
+   "balanced_accuracy": 0.8474189696744876
+  },
+  "distinct call numbers": {
+   "normal": {
+    "n": 656,
+    "min": 9,
+    "q25": 15,
+    "median": 21,
+    "q75": 25,
+    "max": 64
+   },
+   "attack": {
+    "n": 789,
+    "min": 12,
+    "q25": 13,
+    "median": 15,
+    "q75": 17,
+    "max": 42
+   },
+   "auc": 0.7507960060589199,
+   "rule": "flag if distinct call numbers < 19",
+   "balanced_accuracy": 0.7522556725091966
+  }
+ }
+}

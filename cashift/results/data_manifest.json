@@ -1,0 +1,661 @@
+{
+ "cashift": [
+  {
+   "archive": "Attacks.zip",
+   "bytes": 3315457345,
+   "md5": "93210b5295b380ce883ba0705d74d7d1",
+   "sets": {
+    "CVE-2015-8562": {
+     "recordings": 100,
+     "compressed": 88211481,
+     "uncompressed": 768445288,
+     "listing_sha256": "effdb231717a28dc9fc621ddc7289063c2e2351986bef1d3f441ac0245728bb0"
+    },
+    "CVE-2016-10033": {
+     "recordings": 100,
+     "compressed": 83141454,
+     "uncompressed": 714396780,
+     "listing_sha256": "b601bce16dd221d2f1171d16ba16ead0bf1aa3d1f496c68d6d489e9c8dc2d2b5"
+    },
+    "CVE-2016-4029": {
+     "recordings": 100,
+     "compressed": 144804851,
+     "uncompressed": 1156457004,
+     "listing_sha256": "7b73c926a20f75ed53890224a196816c566f72836054a93c1e7c661e4f26f3aa"
+    },
+    "CVE-2016-5487": {
+     "recordings": 100,
+     "compressed": 67755280,
+     "uncompressed": 581403852,
+     "listing_sha256": "41a49c30d50b9a26cdc6c13f8b1a82312f02823a2af49b8feeca40c952ff80fd"
+    },
+    "CVE-2017-8917": {
+     "recordings": 100,
+     "compressed": 96595036,
+     "uncompressed": 813851264,
+     "listing_sha256": "3c522ee84c1d43ceaa965fa5c932384ab05fb0de341e71f47e5c48876b8cdf22"
+    },
+    "CVE-2019-17671": {
+     "recordings": 100,
+     "compressed": 80661758,
+     "uncompressed": 658776916,
+     "listing_sha256": "f588fc14dfd96fc2650ef518939e23776ac4c001a653133ee311f8b2c6a20177"
+    },
+    "CVE-2019-5736": {
+     "recordings": 100,
+     "compressed": 62584491,
+     "uncompressed": 544479504,
+     "listing_sha256": "45deda3e97d2afe7c6dc51cf82d9428d9accfb547df24b57a881f87b6a1c9d98"
+    },
+    "CVE-2019-8341": {
+     "recordings": 100,
+     "compressed": 78686704,
+     "uncompressed": 632100188,
+     "listing_sha256": "ee6f473c06dc10e635f518896a9eac424f7a7f1bff057b0e20e8f6666fdec280"
+    },
+    "CVE-2020-14386": {
+     "recordings": 100,
+     "compressed": 261442012,
+     "uncompressed": 2060373564,
+     "listing_sha256": "02d7768287134df28211da59376c229ae9f4b1aae93b8f6f2cad8939b9ac982d"
+    },
+    "CVE-2020-15257": {
+     "recordings": 100,
+     "compressed": 145524431,
+     "uncompressed": 1125319760,
+     "listing_sha256": "2fcc5ad915365b2f1159a045cc01ab35f85e5bf42d9955552c2fea80baa138ec"
+    },
+    "CVE-2021-23132": {
+     "recordings": 100,
+     "compressed": 68476243,
+     "uncompressed": 582793448,
+     "listing_sha256": "eb73a2ebcbe9fa30766cba6b96531d722fbce4c6c011c55ccf3d24a5349db1b8"
+    },
+    "CVE-2021-25742": {
+     "recordings": 100,
+     "compressed": 83687338,
+     "uncompressed": 768058828,
+     "listing_sha256": "13782e364a13253e80bf651d5dcf49e33205b896c3f16abe68d23ddbb2dfad8a"
+    },
+    "CVE-2021-25743": {
+     "recordings": 100,
+     "compressed": 223417909,
+     "uncompressed": 1738593060,
+     "listing_sha256": "da23e6e5092d11eb05a5a7a429ff7f41cfe7a49989126e04a3e870067e66aa0f"
+    },
+    "CVE-2021-30465": {
+     "recordings": 100,
+     "compressed": 604852935,
+     "uncompressed": 4482130396,
+     "listing_sha256": "13741d7b5c706de0dc4b48e3af7e234ae23aafe2bae9395164d277ee028c42b1"
+    },
+    "CVE-2022-1708": {
+     "recordings": 100,
+     "compressed": 465069533,
+     "uncompressed": 3620614384,
+     "listing_sha256": "9f12e1eba77cfea217d6379c7b718a037e3c3988fbeb36dcf7d7f93394631648"
+    },
+    "CVE-2023-23752": {
+     "recordings": 100,
+     "compressed": 96691596,
+     "uncompressed": 833727048,
+     "listing_sha256": "df08d51eb2ec9a395c08cdc034cd73f6cfb76a12ad95657b2cb64a54a07496ef"
+    },
+    "CVE-2024-1086": {
+     "recordings": 100,
+     "compressed": 116121522,
+     "uncompressed": 972863408,
+     "listing_sha256": "a59fef3a09f1ce3dfd8041d5e6efdca7e11c1ae57ddc13596b93dd9e367a5497"
+    },
+    "CVE-2024-21626": {
+     "recordings": 100,
+     "compressed": 339137891,
+     "uncompressed": 2570053092,
+     "listing_sha256": "10a710f37302a4feb57f15802ec1b017ec83b5c7248382758edc16a1fc93ca61"
+    },
+    "CWE-200": {
+     "recordings": 100,
+     "compressed": 108247710,
+     "uncompressed": 886604508,
+     "listing_sha256": "80a35cd7aafa71548b789e57d6e98c7fb5a7b31d18e7231d03d92abe9eb2bd4c"
+    },
+    "CWE-400": {
+     "recordings": 100,
+     "compressed": 100001476,
+     "uncompressed": 822980876,
+     "listing_sha256": "cc33deb3a3d72709cd52a77017025e153bf1d483934fa80832390b5bb0647b58"
+    }
+   }
+  },
+  {
+   "archive": "Normal.zip",
+   "bytes": 17736092566,
+   "md5": "a7801abaef40915dbec19f63f3662006",
+   "sets": {
+    "wordpress-5.6-containerd-runc": {
+     "recordings": 1499,
+     "compressed": 2697999517,
+     "uncompressed": 21723104388,
+     "listing_sha256": "e56a70336dde1dae9eb7148b5f675c460ee7f84838680707f01622d0429e3cce"
+    },
+    "jinja-2-containerd-runc": {
+     "recordings": 1499,
+     "compressed": 2309456038,
+     "uncompressed": 18688800064,
+     "listing_sha256": "0c6ce4c3f41bcaea55c9acba67abba1008d84560bd635e330495b9f8638e37cd"
+    },
+    "joomla-3-containerd-runc": {
+     "recordings": 1499,
+     "compressed": 3179529599,
+     "uncompressed": 27799864936,
+     "listing_sha256": "b64218511352aab0cfe26fe6b5b8a3cfc726a1b67a530205935dad2ba38a0bc7"
+    },
+    "wordpress-4-containerd-runc": {
+     "recordings": 1499,
+     "compressed": 2375151007,
+     "uncompressed": 19480067960,
+     "listing_sha256": "d2deab1c2a61b0958679dbb8c07851f697a1ed3d26ad4ae47f8f90bb7a699b29"
+    },
+    "wordpress-6-containerd-gvisor": {
+     "recordings": 1499,
+     "compressed": 4755028481,
+     "uncompressed": 47662771952,
+     "listing_sha256": "d01ddc0151bc52565de765864e7bd77a29481ee09794b60305f606cc3d24d3a2"
+    },
+    "wordpress-6-containerd-runc": {
+     "recordings": 1489,
+     "compressed": 2416328408,
+     "uncompressed": 19690242960,
+     "listing_sha256": "67da42796a11b328e28f84053d8dfd745144f92a4ca7ed51495f49f48a96bb08"
+    }
+   }
+  },
+  {
+   "archive": "wordpress-6-crio-runc.zip",
+   "bytes": 4596845951,
+   "md5": "9df6e05228b434e4845925f61227e533",
+   "sets": {
+    "wordpress-6-crio-runc": {
+     "recordings": 1499,
+     "compressed": 4596561897,
+     "uncompressed": 37313426952,
+     "listing_sha256": "505922fbceebabdb3bd41a14967e234156f732b7fe6a06bef19878374ebe6bad"
+    }
+   }
+  }
+ ],
+ "lidds": [
+  {
+   "archive": "Bruteforce_CWE-307.zip",
+   "bytes": 1351790868,
+   "md5": "7740d341e2adba321f8d71fbd61ac95c",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 243904785,
+     "recordings": 210,
+     "listing_sha256": "4503ee512226db96ea3632174b83b2cd60ba875b891f15688a953b7707c1e0f3"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 62174653,
+     "recordings": 60,
+     "listing_sha256": "a1a23bace1be7579dd655a7e6b88e008679f3d66728b006940b5adaf3e60b274"
+    },
+    "test/normal_and_attack": {
+     "files": 139,
+     "uncompressed": 150364915,
+     "recordings": 139,
+     "listing_sha256": "51f38e4ff43443caa3fc45e803b793252e2e2ebc1bb96a3cccf950fabda23e70"
+    },
+    "test/normal": {
+     "files": 768,
+     "uncompressed": 894941147,
+     "recordings": 768,
+     "listing_sha256": "d94e759b78d4bbe91c9d5ddca29712df4c55e558039b42da53948c40f58cd76e"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2012-2122.zip",
+   "bytes": 710616463,
+   "md5": "17f426320f08f592b349eccf2ea913b9",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 60262058,
+     "recordings": 210,
+     "listing_sha256": "7c223c7305b495aa5f58b03585f0bd272b5a27e38dfeb6b9e57d20e76ee926b6"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 15233858,
+     "recordings": 60,
+     "listing_sha256": "70888e69bb1dc16c9bd928587aba31c181e01e225585c89fab3530d2230eadf4"
+    },
+    "test/normal_and_attack": {
+     "files": 120,
+     "uncompressed": 424274325,
+     "recordings": 120,
+     "listing_sha256": "2891ecb97c9e12c59ed27ac408b799f3f47c4a2532827d680cb582a27643eab9"
+    },
+    "test/normal": {
+     "files": 762,
+     "uncompressed": 225047256,
+     "recordings": 762,
+     "listing_sha256": "f3b9f55ca9b7eabab85551855b8dc8b13ac42e0594bdbef5b197d16fbfd61fd7"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2014-0160.zip",
+   "bytes": 410943665,
+   "md5": "934d8ffae74c2034302a9be1a12b6481",
+   "parts": {
+    "training": {
+     "files": 214,
+     "uncompressed": 79448103,
+     "recordings": 210,
+     "listing_sha256": "a468fa16bbab67ec33b2bffbc920e91f28153fc043dffa25a3a06b6e5058928c"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 19825976,
+     "recordings": 60,
+     "listing_sha256": "e7e785d61105702d3cd658e83a76744d52f63e4a29c808d76dad4ade1683ee3c"
+    },
+    "test/normal_and_attack": {
+     "files": 124,
+     "uncompressed": 23414922,
+     "recordings": 120,
+     "listing_sha256": "47ebe572bb64e3fe6dcdbd48d61020ed2bcc0756905fbcaf71fb3bf5835d2457"
+    },
+    "test/normal": {
+     "files": 758,
+     "uncompressed": 289436783,
+     "recordings": 758,
+     "listing_sha256": "77dd7d8896401915bc88a53550eadc64cb5fb7d172737caaa4e2a38ebe903d9b"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2017-12635_6.zip",
+   "bytes": 13048063611,
+   "md5": "f39364a394e4a2b75f83b9679afe0ba8",
+   "parts": {
+    "training": {
+     "files": 208,
+     "uncompressed": 1626974077,
+     "recordings": 208,
+     "listing_sha256": "b0527d5222eae819acd21b2b2046873d4f5868aca4f9e0ce9a31432e846e43bd"
+    },
+    "validation": {
+     "files": 58,
+     "uncompressed": 442232821,
+     "recordings": 58,
+     "listing_sha256": "4ec802571c71d43863f9a7d546330454a8f8f7bce19df6a42bd90e1ee06a053d"
+    },
+    "test/normal_and_attack": {
+     "files": 119,
+     "uncompressed": 5437594095,
+     "recordings": 119,
+     "listing_sha256": "b2c0589cb504850d3ee371d90f08e50a3ea71c6fb04431b168a7d38298feecea"
+    },
+    "test/normal": {
+     "files": 753,
+     "uncompressed": 6078943183,
+     "recordings": 753,
+     "listing_sha256": "513130d35be213066e662bee47e919cffde8db037ee856e620b9a81ccafca3ba"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2017-7529.zip",
+   "bytes": 6129362561,
+   "md5": "461be4e6eea69d7cd1d086619d98168a",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 1135191752,
+     "recordings": 210,
+     "listing_sha256": "71684e4fb7eead33ad10ac9eb2ff731e87e985e6e34e582328c09aec79e2c988"
+    },
+    "validation": {
+     "files": 52,
+     "uncompressed": 303539686,
+     "recordings": 52,
+     "listing_sha256": "6051983a8a99143391f032618ebedbe83b24212a9ac0ce9f3d96283aae75a9dc"
+    },
+    "test/normal_and_attack": {
+     "files": 119,
+     "uncompressed": 457554175,
+     "recordings": 119,
+     "listing_sha256": "e22caae5d655b4ac0c9b57720a7da9ba4e75a8153ec1093f572d49d479e62be5"
+    },
+    "test/normal": {
+     "files": 729,
+     "uncompressed": 4232075875,
+     "recordings": 729,
+     "listing_sha256": "380aaddb7adfe3293bcfb4d4c53edbd5258ab70703380c64b0f30af29ab9ec59"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2018-3760.zip",
+   "bytes": 4295182168,
+   "md5": "08be1bf8d02086db2404cb02301d8ac7",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 830539466,
+     "recordings": 210,
+     "listing_sha256": "597ebbd378fcaaf6aaf5fb8c35e1c8bf62767bbd15861c7c8859bfa5179b5b45"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 206148856,
+     "recordings": 60,
+     "listing_sha256": "600f0106db28a92fea9a0d8078669512c8ac4d5f50e50b2fc8db479624a5807f"
+    },
+    "test/normal_and_attack": {
+     "files": 122,
+     "uncompressed": 279924171,
+     "recordings": 122,
+     "listing_sha256": "e4f40947c884cf5c0939f2456a5b7ef46e9264d6eb5d879daf2cc18c3a060bf3"
+    },
+    "test/normal": {
+     "files": 737,
+     "uncompressed": 2989285369,
+     "recordings": 737,
+     "listing_sha256": "f5a94242186c41b447c044a389d4f2aa1d48ca3fc5b4d8754515a7e49eacae47"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2019-5418.zip",
+   "bytes": 7766507272,
+   "md5": "d2bf8696724862c57f8677dce31f6044",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 1503067931,
+     "recordings": 210,
+     "listing_sha256": "fa2d68a2704c6aeade31af82bffde76375934ac0521f8e62cff664b00ab61c1b"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 365581642,
+     "recordings": 60,
+     "listing_sha256": "552a59a56c85bc779894b4206e2e15a57d6e3ec9270b8cb1dc847e8fc5426a25"
+    },
+    "test/normal_and_attack": {
+     "files": 120,
+     "uncompressed": 372918765,
+     "recordings": 120,
+     "listing_sha256": "782cbdf0d35990f01ad4bd0f47451019a1778616cca32c5ccde5879c3ceb6bc4"
+    },
+    "test/normal": {
+     "files": 760,
+     "uncompressed": 5556357168,
+     "recordings": 760,
+     "listing_sha256": "831ab9372e0d55c5ec9249cace9f917741dc113da2a0b2b4949800de86510d7f"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2020-13942.zip",
+   "bytes": 16378956107,
+   "md5": "0ec7bdaa25844f33d4910d11be61260c",
+   "parts": {
+    "training": {
+     "files": 211,
+     "uncompressed": 3084711493,
+     "recordings": 211,
+     "listing_sha256": "2244e5d044a52d9c2f117883b2c34951eae45840acee2facf2efd3f972ef537f"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 842434278,
+     "recordings": 60,
+     "listing_sha256": "8140cbb4ad73b23955975287ec9520a0a7c22282fd5bb409e04e45de34b64af7"
+    },
+    "test/normal_and_attack": {
+     "files": 118,
+     "uncompressed": 1231138250,
+     "recordings": 118,
+     "listing_sha256": "b166e2a7678065a2d96a9f88cf91b80b1f8446a06404feb2e41c91db1276d610"
+    },
+    "test/normal": {
+     "files": 756,
+     "uncompressed": 11264737669,
+     "recordings": 756,
+     "listing_sha256": "29b0e8c1c82c7d8dfa0e9c07fd254096b412c1ed74e484021d4ce81408c4e95b"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2020-23839.zip",
+   "bytes": 1495561854,
+   "md5": "351632d5689974b747937516c450e7cd",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 279481283,
+     "recordings": 210,
+     "listing_sha256": "a86051972caa98f4b38bdec375be9ac7b13bb045c0be3538d2c66b0119dd9fae"
+    },
+    "validation": {
+     "files": 57,
+     "uncompressed": 65458025,
+     "recordings": 57,
+     "listing_sha256": "101c5ca3c7589533b630d670d0fba0f33f51a46e977394f30695671f4159cd57"
+    },
+    "test/normal_and_attack": {
+     "files": 120,
+     "uncompressed": 87850093,
+     "recordings": 120,
+     "listing_sha256": "f6f5c754b4a3039796178d66cc358ca5c2c6c8c07791516ba3ac059cb0066c95"
+    },
+    "test/normal": {
+     "files": 760,
+     "uncompressed": 1078577063,
+     "recordings": 760,
+     "listing_sha256": "b64cd3356e874a66fe7297d6aa2895f8665bb6549639f8611fc2555391349c75"
+    }
+   }
+  },
+  {
+   "archive": "CVE-2020-9484.zip",
+   "bytes": 5493601765,
+   "md5": "f3ca4047a4450ed393c4ef501a8091ce",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 1078389323,
+     "recordings": 210,
+     "listing_sha256": "8fb3c09b9bfd3efc00e5f1f040c75700d7d76fd95bd758a159549c5daf2eb04f"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 286345660,
+     "recordings": 60,
+     "listing_sha256": "9224a90841a7fcf2418fe756e42074de6ae47c598ac8d45e0bce22f70477fc09"
+    },
+    "test/normal_and_attack": {
+     "files": 120,
+     "uncompressed": 283460370,
+     "recordings": 120,
+     "listing_sha256": "24897ca3bcfd982ec261b52a7012c06e6e0b1d2567e4d889b2bff9e235495aa0"
+    },
+    "test/normal": {
+     "files": 759,
+     "uncompressed": 3917341220,
+     "recordings": 759,
+     "listing_sha256": "fc6ccd93bd18428c30d84278284bf02630f9c05ba48d7775720d872b16daff26"
+    }
+   }
+  },
+  {
+   "archive": "CWE-89-SQL-injection.zip",
+   "bytes": 3954598058,
+   "md5": "063a34a414b738205b3a64411df8321e",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 703806823,
+     "recordings": 210,
+     "listing_sha256": "571148033589888a9cf880cfad7687ad793f6ff1d88b02858fb83ed5f4f61867"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 189803468,
+     "recordings": 60,
+     "listing_sha256": "426ef5ce63829a02ccee26c9f7744f6be853a4c880c10e64575a2508ff7b205a"
+    },
+    "test/normal_and_attack": {
+     "files": 120,
+     "uncompressed": 467897906,
+     "recordings": 120,
+     "listing_sha256": "84818ac2eedf6adb2bbf73d801d2cbc7cf8e3a0ff2708b589e9894fc8e1f56ff"
+    },
+    "test/normal": {
+     "files": 760,
+     "uncompressed": 2619898067,
+     "recordings": 760,
+     "listing_sha256": "7b834a0f49524cc9ea04a4cfeb145487e9159882e1263329148ab57579556951"
+    }
+   }
+  },
+  {
+   "archive": "EPS_CWE-434.zip",
+   "bytes": 10725890972,
+   "md5": "0709dfe415fbb94036d139736df02ebf",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 2048190650,
+     "recordings": 210,
+     "listing_sha256": "5701756558f12c77bb50a6218a65a312a25b2031f50bd71c61c95a8b86cf2586"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 515973069,
+     "recordings": 60,
+     "listing_sha256": "646f673d300059c0b4d037dc71560fd236089791662214666be4e3a176cfab8a"
+    },
+    "test/normal_and_attack": {
+     "files": 121,
+     "uncompressed": 400117770,
+     "recordings": 121,
+     "listing_sha256": "f68d248ed8267a64c845f6320800e735ecaac57e8adef19578de8ee4fa46a81c"
+    },
+    "test/normal": {
+     "files": 759,
+     "uncompressed": 7763375134,
+     "recordings": 759,
+     "listing_sha256": "b750850a7f5ba04e8efdfef5ea4464a3503fb08f1622f7a19cc17dc1ed6a0910"
+    }
+   }
+  },
+  {
+   "archive": "Juice-Shop.zip",
+   "bytes": 7838732869,
+   "md5": "34d6da05654e08e91c74055f2c6387e5",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 1481940398,
+     "recordings": 210,
+     "listing_sha256": "b8b1e2bebfd914fe3dbdad59619e669257e94d1e73f37d8fe6964de00107d381"
+    },
+    "validation": {
+     "files": 60,
+     "uncompressed": 339623026,
+     "recordings": 60,
+     "listing_sha256": "ae6741eacd9966468481207c248ae48de9aeadde51d1fe8db5d510e016e618c3"
+    },
+    "test/normal_and_attack": {
+     "files": 121,
+     "uncompressed": 532221963,
+     "recordings": 121,
+     "listing_sha256": "51cb2b39fcbad9a990f7a3c94e486449862997b8b79039c1029f536ccec44ce5"
+    },
+    "test/normal": {
+     "files": 760,
+     "uncompressed": 5508293938,
+     "recordings": 760,
+     "listing_sha256": "c1d798ef40023dc5f7fd58e6abb2630d4098c47d6e1a290aaf09dd816c36c4fc"
+    }
+   }
+  },
+  {
+   "archive": "PHP_CWE-434.zip",
+   "bytes": 4045353989,
+   "md5": "844398ce8f532609d8e414bb5ab98270",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 787388595,
+     "recordings": 210,
+     "listing_sha256": "de9854d4477715c45643a84b67939f993ee5782eeaed2de2531fdf92f690b47b"
+    },
+    "validation": {
+     "files": 59,
+     "uncompressed": 191917292,
+     "recordings": 59,
+     "listing_sha256": "b136a0530618d5b99a6b7f74e3cf38ba4c15b9602e8b7d65dd9da196a3cb7a79"
+    },
+    "test/normal_and_attack": {
+     "files": 118,
+     "uncompressed": 203460598,
+     "recordings": 118,
+     "listing_sha256": "79e9b0ebf4ba8e236cf2a412419cea0903f63be7f00a1b712f20b5e346cc101d"
+    },
+    "test/normal": {
+     "files": 760,
+     "uncompressed": 2885978155,
+     "recordings": 760,
+     "listing_sha256": "ee25fa705e1ed8913a0acc8235246a53f3c0a1914c93529f16f64974d028dc0e"
+    }
+   }
+  },
+  {
+   "archive": "ZipSlip.zip",
+   "bytes": 9370425142,
+   "md5": "5cbb608420b87af6fba8dd39b0a415ac",
+   "parts": {
+    "training": {
+     "files": 210,
+     "uncompressed": 1772693029,
+     "recordings": 210,
+     "listing_sha256": "f48c7f92c5ee5c6bf58126bb607e9e4941cf0cb7771f1c41907247983712baa7"
+    },
+    "validation": {
+     "files": 59,
+     "uncompressed": 357394172,
+     "recordings": 59,
+     "listing_sha256": "2bacdb7f961dcaf94c2054d6cb85ca188eb8604d082df50a053cf7dae5c8864c"
+    },
+    "test/normal_and_attack": {
+     "files": 118,
+     "uncompressed": 595001018,
+     "recordings": 118,
+     "listing_sha256": "f32972ffe331179e64687ff838b10839986739fc5bd4b4169d4253cd060f1dce"
+    },
+    "test/normal": {
+     "files": 760,
+     "uncompressed": 6646389506,
+     "recordings": 760,
+     "listing_sha256": "0da1a0f07828280f94dda6aed4a9cbee665e9c64ee4c121667886ed817062484"
+    }
+   }
+  }
+ ],
+ "code": {
+  "archive": "CAShift-master.zip",
+  "bytes": 1797676,
+  "md5": "5b3d8a6de9f6fa9b507532e4baec0db5",
+  "commit": "b9917fe559d6cce0771334b4f5e8b30ffb8108f6",
+  "files": 232
+ }
+}

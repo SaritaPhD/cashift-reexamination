@@ -1,0 +1,46 @@
+gate: 44 event types present of 299 enter types: bpf, capset, chroot, clone, clone3, execve, execveat, finit_module, fork, init_module, keyctl, mount, pivot_root, ptrace, seccomp, setgid, setgroups, setns, setregid, setresgid, setresuid, setreuid, setuid, umount, umount2, unshare, userfaultfd, vfork
+threshold: more than 28 gated events per 0.5 s window
+
+A. false alarms per normal window : Base 0.007  App1 0.050  App2 0.050  Ver1 0.005  Ver2 0.050  Arch1 0.000  Arch2 0.000
+   all-events count, same rule     : Base 0.017  App1 0.049  App2 0.097  Ver1 0.017  Ver2 0.050  Arch1 0.182  Arch2 0.065
+
+B/C. attack set       recs  wins | win rec    AUC | seg rec | segment F1 (200:150) per condition
+     CVE-2015-8562     100   200 |   0.055  0.495 |    0.11 | Base 0.20 App1 0.19 App2 0.19 Ver1 0.20 Ver2 0.19 Arch1 0.20 Arch2 0.20
+     CVE-2016-10033    100   178 |   0.067  0.499 |    0.12 | Base 0.21 App1 0.20 App2 0.20 Ver1 0.21 Ver2 0.20 Arch1 0.21 Arch2 0.21
+     CVE-2016-4029     100  1200 |   0.085  0.517 |    0.76 | Base 0.83 App1 0.69 App2 0.69 Ver1 0.84 Ver2 0.69 Arch1 0.86 Arch2 0.86
+     CVE-2016-5487     100   100 |   0.060  0.492 |    0.06 | Base 0.11 App1 0.11 App2 0.11 Ver1 0.11 Ver2 0.11 Arch1 0.11 Arch2 0.11
+     CVE-2017-8917     100   100 |   0.920  0.951 |    0.92 | Base 0.96 App1 0.94 App2 0.94 Ver1 0.96 Ver2 0.94 Arch1 0.96 Arch2 0.96
+     CVE-2019-17671     47    47 |   0.936  0.969 |    0.94 | Base 0.96 App1 0.95 App2 0.95 Ver1 0.97 Ver2 0.95 Arch1 0.97 Arch2 0.97
+     CVE-2019-8341       1     1 |   1.000  1.000 |    1.00 | Base 1.00 App1 0.98 App2 0.98 Ver1 1.00 Ver2 0.98 Arch1 1.00 Arch2 1.00
+     CVE-2020-14386    100  2192 |   0.149  0.557 |    1.00 | Base 0.95 App1 0.73 App2 0.73 Ver1 0.96 Ver2 0.73 Arch1 1.00 Arch2 1.00
+     CVE-2020-15257     99   207 |   0.536  0.783 |    1.00 | Base 0.99 App1 0.96 App2 0.96 Ver1 1.00 Ver2 0.96 Arch1 1.00 Arch2 1.00
+     CVE-2021-23132    100   101 |   0.030  0.481 |    0.03 | Base 0.06 App1 0.06 App2 0.06 Ver1 0.06 Ver2 0.06 Arch1 0.06 Arch2 0.06
+     CVE-2021-25742    100   100 |   0.070  0.503 |    0.07 | Base 0.13 App1 0.13 App2 0.13 Ver1 0.13 Ver2 0.13 Arch1 0.13 Arch2 0.13
+     CVE-2021-25743    100  1368 |   0.301  0.641 |    1.00 | Base 0.96 App1 0.80 App2 0.80 Ver1 0.97 Ver2 0.80 Arch1 1.00 Arch2 1.00
+     CVE-2021-30465    100  1799 |   0.842  0.947 |    0.96 | Base 0.93 App1 0.73 App2 0.73 Ver1 0.94 Ver2 0.73 Arch1 0.98 Arch2 0.98
+     CVE-2022-1708     100  2436 |   0.098  0.554 |    1.00 | Base 0.95 App1 0.75 App2 0.75 Ver1 0.96 Ver2 0.75 Arch1 1.00 Arch2 1.00
+     CVE-2023-23752      1     1 |   1.000  1.000 |    1.00 | Base 1.00 App1 0.98 App2 0.98 Ver1 1.00 Ver2 0.98 Arch1 1.00 Arch2 1.00
+     CVE-2024-21626    100   498 |   1.000  1.000 |    1.00 | Base 0.99 App1 0.91 App2 0.91 Ver1 0.99 Ver2 0.91 Arch1 1.00 Arch2 1.00
+     CWE-200           100   400 |   0.052  0.652 |    0.20 | Base 0.33 App1 0.30 App2 0.30 Ver1 0.33 Ver2 0.30 Arch1 0.33 Arch2 0.33
+     CWE-400           100   615 |   0.049  0.492 |    0.30 | Base 0.45 App1 0.39 App2 0.39 Ver1 0.45 Ver2 0.39 Arch1 0.46 Arch2 0.46
+
+   segment false-alarm rate by condition, averaged over attack sets: Base 0.046  App1 0.303  App2 0.303  Ver1 0.033  Ver2 0.303  Arch1 0.000  Arch2 0.002
+
+D. controls (macro over 18 attack sets with an attack-only interval)
+   gate                    max FPR mean FPR win recall seg recall  mean F1
+   semantic_gate             0.050    0.023      0.403      0.637    0.643
+   all_events                0.182    0.068      0.181      0.425    0.408
+   without_process           0.000    0.000      0.391      0.582    0.594
+   without_privilege         0.050    0.023      0.188      0.420    0.432
+   without_namespace         0.050    0.023      0.400      0.637    0.643
+   without_kernel            0.050    0.023      0.403      0.637    0.643
+   only_process              0.050    0.023      0.181      0.420    0.432
+   only_privilege            0.000    0.000      0.381      0.581    0.593
+   only_namespace            0.000    0.000      0.164      0.331    0.334
+   only_kernel               0.000    0.000      0.000      0.000    0.000
+   random lists (n=1000, 44 types each from 104): max FPR 5/25/50/75/95% = 0.061 0.099 0.180 0.185 0.621 ; mean F1 = 0.343 0.373 0.399 0.412 0.466
+   share of random lists with max FPR <= semantic: 0.004 ; mean F1 >= semantic: 0.000 ; both: 0.000
+
+real	0m13.985s
+user	0m14.217s
+sys	0m0.019s

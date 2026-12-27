@@ -1,0 +1,2992 @@
+{
+"2": {
+"name": "open",
+"dir": ">",
+"kind": "event"
+},
+"3": {
+"name": "open",
+"dir": "<",
+"kind": "event"
+},
+"4": {
+"name": "close",
+"dir": ">",
+"kind": "event"
+},
+"5": {
+"name": "close",
+"dir": "<",
+"kind": "event"
+},
+"6": {
+"name": "read",
+"dir": ">",
+"kind": "event"
+},
+"7": {
+"name": "read",
+"dir": "<",
+"kind": "event"
+},
+"8": {
+"name": "write",
+"dir": ">",
+"kind": "event"
+},
+"9": {
+"name": "write",
+"dir": "<",
+"kind": "event"
+},
+"10": {
+"name": "brk",
+"dir": ">",
+"kind": "event"
+},
+"11": {
+"name": "brk",
+"dir": "<",
+"kind": "event"
+},
+"12": {
+"name": "execve",
+"dir": ">",
+"kind": "event"
+},
+"13": {
+"name": "execve",
+"dir": "<",
+"kind": "event"
+},
+"14": {
+"name": "clone",
+"dir": ">",
+"kind": "event"
+},
+"15": {
+"name": "clone",
+"dir": "<",
+"kind": "event"
+},
+"16": {
+"name": "procexit",
+"dir": ">",
+"kind": "event"
+},
+"17": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"18": {
+"name": "socket",
+"dir": ">",
+"kind": "event"
+},
+"19": {
+"name": "socket",
+"dir": "<",
+"kind": "event"
+},
+"20": {
+"name": "bind",
+"dir": ">",
+"kind": "event"
+},
+"21": {
+"name": "bind",
+"dir": "<",
+"kind": "event"
+},
+"22": {
+"name": "connect",
+"dir": ">",
+"kind": "event"
+},
+"23": {
+"name": "connect",
+"dir": "<",
+"kind": "event"
+},
+"24": {
+"name": "listen",
+"dir": ">",
+"kind": "event"
+},
+"25": {
+"name": "listen",
+"dir": "<",
+"kind": "event"
+},
+"26": {
+"name": "accept",
+"dir": ">",
+"kind": "event"
+},
+"27": {
+"name": "accept",
+"dir": "<",
+"kind": "event"
+},
+"28": {
+"name": "send",
+"dir": ">",
+"kind": "event"
+},
+"29": {
+"name": "send",
+"dir": "<",
+"kind": "event"
+},
+"30": {
+"name": "sendto",
+"dir": ">",
+"kind": "event"
+},
+"31": {
+"name": "sendto",
+"dir": "<",
+"kind": "event"
+},
+"32": {
+"name": "recv",
+"dir": ">",
+"kind": "event"
+},
+"33": {
+"name": "recv",
+"dir": "<",
+"kind": "event"
+},
+"34": {
+"name": "recvfrom",
+"dir": ">",
+"kind": "event"
+},
+"35": {
+"name": "recvfrom",
+"dir": "<",
+"kind": "event"
+},
+"36": {
+"name": "shutdown",
+"dir": ">",
+"kind": "event"
+},
+"37": {
+"name": "shutdown",
+"dir": "<",
+"kind": "event"
+},
+"38": {
+"name": "getsockname",
+"dir": ">",
+"kind": "event"
+},
+"39": {
+"name": "getsockname",
+"dir": "<",
+"kind": "event"
+},
+"40": {
+"name": "getpeername",
+"dir": ">",
+"kind": "event"
+},
+"41": {
+"name": "getpeername",
+"dir": "<",
+"kind": "event"
+},
+"42": {
+"name": "socketpair",
+"dir": ">",
+"kind": "event"
+},
+"43": {
+"name": "socketpair",
+"dir": "<",
+"kind": "event"
+},
+"44": {
+"name": "setsockopt",
+"dir": ">",
+"kind": "event"
+},
+"45": {
+"name": "setsockopt",
+"dir": "<",
+"kind": "event"
+},
+"46": {
+"name": "getsockopt",
+"dir": ">",
+"kind": "event"
+},
+"47": {
+"name": "getsockopt",
+"dir": "<",
+"kind": "event"
+},
+"48": {
+"name": "sendmsg",
+"dir": ">",
+"kind": "event"
+},
+"49": {
+"name": "sendmsg",
+"dir": "<",
+"kind": "event"
+},
+"50": {
+"name": "sendmmsg",
+"dir": ">",
+"kind": "event"
+},
+"51": {
+"name": "sendmmsg",
+"dir": "<",
+"kind": "event"
+},
+"52": {
+"name": "recvmsg",
+"dir": ">",
+"kind": "event"
+},
+"53": {
+"name": "recvmsg",
+"dir": "<",
+"kind": "event"
+},
+"54": {
+"name": "recvmmsg",
+"dir": ">",
+"kind": "event"
+},
+"55": {
+"name": "recvmmsg",
+"dir": "<",
+"kind": "event"
+},
+"56": {
+"name": "accept",
+"dir": ">",
+"kind": "event"
+},
+"57": {
+"name": "accept",
+"dir": "<",
+"kind": "event"
+},
+"58": {
+"name": "creat",
+"dir": ">",
+"kind": "event"
+},
+"59": {
+"name": "creat",
+"dir": "<",
+"kind": "event"
+},
+"60": {
+"name": "pipe",
+"dir": ">",
+"kind": "event"
+},
+"61": {
+"name": "pipe",
+"dir": "<",
+"kind": "event"
+},
+"62": {
+"name": "eventfd",
+"dir": ">",
+"kind": "event"
+},
+"63": {
+"name": "eventfd",
+"dir": "<",
+"kind": "event"
+},
+"64": {
+"name": "futex",
+"dir": ">",
+"kind": "event"
+},
+"65": {
+"name": "futex",
+"dir": "<",
+"kind": "event"
+},
+"66": {
+"name": "stat",
+"dir": ">",
+"kind": "event"
+},
+"67": {
+"name": "stat",
+"dir": "<",
+"kind": "event"
+},
+"68": {
+"name": "lstat",
+"dir": ">",
+"kind": "event"
+},
+"69": {
+"name": "lstat",
+"dir": "<",
+"kind": "event"
+},
+"70": {
+"name": "fstat",
+"dir": ">",
+"kind": "event"
+},
+"71": {
+"name": "fstat",
+"dir": "<",
+"kind": "event"
+},
+"72": {
+"name": "stat64",
+"dir": ">",
+"kind": "event"
+},
+"73": {
+"name": "stat64",
+"dir": "<",
+"kind": "event"
+},
+"74": {
+"name": "lstat64",
+"dir": ">",
+"kind": "event"
+},
+"75": {
+"name": "lstat64",
+"dir": "<",
+"kind": "event"
+},
+"76": {
+"name": "fstat64",
+"dir": ">",
+"kind": "event"
+},
+"77": {
+"name": "fstat64",
+"dir": "<",
+"kind": "event"
+},
+"78": {
+"name": "epoll_wait",
+"dir": ">",
+"kind": "event"
+},
+"79": {
+"name": "epoll_wait",
+"dir": "<",
+"kind": "event"
+},
+"80": {
+"name": "poll",
+"dir": ">",
+"kind": "event"
+},
+"81": {
+"name": "poll",
+"dir": "<",
+"kind": "event"
+},
+"82": {
+"name": "select",
+"dir": ">",
+"kind": "event"
+},
+"83": {
+"name": "select",
+"dir": "<",
+"kind": "event"
+},
+"84": {
+"name": "select",
+"dir": ">",
+"kind": "event"
+},
+"85": {
+"name": "select",
+"dir": "<",
+"kind": "event"
+},
+"86": {
+"name": "lseek",
+"dir": ">",
+"kind": "event"
+},
+"87": {
+"name": "lseek",
+"dir": "<",
+"kind": "event"
+},
+"88": {
+"name": "llseek",
+"dir": ">",
+"kind": "event"
+},
+"89": {
+"name": "llseek",
+"dir": "<",
+"kind": "event"
+},
+"90": {
+"name": "ioctl",
+"dir": ">",
+"kind": "event"
+},
+"91": {
+"name": "ioctl",
+"dir": "<",
+"kind": "event"
+},
+"92": {
+"name": "getcwd",
+"dir": ">",
+"kind": "event"
+},
+"93": {
+"name": "getcwd",
+"dir": "<",
+"kind": "event"
+},
+"94": {
+"name": "chdir",
+"dir": ">",
+"kind": "event"
+},
+"95": {
+"name": "chdir",
+"dir": "<",
+"kind": "event"
+},
+"96": {
+"name": "fchdir",
+"dir": ">",
+"kind": "event"
+},
+"97": {
+"name": "fchdir",
+"dir": "<",
+"kind": "event"
+},
+"98": {
+"name": "mkdir",
+"dir": ">",
+"kind": "event"
+},
+"99": {
+"name": "mkdir",
+"dir": "<",
+"kind": "event"
+},
+"100": {
+"name": "rmdir",
+"dir": ">",
+"kind": "event"
+},
+"101": {
+"name": "rmdir",
+"dir": "<",
+"kind": "event"
+},
+"102": {
+"name": "openat",
+"dir": ">",
+"kind": "event"
+},
+"103": {
+"name": "openat",
+"dir": "<",
+"kind": "event"
+},
+"104": {
+"name": "link",
+"dir": ">",
+"kind": "event"
+},
+"105": {
+"name": "link",
+"dir": "<",
+"kind": "event"
+},
+"106": {
+"name": "linkat",
+"dir": ">",
+"kind": "event"
+},
+"107": {
+"name": "linkat",
+"dir": "<",
+"kind": "event"
+},
+"108": {
+"name": "unlink",
+"dir": ">",
+"kind": "event"
+},
+"109": {
+"name": "unlink",
+"dir": "<",
+"kind": "event"
+},
+"110": {
+"name": "unlinkat",
+"dir": ">",
+"kind": "event"
+},
+"111": {
+"name": "unlinkat",
+"dir": "<",
+"kind": "event"
+},
+"112": {
+"name": "pread",
+"dir": ">",
+"kind": "event"
+},
+"113": {
+"name": "pread",
+"dir": "<",
+"kind": "event"
+},
+"114": {
+"name": "pwrite",
+"dir": ">",
+"kind": "event"
+},
+"115": {
+"name": "pwrite",
+"dir": "<",
+"kind": "event"
+},
+"116": {
+"name": "readv",
+"dir": ">",
+"kind": "event"
+},
+"117": {
+"name": "readv",
+"dir": "<",
+"kind": "event"
+},
+"118": {
+"name": "writev",
+"dir": ">",
+"kind": "event"
+},
+"119": {
+"name": "writev",
+"dir": "<",
+"kind": "event"
+},
+"120": {
+"name": "preadv",
+"dir": ">",
+"kind": "event"
+},
+"121": {
+"name": "preadv",
+"dir": "<",
+"kind": "event"
+},
+"122": {
+"name": "pwritev",
+"dir": ">",
+"kind": "event"
+},
+"123": {
+"name": "pwritev",
+"dir": "<",
+"kind": "event"
+},
+"124": {
+"name": "dup",
+"dir": ">",
+"kind": "event"
+},
+"125": {
+"name": "dup",
+"dir": "<",
+"kind": "event"
+},
+"126": {
+"name": "signalfd",
+"dir": ">",
+"kind": "event"
+},
+"127": {
+"name": "signalfd",
+"dir": "<",
+"kind": "event"
+},
+"128": {
+"name": "kill",
+"dir": ">",
+"kind": "event"
+},
+"129": {
+"name": "kill",
+"dir": "<",
+"kind": "event"
+},
+"130": {
+"name": "tkill",
+"dir": ">",
+"kind": "event"
+},
+"131": {
+"name": "tkill",
+"dir": "<",
+"kind": "event"
+},
+"132": {
+"name": "tgkill",
+"dir": ">",
+"kind": "event"
+},
+"133": {
+"name": "tgkill",
+"dir": "<",
+"kind": "event"
+},
+"134": {
+"name": "nanosleep",
+"dir": ">",
+"kind": "event"
+},
+"135": {
+"name": "nanosleep",
+"dir": "<",
+"kind": "event"
+},
+"136": {
+"name": "timerfd_create",
+"dir": ">",
+"kind": "event"
+},
+"137": {
+"name": "timerfd_create",
+"dir": "<",
+"kind": "event"
+},
+"138": {
+"name": "inotify_init",
+"dir": ">",
+"kind": "event"
+},
+"139": {
+"name": "inotify_init",
+"dir": "<",
+"kind": "event"
+},
+"140": {
+"name": "getrlimit",
+"dir": ">",
+"kind": "event"
+},
+"141": {
+"name": "getrlimit",
+"dir": "<",
+"kind": "event"
+},
+"142": {
+"name": "setrlimit",
+"dir": ">",
+"kind": "event"
+},
+"143": {
+"name": "setrlimit",
+"dir": "<",
+"kind": "event"
+},
+"144": {
+"name": "prlimit",
+"dir": ">",
+"kind": "event"
+},
+"145": {
+"name": "prlimit",
+"dir": "<",
+"kind": "event"
+},
+"146": {
+"name": "switch",
+"dir": ">",
+"kind": "event"
+},
+"147": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"148": {
+"name": "drop",
+"dir": ">",
+"kind": "event"
+},
+"149": {
+"name": "drop",
+"dir": "<",
+"kind": "event"
+},
+"150": {
+"name": "fcntl",
+"dir": ">",
+"kind": "event"
+},
+"151": {
+"name": "fcntl",
+"dir": "<",
+"kind": "event"
+},
+"152": {
+"name": "switch",
+"dir": ">",
+"kind": "event"
+},
+"153": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"154": {
+"name": "execve",
+"dir": ">",
+"kind": "event"
+},
+"155": {
+"name": "execve",
+"dir": "<",
+"kind": "event"
+},
+"156": {
+"name": "clone",
+"dir": ">",
+"kind": "event"
+},
+"157": {
+"name": "clone",
+"dir": "<",
+"kind": "event"
+},
+"158": {
+"name": "brk",
+"dir": ">",
+"kind": "event"
+},
+"159": {
+"name": "brk",
+"dir": "<",
+"kind": "event"
+},
+"160": {
+"name": "mmap",
+"dir": ">",
+"kind": "event"
+},
+"161": {
+"name": "mmap",
+"dir": "<",
+"kind": "event"
+},
+"162": {
+"name": "mmap2",
+"dir": ">",
+"kind": "event"
+},
+"163": {
+"name": "mmap2",
+"dir": "<",
+"kind": "event"
+},
+"164": {
+"name": "munmap",
+"dir": ">",
+"kind": "event"
+},
+"165": {
+"name": "munmap",
+"dir": "<",
+"kind": "event"
+},
+"166": {
+"name": "splice",
+"dir": ">",
+"kind": "event"
+},
+"167": {
+"name": "splice",
+"dir": "<",
+"kind": "event"
+},
+"168": {
+"name": "ptrace",
+"dir": ">",
+"kind": "event"
+},
+"169": {
+"name": "ptrace",
+"dir": "<",
+"kind": "event"
+},
+"170": {
+"name": "ioctl",
+"dir": ">",
+"kind": "event"
+},
+"171": {
+"name": "ioctl",
+"dir": "<",
+"kind": "event"
+},
+"172": {
+"name": "execve",
+"dir": ">",
+"kind": "event"
+},
+"173": {
+"name": "execve",
+"dir": "<",
+"kind": "event"
+},
+"174": {
+"name": "rename",
+"dir": ">",
+"kind": "event"
+},
+"175": {
+"name": "rename",
+"dir": "<",
+"kind": "event"
+},
+"176": {
+"name": "renameat",
+"dir": ">",
+"kind": "event"
+},
+"177": {
+"name": "renameat",
+"dir": "<",
+"kind": "event"
+},
+"178": {
+"name": "symlink",
+"dir": ">",
+"kind": "event"
+},
+"179": {
+"name": "symlink",
+"dir": "<",
+"kind": "event"
+},
+"180": {
+"name": "symlinkat",
+"dir": ">",
+"kind": "event"
+},
+"181": {
+"name": "symlinkat",
+"dir": "<",
+"kind": "event"
+},
+"182": {
+"name": "fork",
+"dir": ">",
+"kind": "event"
+},
+"183": {
+"name": "fork",
+"dir": "<",
+"kind": "event"
+},
+"184": {
+"name": "vfork",
+"dir": ">",
+"kind": "event"
+},
+"185": {
+"name": "vfork",
+"dir": "<",
+"kind": "event"
+},
+"186": {
+"name": "procexit",
+"dir": ">",
+"kind": "event"
+},
+"187": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"188": {
+"name": "sendfile",
+"dir": ">",
+"kind": "event"
+},
+"189": {
+"name": "sendfile",
+"dir": "<",
+"kind": "event"
+},
+"190": {
+"name": "quotactl",
+"dir": ">",
+"kind": "event"
+},
+"191": {
+"name": "quotactl",
+"dir": "<",
+"kind": "event"
+},
+"192": {
+"name": "setresuid",
+"dir": ">",
+"kind": "event"
+},
+"193": {
+"name": "setresuid",
+"dir": "<",
+"kind": "event"
+},
+"194": {
+"name": "setresgid",
+"dir": ">",
+"kind": "event"
+},
+"195": {
+"name": "setresgid",
+"dir": "<",
+"kind": "event"
+},
+"196": {
+"name": "scapevent",
+"dir": ">",
+"kind": "event"
+},
+"197": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"198": {
+"name": "setuid",
+"dir": ">",
+"kind": "event"
+},
+"199": {
+"name": "setuid",
+"dir": "<",
+"kind": "event"
+},
+"200": {
+"name": "setgid",
+"dir": ">",
+"kind": "event"
+},
+"201": {
+"name": "setgid",
+"dir": "<",
+"kind": "event"
+},
+"202": {
+"name": "getuid",
+"dir": ">",
+"kind": "event"
+},
+"203": {
+"name": "getuid",
+"dir": "<",
+"kind": "event"
+},
+"204": {
+"name": "geteuid",
+"dir": ">",
+"kind": "event"
+},
+"205": {
+"name": "geteuid",
+"dir": "<",
+"kind": "event"
+},
+"206": {
+"name": "getgid",
+"dir": ">",
+"kind": "event"
+},
+"207": {
+"name": "getgid",
+"dir": "<",
+"kind": "event"
+},
+"208": {
+"name": "getegid",
+"dir": ">",
+"kind": "event"
+},
+"209": {
+"name": "getegid",
+"dir": "<",
+"kind": "event"
+},
+"210": {
+"name": "getresuid",
+"dir": ">",
+"kind": "event"
+},
+"211": {
+"name": "getresuid",
+"dir": "<",
+"kind": "event"
+},
+"212": {
+"name": "getresgid",
+"dir": ">",
+"kind": "event"
+},
+"213": {
+"name": "getresgid",
+"dir": "<",
+"kind": "event"
+},
+"214": {
+"name": "execve",
+"dir": ">",
+"kind": "event"
+},
+"215": {
+"name": "execve",
+"dir": "<",
+"kind": "event"
+},
+"216": {
+"name": "clone",
+"dir": ">",
+"kind": "event"
+},
+"217": {
+"name": "clone",
+"dir": "<",
+"kind": "event"
+},
+"218": {
+"name": "fork",
+"dir": ">",
+"kind": "event"
+},
+"219": {
+"name": "fork",
+"dir": "<",
+"kind": "event"
+},
+"220": {
+"name": "vfork",
+"dir": ">",
+"kind": "event"
+},
+"221": {
+"name": "vfork",
+"dir": "<",
+"kind": "event"
+},
+"222": {
+"name": "clone",
+"dir": ">",
+"kind": "event"
+},
+"223": {
+"name": "clone",
+"dir": "<",
+"kind": "event"
+},
+"224": {
+"name": "fork",
+"dir": ">",
+"kind": "event"
+},
+"225": {
+"name": "fork",
+"dir": "<",
+"kind": "event"
+},
+"226": {
+"name": "vfork",
+"dir": ">",
+"kind": "event"
+},
+"227": {
+"name": "vfork",
+"dir": "<",
+"kind": "event"
+},
+"228": {
+"name": "container",
+"dir": ">",
+"kind": "event"
+},
+"229": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"230": {
+"name": "execve",
+"dir": ">",
+"kind": "event"
+},
+"231": {
+"name": "execve",
+"dir": "<",
+"kind": "event"
+},
+"232": {
+"name": "signaldeliver",
+"dir": ">",
+"kind": "event"
+},
+"233": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"234": {
+"name": "procinfo",
+"dir": ">",
+"kind": "internal"
+},
+"235": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"236": {
+"name": "getdents",
+"dir": ">",
+"kind": "event"
+},
+"237": {
+"name": "getdents",
+"dir": "<",
+"kind": "event"
+},
+"238": {
+"name": "getdents64",
+"dir": ">",
+"kind": "event"
+},
+"239": {
+"name": "getdents64",
+"dir": "<",
+"kind": "event"
+},
+"240": {
+"name": "setns",
+"dir": ">",
+"kind": "event"
+},
+"241": {
+"name": "setns",
+"dir": "<",
+"kind": "event"
+},
+"242": {
+"name": "flock",
+"dir": ">",
+"kind": "event"
+},
+"243": {
+"name": "flock",
+"dir": "<",
+"kind": "event"
+},
+"244": {
+"name": "cpu_hotplug",
+"dir": ">",
+"kind": "event"
+},
+"245": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"246": {
+"name": "accept",
+"dir": ">",
+"kind": "event"
+},
+"247": {
+"name": "accept",
+"dir": "<",
+"kind": "event"
+},
+"248": {
+"name": "accept",
+"dir": ">",
+"kind": "event"
+},
+"249": {
+"name": "accept",
+"dir": "<",
+"kind": "event"
+},
+"250": {
+"name": "semop",
+"dir": ">",
+"kind": "event"
+},
+"251": {
+"name": "semop",
+"dir": "<",
+"kind": "event"
+},
+"252": {
+"name": "semctl",
+"dir": ">",
+"kind": "event"
+},
+"253": {
+"name": "semctl",
+"dir": "<",
+"kind": "event"
+},
+"254": {
+"name": "ppoll",
+"dir": ">",
+"kind": "event"
+},
+"255": {
+"name": "ppoll",
+"dir": "<",
+"kind": "event"
+},
+"256": {
+"name": "mount",
+"dir": ">",
+"kind": "event"
+},
+"257": {
+"name": "mount",
+"dir": "<",
+"kind": "event"
+},
+"258": {
+"name": "umount",
+"dir": ">",
+"kind": "event"
+},
+"259": {
+"name": "umount",
+"dir": "<",
+"kind": "event"
+},
+"260": {
+"name": "k8s",
+"dir": ">",
+"kind": "event"
+},
+"261": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"262": {
+"name": "semget",
+"dir": ">",
+"kind": "event"
+},
+"263": {
+"name": "semget",
+"dir": "<",
+"kind": "event"
+},
+"264": {
+"name": "access",
+"dir": ">",
+"kind": "event"
+},
+"265": {
+"name": "access",
+"dir": "<",
+"kind": "event"
+},
+"266": {
+"name": "chroot",
+"dir": ">",
+"kind": "event"
+},
+"267": {
+"name": "chroot",
+"dir": "<",
+"kind": "event"
+},
+"268": {
+"name": "tracer",
+"dir": ">",
+"kind": "event"
+},
+"269": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"270": {
+"name": "mesos",
+"dir": ">",
+"kind": "event"
+},
+"271": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"272": {
+"name": "container",
+"dir": ">",
+"kind": "event"
+},
+"273": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"274": {
+"name": "setsid",
+"dir": ">",
+"kind": "event"
+},
+"275": {
+"name": "setsid",
+"dir": "<",
+"kind": "event"
+},
+"276": {
+"name": "mkdir",
+"dir": ">",
+"kind": "event"
+},
+"277": {
+"name": "mkdir",
+"dir": "<",
+"kind": "event"
+},
+"278": {
+"name": "rmdir",
+"dir": ">",
+"kind": "event"
+},
+"279": {
+"name": "rmdir",
+"dir": "<",
+"kind": "event"
+},
+"280": {
+"name": "notification",
+"dir": ">",
+"kind": "event"
+},
+"281": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"282": {
+"name": "execve",
+"dir": ">",
+"kind": "event"
+},
+"283": {
+"name": "execve",
+"dir": "<",
+"kind": "event"
+},
+"284": {
+"name": "unshare",
+"dir": ">",
+"kind": "event"
+},
+"285": {
+"name": "unshare",
+"dir": "<",
+"kind": "event"
+},
+"286": {
+"name": "infra",
+"dir": ">",
+"kind": "event"
+},
+"287": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"288": {
+"name": "execve",
+"dir": ">",
+"kind": "event"
+},
+"289": {
+"name": "execve",
+"dir": "<",
+"kind": "event"
+},
+"290": {
+"name": "page_fault",
+"dir": ">",
+"kind": "event"
+},
+"291": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"292": {
+"name": "execve",
+"dir": ">",
+"kind": "event"
+},
+"293": {
+"name": "execve",
+"dir": "<",
+"kind": "event"
+},
+"294": {
+"name": "setpgid",
+"dir": ">",
+"kind": "event"
+},
+"295": {
+"name": "setpgid",
+"dir": "<",
+"kind": "event"
+},
+"296": {
+"name": "bpf",
+"dir": ">",
+"kind": "event"
+},
+"297": {
+"name": "bpf",
+"dir": "<",
+"kind": "event"
+},
+"298": {
+"name": "seccomp",
+"dir": ">",
+"kind": "event"
+},
+"299": {
+"name": "seccomp",
+"dir": "<",
+"kind": "event"
+},
+"300": {
+"name": "unlink",
+"dir": ">",
+"kind": "event"
+},
+"301": {
+"name": "unlink",
+"dir": "<",
+"kind": "event"
+},
+"302": {
+"name": "unlinkat",
+"dir": ">",
+"kind": "event"
+},
+"303": {
+"name": "unlinkat",
+"dir": "<",
+"kind": "event"
+},
+"304": {
+"name": "mkdirat",
+"dir": ">",
+"kind": "event"
+},
+"305": {
+"name": "mkdirat",
+"dir": "<",
+"kind": "event"
+},
+"306": {
+"name": "openat",
+"dir": ">",
+"kind": "event"
+},
+"307": {
+"name": "openat",
+"dir": "<",
+"kind": "event"
+},
+"308": {
+"name": "link",
+"dir": ">",
+"kind": "event"
+},
+"309": {
+"name": "link",
+"dir": "<",
+"kind": "event"
+},
+"310": {
+"name": "linkat",
+"dir": ">",
+"kind": "event"
+},
+"311": {
+"name": "linkat",
+"dir": "<",
+"kind": "event"
+},
+"312": {
+"name": "fchmodat",
+"dir": ">",
+"kind": "event"
+},
+"313": {
+"name": "fchmodat",
+"dir": "<",
+"kind": "event"
+},
+"314": {
+"name": "chmod",
+"dir": ">",
+"kind": "event"
+},
+"315": {
+"name": "chmod",
+"dir": "<",
+"kind": "event"
+},
+"316": {
+"name": "fchmod",
+"dir": ">",
+"kind": "event"
+},
+"317": {
+"name": "fchmod",
+"dir": "<",
+"kind": "event"
+},
+"318": {
+"name": "renameat2",
+"dir": ">",
+"kind": "event"
+},
+"319": {
+"name": "renameat2",
+"dir": "<",
+"kind": "event"
+},
+"320": {
+"name": "userfaultfd",
+"dir": ">",
+"kind": "event"
+},
+"321": {
+"name": "userfaultfd",
+"dir": "<",
+"kind": "event"
+},
+"322": {
+"name": "pluginevent",
+"dir": ">",
+"kind": "event"
+},
+"323": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"324": {
+"name": "container",
+"dir": ">",
+"kind": "internal"
+},
+"325": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"326": {
+"name": "openat2",
+"dir": ">",
+"kind": "event"
+},
+"327": {
+"name": "openat2",
+"dir": "<",
+"kind": "event"
+},
+"328": {
+"name": "mprotect",
+"dir": ">",
+"kind": "event"
+},
+"329": {
+"name": "mprotect",
+"dir": "<",
+"kind": "event"
+},
+"330": {
+"name": "execveat",
+"dir": ">",
+"kind": "event"
+},
+"331": {
+"name": "execveat",
+"dir": "<",
+"kind": "event"
+},
+"332": {
+"name": "copy_file_range",
+"dir": ">",
+"kind": "event"
+},
+"333": {
+"name": "copy_file_range",
+"dir": "<",
+"kind": "event"
+},
+"334": {
+"name": "clone3",
+"dir": ">",
+"kind": "event"
+},
+"335": {
+"name": "clone3",
+"dir": "<",
+"kind": "event"
+},
+"336": {
+"name": "open_by_handle_at",
+"dir": ">",
+"kind": "event"
+},
+"337": {
+"name": "open_by_handle_at",
+"dir": "<",
+"kind": "event"
+},
+"338": {
+"name": "io_uring_setup",
+"dir": ">",
+"kind": "event"
+},
+"339": {
+"name": "io_uring_setup",
+"dir": "<",
+"kind": "event"
+},
+"340": {
+"name": "io_uring_enter",
+"dir": ">",
+"kind": "event"
+},
+"341": {
+"name": "io_uring_enter",
+"dir": "<",
+"kind": "event"
+},
+"342": {
+"name": "io_uring_register",
+"dir": ">",
+"kind": "event"
+},
+"343": {
+"name": "io_uring_register",
+"dir": "<",
+"kind": "event"
+},
+"344": {
+"name": "mlock",
+"dir": ">",
+"kind": "event"
+},
+"345": {
+"name": "mlock",
+"dir": "<",
+"kind": "event"
+},
+"346": {
+"name": "munlock",
+"dir": ">",
+"kind": "event"
+},
+"347": {
+"name": "munlock",
+"dir": "<",
+"kind": "event"
+},
+"348": {
+"name": "mlockall",
+"dir": ">",
+"kind": "event"
+},
+"349": {
+"name": "mlockall",
+"dir": "<",
+"kind": "event"
+},
+"350": {
+"name": "munlockall",
+"dir": ">",
+"kind": "event"
+},
+"351": {
+"name": "munlockall",
+"dir": "<",
+"kind": "event"
+},
+"352": {
+"name": "capset",
+"dir": ">",
+"kind": "event"
+},
+"353": {
+"name": "capset",
+"dir": "<",
+"kind": "event"
+},
+"354": {
+"name": "useradded",
+"dir": ">",
+"kind": "internal"
+},
+"355": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"356": {
+"name": "userdeleted",
+"dir": ">",
+"kind": "event"
+},
+"357": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"358": {
+"name": "groupadded",
+"dir": ">",
+"kind": "internal"
+},
+"359": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"360": {
+"name": "groupdeleted",
+"dir": ">",
+"kind": "event"
+},
+"361": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"362": {
+"name": "dup2",
+"dir": ">",
+"kind": "event"
+},
+"363": {
+"name": "dup2",
+"dir": "<",
+"kind": "event"
+},
+"364": {
+"name": "dup3",
+"dir": ">",
+"kind": "event"
+},
+"365": {
+"name": "dup3",
+"dir": "<",
+"kind": "event"
+},
+"366": {
+"name": "dup",
+"dir": ">",
+"kind": "event"
+},
+"367": {
+"name": "dup",
+"dir": "<",
+"kind": "event"
+},
+"368": {
+"name": "bpf",
+"dir": ">",
+"kind": "event"
+},
+"369": {
+"name": "bpf",
+"dir": "<",
+"kind": "event"
+},
+"370": {
+"name": "mlock2",
+"dir": ">",
+"kind": "event"
+},
+"371": {
+"name": "mlock2",
+"dir": "<",
+"kind": "event"
+},
+"372": {
+"name": "fsconfig",
+"dir": ">",
+"kind": "event"
+},
+"373": {
+"name": "fsconfig",
+"dir": "<",
+"kind": "event"
+},
+"374": {
+"name": "epoll_create",
+"dir": ">",
+"kind": "event"
+},
+"375": {
+"name": "epoll_create",
+"dir": "<",
+"kind": "event"
+},
+"376": {
+"name": "epoll_create1",
+"dir": ">",
+"kind": "event"
+},
+"377": {
+"name": "epoll_create1",
+"dir": "<",
+"kind": "event"
+},
+"378": {
+"name": "chown",
+"dir": ">",
+"kind": "event"
+},
+"379": {
+"name": "chown",
+"dir": "<",
+"kind": "event"
+},
+"380": {
+"name": "lchown",
+"dir": ">",
+"kind": "event"
+},
+"381": {
+"name": "lchown",
+"dir": "<",
+"kind": "event"
+},
+"382": {
+"name": "fchown",
+"dir": ">",
+"kind": "event"
+},
+"383": {
+"name": "fchown",
+"dir": "<",
+"kind": "event"
+},
+"384": {
+"name": "fchownat",
+"dir": ">",
+"kind": "event"
+},
+"385": {
+"name": "fchownat",
+"dir": "<",
+"kind": "event"
+},
+"386": {
+"name": "umount",
+"dir": ">",
+"kind": "event"
+},
+"387": {
+"name": "umount",
+"dir": "<",
+"kind": "event"
+},
+"388": {
+"name": "accept4",
+"dir": ">",
+"kind": "event"
+},
+"389": {
+"name": "accept4",
+"dir": "<",
+"kind": "event"
+},
+"390": {
+"name": "umount2",
+"dir": ">",
+"kind": "event"
+},
+"391": {
+"name": "umount2",
+"dir": "<",
+"kind": "event"
+},
+"392": {
+"name": "pipe2",
+"dir": ">",
+"kind": "event"
+},
+"393": {
+"name": "pipe2",
+"dir": "<",
+"kind": "event"
+},
+"394": {
+"name": "inotify_init1",
+"dir": ">",
+"kind": "event"
+},
+"395": {
+"name": "inotify_init1",
+"dir": "<",
+"kind": "event"
+},
+"396": {
+"name": "eventfd2",
+"dir": ">",
+"kind": "event"
+},
+"397": {
+"name": "eventfd2",
+"dir": "<",
+"kind": "event"
+},
+"398": {
+"name": "signalfd4",
+"dir": ">",
+"kind": "event"
+},
+"399": {
+"name": "signalfd4",
+"dir": "<",
+"kind": "event"
+},
+"400": {
+"name": "prctl",
+"dir": ">",
+"kind": "event"
+},
+"401": {
+"name": "prctl",
+"dir": "<",
+"kind": "event"
+},
+"402": {
+"name": "asyncevent",
+"dir": ">",
+"kind": "event"
+},
+"403": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"404": {
+"name": "memfd_create",
+"dir": ">",
+"kind": "event"
+},
+"405": {
+"name": "memfd_create",
+"dir": "<",
+"kind": "event"
+},
+"406": {
+"name": "pidfd_getfd",
+"dir": ">",
+"kind": "event"
+},
+"407": {
+"name": "pidfd_getfd",
+"dir": "<",
+"kind": "event"
+},
+"408": {
+"name": "pidfd_open",
+"dir": ">",
+"kind": "event"
+},
+"409": {
+"name": "pidfd_open",
+"dir": "<",
+"kind": "event"
+},
+"410": {
+"name": "init_module",
+"dir": ">",
+"kind": "event"
+},
+"411": {
+"name": "init_module",
+"dir": "<",
+"kind": "event"
+},
+"412": {
+"name": "finit_module",
+"dir": ">",
+"kind": "event"
+},
+"413": {
+"name": "finit_module",
+"dir": "<",
+"kind": "event"
+},
+"414": {
+"name": "mknod",
+"dir": ">",
+"kind": "event"
+},
+"415": {
+"name": "mknod",
+"dir": "<",
+"kind": "event"
+},
+"416": {
+"name": "mknodat",
+"dir": ">",
+"kind": "event"
+},
+"417": {
+"name": "mknodat",
+"dir": "<",
+"kind": "event"
+},
+"418": {
+"name": "newfstatat",
+"dir": ">",
+"kind": "event"
+},
+"419": {
+"name": "newfstatat",
+"dir": "<",
+"kind": "event"
+},
+"420": {
+"name": "process_vm_readv",
+"dir": ">",
+"kind": "event"
+},
+"421": {
+"name": "process_vm_readv",
+"dir": "<",
+"kind": "event"
+},
+"422": {
+"name": "process_vm_writev",
+"dir": ">",
+"kind": "event"
+},
+"423": {
+"name": "process_vm_writev",
+"dir": "<",
+"kind": "event"
+},
+"424": {
+"name": "delete_module",
+"dir": ">",
+"kind": "event"
+},
+"425": {
+"name": "delete_module",
+"dir": "<",
+"kind": "event"
+},
+"426": {
+"name": "setreuid",
+"dir": ">",
+"kind": "event"
+},
+"427": {
+"name": "setreuid",
+"dir": "<",
+"kind": "event"
+},
+"428": {
+"name": "setregid",
+"dir": ">",
+"kind": "event"
+},
+"429": {
+"name": "setregid",
+"dir": "<",
+"kind": "event"
+},
+"430": {
+"name": "task",
+"dir": ">",
+"kind": "event"
+},
+"431": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"432": {
+"name": "task_file_pipe",
+"dir": ">",
+"kind": "event"
+},
+"433": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"434": {
+"name": "task_file_memfd",
+"dir": ">",
+"kind": "event"
+},
+"435": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"436": {
+"name": "task_file_regular",
+"dir": ">",
+"kind": "event"
+},
+"437": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"438": {
+"name": "task_file_directory",
+"dir": ">",
+"kind": "event"
+},
+"439": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"440": {
+"name": "task_file_socket_inet",
+"dir": ">",
+"kind": "event"
+},
+"441": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"442": {
+"name": "task_file_socket_inet6",
+"dir": ">",
+"kind": "event"
+},
+"443": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"444": {
+"name": "task_file_socket_unix",
+"dir": ">",
+"kind": "event"
+},
+"445": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"446": {
+"name": "task_file_socket_netlink",
+"dir": ">",
+"kind": "event"
+},
+"447": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"448": {
+"name": "task_file_anon_inode",
+"dir": ">",
+"kind": "event"
+},
+"449": {
+"name": "NA",
+"dir": "<",
+"kind": "event"
+},
+"450": {
+"name": "NA",
+"dir": ">",
+"kind": "event"
+},
+"451": {
+"name": "close_range",
+"dir": "<",
+"kind": "event"
+},
+"452": {
+"name": "NA",
+"dir": ">",
+"kind": "event"
+},
+"453": {
+"name": "keyctl",
+"dir": "<",
+"kind": "event"
+},
+"514": {
+"name": "restart_syscall",
+"dir": ">",
+"kind": "generic syscall"
+},
+"515": {
+"name": "restart_syscall",
+"dir": "<",
+"kind": "generic syscall"
+},
+"516": {
+"name": "exit",
+"dir": ">",
+"kind": "generic syscall"
+},
+"517": {
+"name": "exit",
+"dir": "<",
+"kind": "generic syscall"
+},
+"544": {
+"name": "getpid",
+"dir": ">",
+"kind": "generic syscall"
+},
+"545": {
+"name": "getpid",
+"dir": "<",
+"kind": "generic syscall"
+},
+"550": {
+"name": "alarm",
+"dir": ">",
+"kind": "generic syscall"
+},
+"551": {
+"name": "alarm",
+"dir": "<",
+"kind": "generic syscall"
+},
+"574": {
+"name": "times",
+"dir": ">",
+"kind": "generic syscall"
+},
+"575": {
+"name": "times",
+"dir": "<",
+"kind": "generic syscall"
+},
+"586": {
+"name": "umask",
+"dir": ">",
+"kind": "generic syscall"
+},
+"587": {
+"name": "umask",
+"dir": "<",
+"kind": "generic syscall"
+},
+"594": {
+"name": "getppid",
+"dir": ">",
+"kind": "generic syscall"
+},
+"595": {
+"name": "getppid",
+"dir": "<",
+"kind": "generic syscall"
+},
+"596": {
+"name": "getpgrp",
+"dir": ">",
+"kind": "generic syscall"
+},
+"597": {
+"name": "getpgrp",
+"dir": "<",
+"kind": "generic syscall"
+},
+"600": {
+"name": "sethostname",
+"dir": ">",
+"kind": "generic syscall"
+},
+"601": {
+"name": "sethostname",
+"dir": "<",
+"kind": "generic syscall"
+},
+"604": {
+"name": "getrusage",
+"dir": ">",
+"kind": "generic syscall"
+},
+"605": {
+"name": "getrusage",
+"dir": "<",
+"kind": "generic syscall"
+},
+"614": {
+"name": "readlink",
+"dir": ">",
+"kind": "generic syscall"
+},
+"615": {
+"name": "readlink",
+"dir": "<",
+"kind": "generic syscall"
+},
+"628": {
+"name": "ftruncate",
+"dir": ">",
+"kind": "generic syscall"
+},
+"629": {
+"name": "ftruncate",
+"dir": "<",
+"kind": "generic syscall"
+},
+"632": {
+"name": "getpriority",
+"dir": ">",
+"kind": "generic syscall"
+},
+"633": {
+"name": "getpriority",
+"dir": "<",
+"kind": "generic syscall"
+},
+"634": {
+"name": "setpriority",
+"dir": ">",
+"kind": "generic syscall"
+},
+"635": {
+"name": "setpriority",
+"dir": "<",
+"kind": "generic syscall"
+},
+"636": {
+"name": "statfs",
+"dir": ">",
+"kind": "generic syscall"
+},
+"637": {
+"name": "statfs",
+"dir": "<",
+"kind": "generic syscall"
+},
+"638": {
+"name": "fstatfs",
+"dir": ">",
+"kind": "generic syscall"
+},
+"639": {
+"name": "fstatfs",
+"dir": "<",
+"kind": "generic syscall"
+},
+"642": {
+"name": "setitimer",
+"dir": ">",
+"kind": "generic syscall"
+},
+"643": {
+"name": "setitimer",
+"dir": "<",
+"kind": "generic syscall"
+},
+"646": {
+"name": "uname",
+"dir": ">",
+"kind": "generic syscall"
+},
+"647": {
+"name": "uname",
+"dir": "<",
+"kind": "generic syscall"
+},
+"650": {
+"name": "wait4",
+"dir": ">",
+"kind": "generic syscall"
+},
+"651": {
+"name": "wait4",
+"dir": "<",
+"kind": "generic syscall"
+},
+"654": {
+"name": "sysinfo",
+"dir": ">",
+"kind": "generic syscall"
+},
+"655": {
+"name": "sysinfo",
+"dir": "<",
+"kind": "generic syscall"
+},
+"656": {
+"name": "fsync",
+"dir": ">",
+"kind": "generic syscall"
+},
+"657": {
+"name": "fsync",
+"dir": "<",
+"kind": "generic syscall"
+},
+"670": {
+"name": "getpgid",
+"dir": ">",
+"kind": "generic syscall"
+},
+"671": {
+"name": "getpgid",
+"dir": "<",
+"kind": "generic syscall"
+},
+"690": {
+"name": "getsid",
+"dir": ">",
+"kind": "generic syscall"
+},
+"691": {
+"name": "getsid",
+"dir": "<",
+"kind": "generic syscall"
+},
+"692": {
+"name": "fdatasync",
+"dir": ">",
+"kind": "generic syscall"
+},
+"693": {
+"name": "fdatasync",
+"dir": "<",
+"kind": "generic syscall"
+},
+"710": {
+"name": "sched_yield",
+"dir": ">",
+"kind": "generic syscall"
+},
+"711": {
+"name": "sched_yield",
+"dir": "<",
+"kind": "generic syscall"
+},
+"726": {
+"name": "rt_sigaction",
+"dir": ">",
+"kind": "generic syscall"
+},
+"727": {
+"name": "rt_sigaction",
+"dir": "<",
+"kind": "generic syscall"
+},
+"728": {
+"name": "rt_sigprocmask",
+"dir": ">",
+"kind": "generic syscall"
+},
+"729": {
+"name": "rt_sigprocmask",
+"dir": "<",
+"kind": "generic syscall"
+},
+"732": {
+"name": "rt_sigtimedwait",
+"dir": ">",
+"kind": "generic syscall"
+},
+"733": {
+"name": "rt_sigtimedwait",
+"dir": "<",
+"kind": "generic syscall"
+},
+"740": {
+"name": "capget",
+"dir": ">",
+"kind": "generic syscall"
+},
+"741": {
+"name": "capget",
+"dir": "<",
+"kind": "generic syscall"
+},
+"762": {
+"name": "getgroups",
+"dir": ">",
+"kind": "generic syscall"
+},
+"763": {
+"name": "getgroups",
+"dir": "<",
+"kind": "generic syscall"
+},
+"764": {
+"name": "setgroups",
+"dir": ">",
+"kind": "generic syscall"
+},
+"765": {
+"name": "setgroups",
+"dir": "<",
+"kind": "generic syscall"
+},
+"786": {
+"name": "pivot_root",
+"dir": ">",
+"kind": "generic syscall"
+},
+"787": {
+"name": "pivot_root",
+"dir": "<",
+"kind": "generic syscall"
+},
+"790": {
+"name": "madvise",
+"dir": ">",
+"kind": "generic syscall"
+},
+"791": {
+"name": "madvise",
+"dir": "<",
+"kind": "generic syscall"
+},
+"792": {
+"name": "gettid",
+"dir": ">",
+"kind": "generic syscall"
+},
+"793": {
+"name": "gettid",
+"dir": "<",
+"kind": "generic syscall"
+},
+"794": {
+"name": "setxattr",
+"dir": ">",
+"kind": "generic syscall"
+},
+"795": {
+"name": "setxattr",
+"dir": "<",
+"kind": "generic syscall"
+},
+"798": {
+"name": "fsetxattr",
+"dir": ">",
+"kind": "generic syscall"
+},
+"799": {
+"name": "fsetxattr",
+"dir": "<",
+"kind": "generic syscall"
+},
+"800": {
+"name": "getxattr",
+"dir": ">",
+"kind": "generic syscall"
+},
+"801": {
+"name": "getxattr",
+"dir": "<",
+"kind": "generic syscall"
+},
+"808": {
+"name": "llistxattr",
+"dir": ">",
+"kind": "generic syscall"
+},
+"809": {
+"name": "llistxattr",
+"dir": "<",
+"kind": "generic syscall"
+},
+"812": {
+"name": "removexattr",
+"dir": ">",
+"kind": "generic syscall"
+},
+"813": {
+"name": "removexattr",
+"dir": "<",
+"kind": "generic syscall"
+},
+"822": {
+"name": "sched_setaffinity",
+"dir": ">",
+"kind": "generic syscall"
+},
+"823": {
+"name": "sched_setaffinity",
+"dir": "<",
+"kind": "generic syscall"
+},
+"824": {
+"name": "sched_getaffinity",
+"dir": ">",
+"kind": "generic syscall"
+},
+"825": {
+"name": "sched_getaffinity",
+"dir": "<",
+"kind": "generic syscall"
+},
+"830": {
+"name": "io_setup",
+"dir": ">",
+"kind": "generic syscall"
+},
+"831": {
+"name": "io_setup",
+"dir": "<",
+"kind": "generic syscall"
+},
+"834": {
+"name": "io_getevents",
+"dir": ">",
+"kind": "generic syscall"
+},
+"835": {
+"name": "io_getevents",
+"dir": "<",
+"kind": "generic syscall"
+},
+"836": {
+"name": "io_submit",
+"dir": ">",
+"kind": "generic syscall"
+},
+"837": {
+"name": "io_submit",
+"dir": "<",
+"kind": "generic syscall"
+},
+"840": {
+"name": "exit_group",
+"dir": ">",
+"kind": "generic syscall"
+},
+"841": {
+"name": "exit_group",
+"dir": "<",
+"kind": "generic syscall"
+},
+"844": {
+"name": "epoll_ctl",
+"dir": ">",
+"kind": "generic syscall"
+},
+"845": {
+"name": "epoll_ctl",
+"dir": "<",
+"kind": "generic syscall"
+},
+"850": {
+"name": "set_tid_address",
+"dir": ">",
+"kind": "generic syscall"
+},
+"851": {
+"name": "set_tid_address",
+"dir": "<",
+"kind": "generic syscall"
+},
+"864": {
+"name": "clock_gettime",
+"dir": ">",
+"kind": "generic syscall"
+},
+"865": {
+"name": "clock_gettime",
+"dir": "<",
+"kind": "generic syscall"
+},
+"868": {
+"name": "clock_nanosleep",
+"dir": ">",
+"kind": "generic syscall"
+},
+"869": {
+"name": "clock_nanosleep",
+"dir": "<",
+"kind": "generic syscall"
+},
+"888": {
+"name": "waitid",
+"dir": ">",
+"kind": "generic syscall"
+},
+"889": {
+"name": "waitid",
+"dir": "<",
+"kind": "generic syscall"
+},
+"890": {
+"name": "add_key",
+"dir": ">",
+"kind": "generic syscall"
+},
+"891": {
+"name": "add_key",
+"dir": "<",
+"kind": "generic syscall"
+},
+"894": {
+"name": "keyctl",
+"dir": ">",
+"kind": "generic syscall"
+},
+"895": {
+"name": "keyctl",
+"dir": "<",
+"kind": "generic syscall"
+},
+"902": {
+"name": "inotify_add_watch",
+"dir": ">",
+"kind": "generic syscall"
+},
+"903": {
+"name": "inotify_add_watch",
+"dir": "<",
+"kind": "generic syscall"
+},
+"904": {
+"name": "inotify_rm_watch",
+"dir": ">",
+"kind": "generic syscall"
+},
+"905": {
+"name": "inotify_rm_watch",
+"dir": "<",
+"kind": "generic syscall"
+},
+"924": {
+"name": "readlinkat",
+"dir": ">",
+"kind": "generic syscall"
+},
+"925": {
+"name": "readlinkat",
+"dir": "<",
+"kind": "generic syscall"
+},
+"928": {
+"name": "faccessat",
+"dir": ">",
+"kind": "generic syscall"
+},
+"929": {
+"name": "faccessat",
+"dir": "<",
+"kind": "generic syscall"
+},
+"930": {
+"name": "pselect6",
+"dir": ">",
+"kind": "generic syscall"
+},
+"931": {
+"name": "pselect6",
+"dir": "<",
+"kind": "generic syscall"
+},
+"936": {
+"name": "set_robust_list",
+"dir": ">",
+"kind": "generic syscall"
+},
+"937": {
+"name": "set_robust_list",
+"dir": "<",
+"kind": "generic syscall"
+},
+"948": {
+"name": "epoll_pwait",
+"dir": ">",
+"kind": "generic syscall"
+},
+"949": {
+"name": "epoll_pwait",
+"dir": "<",
+"kind": "generic syscall"
+},
+"950": {
+"name": "utimensat",
+"dir": ">",
+"kind": "generic syscall"
+},
+"951": {
+"name": "utimensat",
+"dir": "<",
+"kind": "generic syscall"
+},
+"958": {
+"name": "timerfd_settime",
+"dir": ">",
+"kind": "generic syscall"
+},
+"959": {
+"name": "timerfd_settime",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1104": {
+"name": "arch_prctl",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1105": {
+"name": "arch_prctl",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1108": {
+"name": "rt_sigreturn",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1109": {
+"name": "rt_sigreturn",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1110": {
+"name": "fallocate",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1111": {
+"name": "fallocate",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1112": {
+"name": "newfstatat",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1113": {
+"name": "newfstatat",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1146": {
+"name": "sigaltstack",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1147": {
+"name": "sigaltstack",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1148": {
+"name": "getrandom",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1149": {
+"name": "getrandom",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1150": {
+"name": "fadvise64",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1151": {
+"name": "fadvise64",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1234": {
+"name": "kcmp",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1235": {
+"name": "kcmp",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1246": {
+"name": "statx",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1247": {
+"name": "statx",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1272": {
+"name": "rseq",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1273": {
+"name": "rseq",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1280": {
+"name": "faccessat2",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1281": {
+"name": "faccessat2",
+"dir": "<",
+"kind": "generic syscall"
+},
+"1296": {
+"name": "close_range",
+"dir": ">",
+"kind": "generic syscall"
+},
+"1297": {
+"name": "close_range",
+"dir": "<",
+"kind": "generic syscall"
+}
+}

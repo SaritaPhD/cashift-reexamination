@@ -1,0 +1,17 @@
+sysdig version: sysdig version 0.41.4
+CVE-2015-8562__50.scap                   events   51401 | sysdig lines   47953 | matched   47953 | name+direction agree   47953 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 4174} | disagreements []
+CVE-2016-4029__50.scap                   events  128495 | sysdig lines  121225 | matched  121225 | name+direction agree  121225 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 13490} | disagreements []
+CVE-2017-8917__50.scap                   events  120244 | sysdig lines  116915 | matched  116915 | name+direction agree  116915 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 22146} | disagreements []
+CVE-2020-15257__50.scap                  events  167560 | sysdig lines  163960 | matched  163960 | name+direction agree  163960 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 6094} | disagreements []
+CVE-2021-30465__50.scap                  events  573944 | sysdig lines  562786 | matched  562786 | name+direction agree  562786 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 43002} | disagreements []
+CVE-2022-1708__50.scap                   events  613305 | sysdig lines  602595 | matched  602595 | name+direction agree  602595 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 43184} | disagreements []
+CWE-400__50.scap                         events   69619 | sysdig lines   64332 | matched   64332 | name+direction agree   64332 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 6318} | disagreements []
+jinja-2-containerd-runc__50.scap         events  130152 | sysdig lines  119530 | matched  119530 | name+direction agree  119530 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 16384} | disagreements []
+joomla-3-containerd-runc__50.scap        events  173921 | sysdig lines  162349 | matched  162349 | name+direction agree  162349 | unmatched lines 0 | newfstatat {'dedicated event, printed as newfstatat': 32626} | disagreements []
+wordpress-4-containerd-runc__50.scap     events  183650 | sysdig lines  174695 | matched  174695 | name+direction agree  174695 | unmatched lines 0 | newfstatat {'generic event, printed as newfstatat': 17288} | disagreements []
+wordpress-5-containerd-runc__50.scap     events  190727 | sysdig lines  180534 | matched  180534 | name+direction agree  180534 | unmatched lines 0 | newfstatat {'generic event, printed as newfstatat': 14804} | disagreements []
+wordpress-6-containerd-gvisor__50.scap   events  575096 | sysdig lines  562250 | matched  562250 | name+direction agree  562250 | unmatched lines 0 | newfstatat {'generic event, printed as newfstatat': 236516} | disagreements []
+wordpress-6-containerd-runc__51.scap     events  172022 | sysdig lines  163076 | matched  163076 | name+direction agree  163076 | unmatched lines 0 | newfstatat {'generic event, printed as newfstatat': 16754} | disagreements []
+wordpress-6-crio-runc__50.scap           events  364418 | sysdig lines  356545 | matched  356545 | name+direction agree  356545 | unmatched lines 0 | newfstatat {'generic event, printed as newfstatat': 9912} | disagreements []
+
+--- stderr ---

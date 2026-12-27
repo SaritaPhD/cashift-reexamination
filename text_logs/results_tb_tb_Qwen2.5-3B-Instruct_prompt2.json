@@ -1,0 +1,94 @@
+{
+ "dataset": "tb",
+ "gate_source": "ratings/tb_Qwen2.5-3B-Instruct_prompt2.json",
+ "windows": 99807,
+ "anomalous": 38285,
+ "templates": 1437,
+ "gated_line_share": 0.0,
+ "standard 80/20": {
+  "test_windows": 19962,
+  "test_anomalous": 1293,
+  "benign_gated_templates": 0,
+  "results": {
+   "gate-any": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "PR_AUC": 0.06477306883077848
+   },
+   "gate-count": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "threshold": 0.0,
+    "PR_AUC": 0.06477306883077848
+   },
+   "gated-novelty": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "PR_AUC": 0.06477306883077848
+   },
+   "gated-novelty (no labels)": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "PR_AUC": 0.06477306883077848
+   },
+   "novelty (no gate)": {
+    "P": 0.5074568288854003,
+    "R": 1.0,
+    "F1": 0.6732621713095549,
+    "FPR": 0.06722373988965664,
+    "PR_AUC": 0.5015540929104815
+   }
+  }
+ },
+ "paper-1 60/10/30": {
+  "test_windows": 29943,
+  "test_anomalous": 1294,
+  "benign_gated_templates": 0,
+  "results": {
+   "gate-any": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "PR_AUC": 0.04321544267441472
+   },
+   "gate-count": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "threshold": 0.0,
+    "PR_AUC": 0.04321544267441472
+   },
+   "gated-novelty": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "PR_AUC": 0.04321544267441472
+   },
+   "gated-novelty (no labels)": {
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "FPR": 0.0,
+    "PR_AUC": 0.04321544267441472
+   },
+   "novelty (no gate)": {
+    "P": 0.37151880562733275,
+    "R": 1.0,
+    "F1": 0.5417626125183169,
+    "FPR": 0.07640755349226849,
+    "PR_AUC": 0.4201787886081888
+   }
+  }
+ }
+}
